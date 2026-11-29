@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>让智能体和你共用一台手机或电脑：两个开源项目给出的五个回答 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 11 月 29 日约 17:45—18:00（上海时间），依据 ghorbelhamdi&amp;#x2F;buddy-android（主分支提交 ee230f7）当时的 GitH,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+    <script>var musiclist = ""</script>
+    
+<script src="/js/loadaplayer.js"></script>
+
+    <!-- 引用依赖 -->
+    
+<link rel="stylesheet" href="/aplayer/dist/APlayer.min.css">
+
+    
+<script src="/aplayer/dist/APlayer.min.js"></script>
+<script src="/js/Meting.min.js"></script>
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">让智能体和你共用一台手机或电脑：两个开源项目给出的五个回答</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十一月 29, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/11/29/shared-device-agents/" title="让智能体和你共用一台手机或电脑：两个开源项目给出的五个回答" class="">让智能体和你共用一台手机或电脑：两个开源项目给出的五个回答</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    9.3k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    8 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C/" rel="tag">人机协作</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E5%BC%80%E6%BA%90/" rel="tag">开源</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 11 月 29 日约 17:45—18:00（上海时间），依据 <a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android">ghorbelhamdi&#x2F;buddy-android</a>（主分支提交 <code>ee230f7</code>）当时的 GitHub 元数据、<code>README.md</code>、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/blob/main/docs/GUIDE.md"><code>docs/GUIDE.md</code></a>、<code>LICENSE</code> 与 <a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/releases/tag/v2.1.0">v2.1.0</a>、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/releases/tag/v2.6.0">v2.6.0</a> 发布说明，以及 <a target="_blank" rel="noopener" href="https://github.com/VortexJer/PC-Control">VortexJer&#x2F;PC-Control</a>（主分支提交 <code>2ec2b8c</code>）当时的 GitHub 元数据、<code>README.md</code>、<code>docs/APP-MATRIX.md</code> 与 <code>pyproject.toml</code>。两个项目都在快速迭代（Buddy 在 11 月 23 日到 28 日之间发了 5 个版本），版本、功能与限制会变化，请以仓库最新文本为准。本文只比较这些公开文本怎样写，作者没有安装或运行其中任何一个，没有复现其测试，不构成选型或安全性背书。文中标明“作者判断”“作者设想”的部分是推论，不是已核验的事实。</p>
+</blockquote>
+<p>过去一段时间，本博客写过不少“智能体在自己的环境里干活”的题目：<a href="/2026/11/21/karpo-browser-plan-click-eval/">浏览器智能体谁在规划、谁在点击</a>，<a href="/2026/11/10/agent-stop-points/">编程智能体在哪里必须停下</a>。今天换一个场景：智能体不在云端沙箱，也不在另开的虚拟机里，而是和你<strong>同时</strong>用同一台手机、同一台 Windows 电脑。</p>
+<p>这个场景的难处不在“能不能点到按钮”，而在“两个人共用一块屏幕”。人和智能体抢同一个光标、同一个输入框、同一个“发送”键时，必须有人事先把规矩写下来。</p>
+<p>选题线索来自用户公开仓库 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases">eanfs&#x2F;ai-agent-enterprise-use-cases</a> 的 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases/blob/main/sources/daily/2026-11-29.md">11-29 日报</a>，其中两条分别是安卓上的 Buddy 和 Windows 上的 PC-Control，只作线索；下面的事实全部回到两个仓库的一手文件核对。</p>
+<h2 id="两个项目各是什么"><a href="#两个项目各是什么" class="headerlink" title="两个项目各是什么"></a>两个项目各是什么</h2><p><strong>Buddy</strong>（Apache-2.0，核验时 355 星，2026 年 10 月 7 日创建，最新正式版 v2.6.0，发布于 11 月 28 日 21:04 上海时间）是一个安卓应用，悬浮气泡里可以接 Claude Code、Codex、OpenCode、Antigravity、Grok、Copilot 或 Pi。按 README，它靠一个无障碍服务（屏幕阅读器用的那类权限）读屏、点击、输入，再在本机 <code>127.0.0.1</code> 上开一个带随机令牌的 MCP 服务，把这些“手机工具”交给运行在应用内 Alpine Linux 里的智能体。不需要电脑、adb 或 root。README 自称“2.6，早期”，主要在一台 OnePlus 12（Android 16）上测试；还写明 Google Play 以“不允许用无障碍服务代为执行任务”为由，拒绝了它的正式上架，目前通过 APK 和 F-Droid 分发。</p>
+<p><strong>PC-Control</strong>（MIT，核验时 48 星，<code>pyproject.toml</code> 版本 0.8.6.2）是给 Claude Code 和 Codex 用的 Windows MCP 服务。README 第一句就是它的设计目标：让智能体看见并操作 Windows 应用，<strong>不抢焦点、不动你的鼠标、不替你敲键盘</strong>。点击和输入直接送到控件（<code>BM_CLICK</code>、<code>EM_REPLACESEL</code>、UI Automation 模式等），README 写明包内不调用 <code>SetFocus</code>、<code>SendInput</code>、<code>keybd_event</code>、<code>SetCursorPos</code>，并有一项测试扫描代码确认这一点。同样自称“早期版本，能用，但有毛边”。</p>
+<p>一个在手机，一个在电脑，路子完全不同，但两份文档都在回答同一组问题。我把它们整理成五个。</p>
+<h2 id="问题一：你怎么知道它此刻在动"><a href="#问题一：你怎么知道它此刻在动" class="headerlink" title="问题一：你怎么知道它此刻在动"></a>问题一：你怎么知道它此刻在动</h2><p>共用设备，第一件事是让人看见智能体在做什么，以免误触。</p>
+<p>Buddy 的做法是把状态挂在最显眼处：智能体一开始操作手机，气泡就变成实心的“Using your phone”胶囊，并写出当前步骤（例如“正在点击‘发送’”），状态栏同时出现通知；即便你隐藏了气泡，这个提示也会显示。</p>
+<p>PC-Control 给智能体配了一支自己的<strong>橙色光标</strong>：点击时，橙色指针滑到元素上并圈出；输入时，橙色插入条滑到插入点。它们是不抢焦点、可点穿的透明窗口，跟随目标窗口移动，动作结束后默认停在最后位置。README 还写明，点击或输入要等光标<strong>到达</strong>之后才发生，不会提前。由它打开的应用窗口会标上“opened by Claude”，免得模型把你的窗口当成自己的。</p>
+<p>两种做法共同的一点：可见性不是装饰，而是让人类判断“现在能不能碰”的依据。</p>
+<h2 id="问题二：你想插手时，它怎么停"><a href="#问题二：你想插手时，它怎么停" class="headerlink" title="问题二：你想插手时，它怎么停"></a>问题二：你想插手时，它怎么停</h2><p>能看见还不够，还要能随时接回来。</p>
+<p>Buddy 的 GUIDE 写得很细：按住气泡可以<strong>暂停</strong>或<strong>停止</strong>。停止会结束 Buddy 的对话，并在一分钟内拒绝来自任何会话的手机操作；暂停后，智能体的下一步要等你点“继续”，并且会<strong>先重新读屏</strong>再往下做。更重要的是自动暂停：只要你在气泡外碰了屏幕，或者来电（包括 WhatsApp 这类应用里的通话），Buddy 就自己停下，并且“不会自己恢复”。暂停超过 5 分钟，任务结束。11 月 28 日的 v2.6.0 又给多成员任务加了“接管 &#x2F; 交还”：把某个成员正在用的应用挪到你的屏幕上，成员原地等待；交还时可以附一句话给它。</p>
+<p>PC-Control 的总开关是 <code>pc-control pause</code> &#x2F; <code>resume</code>，或者建一个 <code>~/.pc-control/PAUSE</code> 文件，之后所有工具都拒绝执行。它还处理了一种更细的冲突：你把窗口缩得太小，功能区折叠，智能体正要按的按钮消失了。这时它不去猜，而是在那个窗口上贴出提示（“如果你操作这个应用，Claude 将无法在其上执行操作……”），等你把窗口恢复后自己继续。如果按钮只是挪了位置，它会重新找到并在回答里说明。</p>
+<p>**作者判断：**两者都把“人回来了”当作一个要处理的事件，而不是让智能体和人各点各的。尤其是“恢复后先重读屏幕”和“截图里的坐标过期就拒绝”，说明它们承认：人插手之后，智能体之前看到的画面已经不可信。</p>
+<h2 id="问题三：输入设备归谁"><a href="#问题三：输入设备归谁" class="headerlink" title="问题三：输入设备归谁"></a>问题三：输入设备归谁</h2><p>手机和电脑在这里走了两条不同的路。</p>
+<p>PC-Control 的路线是<strong>不碰你的输入</strong>：不移动真实鼠标，不模拟按键，而是通过应用自己的接口（UI Automation、Java Access Bridge、Office 的 COM 等）让应用执行动作，所以你在别的窗口打字、拖动，不会和它混在一起。在 Word 里，它甚至有一个只属于智能体的插入点（一个隐藏书签），格式按钮只作用于它写的内容，不碰你的选区。README 也老实写出例外：按住 Shift&#x2F;Ctrl&#x2F;Alt&#x2F;Win 这类修饰键的状态是 Windows 全局共享的，作者实测过；VS Code 编辑器和 R 控制台没有可写的文本接口，在那里输入会被拒绝或标为未确认，而不是报告成功。</p>
+<p>Buddy 默认用的是你看得见的那块屏幕，所以它选择“你一碰就暂停”。如果想让智能体在后台干活、你继续用手机，要单独开启“后台模式”：它让智能体在一块你看不见的虚拟屏幕上操作，屏幕、键盘和返回键都留给你。代价是要借助手机自带的“无线调试”来创建这块屏幕，需要打开开发者选项、连上 Wi-Fi。</p>
+<p>**作者判断：**这是同一个问题的两种答案。PC-Control 把“互不干扰”压在应用接口上，覆盖面受限于应用暴露了什么；Buddy 默认“轮流用”，需要并行时再另开一块屏幕。哪种更好取决于设备，不能简单比较。</p>
+<h2 id="问题四：关键按钮谁来拦"><a href="#问题四：关键按钮谁来拦" class="headerlink" title="问题四：关键按钮谁来拦"></a>问题四：关键按钮谁来拦</h2><p>这一点和本博客 11 月 27 日那篇<a href="/2026/11/27/claude-ship-green-vs-approve/">“能修绿”和“能当作合并依据”</a>相关，这里只看共用设备特有的部分。</p>
+<p>Buddy 的 GUIDE 把两层拦截分开写。第一层是<strong>提示词约束</strong>：智能体“被要求”在发送、发帖、购买、删除或改设置之前调用 <code>confirm</code>，弹出“批准 &#x2F; 修改 &#x2F; 拒绝”卡片。第二层是<strong>应用权限，由 Buddy 执行而不是由智能体执行</strong>：每个应用可设为 Trust（是否询问交给智能体）、Hard（Buddy 自己检查每一次点击，“发送”“支付”“删除”这类按钮必须你点头，输入后按回车也要确认）或 Smart（规则之外，再由一个不带工具的临时 Claude Code 或 Codex 会话按你的请求复核每次点击，每次约 3 秒）。消息、社交、邮件、购物、金融应用，以及系统设置和应用商店，默认就是 Hard。一次批准只对应它那一个动作，最多等 5 分钟；卡片等待期间屏幕变了，这次点击就不执行。智能体也不能点 Buddy 自己的气泡、卡片和设置，免得替你批准或放宽规则（有一个默认关闭的测试开关可以放开聊天列表等少数界面，但决定权限的界面仍然不可点）。按发布说明，这套“由 Buddy 自己执行的安全规则”从 v2.1.0（10 月 12 日上海时间）开始出现。</p>
+<p>PC-Control 在 README 里写了一句关键的话：受保护窗口不是被禁止，而是由<strong>你</strong>决定；模型没有一个它自己能设置的 <code>confirm</code> 开关。在 Claude Code 里，询问走的是 Claude Code 自己的权限对话框，模型无法替你回答；Claude Code 处于 auto 这类会自己做决定的模式时，它的钩子会强制弹出询问；不带这些钩子的其他 MCP 客户端，受保护的动作直接不执行。要注意，默认的 <code>follow</code> 模式会跟随客户端：Claude Code 开了 <code>bypassPermissions</code>、或 Codex 开了完全访问，PC-Control 也随之进入 <code>bypass</code>，不过滤、不确认。在 <code>auto</code> 模式下，密码管理器、终端、远程访问、邮件和即时通信、加密钱包、标题涉及银行或支付的窗口等按类别受保护；“支付、删除、发送、安装、退出登录”这类动作每次都问；永远不往密码框里输入。每次动作前，它还会对窗口句柄、控件身份、窗口类别做一遍<strong>实时复查</strong>，因为在“看”和“点”之间，“买入”按钮可能已经变成“卖出”。</p>
+<p>两份文档也都写了自己拦不住什么。Buddy 说提示词注入是主要风险，审批卡片是最后防线，“请认真读卡片”。PC-Control 说它的检查防的是模型<strong>误用 PC-Control 自己的工具</strong>，防不了一个能以你身份执行任意命令的模型——那样的模型可以伪造 <code>~/.pc-control/perm</code> 下的小批准标记，所以要保持 Claude Code 对 shell 和写文件的权限询问开启。</p>
+<h2 id="问题五：你读到的限制，还是当下的限制吗"><a href="#问题五：你读到的限制，还是当下的限制吗" class="headerlink" title="问题五：你读到的限制，还是当下的限制吗"></a>问题五：你读到的限制，还是当下的限制吗</h2><p>这一条是在核对时发现的，值得单独写出来。</p>
+<p>当天日报对 PC-Control 的摘要（转述了 Reddit 原帖）写：Win 11 画图不响应，也不支持键盘快捷键。可到核验时，README 的功能列表已经写了支持快捷键（有菜单项的走菜单，没有的作为按键送进应用；某些应用只在前台时才响应，回答会说明“没有可见效果”）；兼容表把记事本、计算器、画图、设置、照片列为通过测试，同时说明新版画图的<strong>画布</strong>不接受后台拖拽，现在会直接拒绝，而不是谎报画了一笔。旧说法不算错，只是对象已经变了，而且限制被写得更精确。</p>
+<p>Buddy 也一样：摘要说“发送 &#x2F; 购买 &#x2F; 删除起初依赖模型主动调用 confirm，后来改成 Buddy 强制”，而核验时的文档里，模型自觉和工具强制两层并存，“Trust”模式下仍然把是否询问交给智能体。</p>
+<p>**作者判断：**对这类迭代很快的“替你操作设备”的工具，二手摘要只能当线索。真正需要记下的是“哪一天、哪个版本、哪份文件这样写”。这也是本文开头把提交号写进核验说明的原因。</p>
+<h2 id="作者设想：教学软件可以借什么"><a href="#作者设想：教学软件可以借什么" class="headerlink" title="作者设想：教学软件可以借什么"></a>作者设想：教学软件可以借什么</h2><p>以下是未经测试的设想，不是任何一个项目的功能承诺。</p>
+<p>Buddy 有一个容易被忽略的模式：说“教我怎么……”，智能体就不替你点，而是用 <code>point_out</code> 在屏幕上画框、画圈或箭头，<strong>等你自己点了</strong>，标记变绿消失，再指下一步。需要你本人操作的步骤（输入密码、填表、选文件、验证码）也用同样的方式交给你。</p>
+<p>对教学软件——比如中学理化生的虚拟实验软件——这个思路可能比“智能体替学生做完”更有价值：实验课要训练的是学生自己的操作顺序，智能体更适合当“指一步、等一步”的助教。如果要验证，可以设计一个小对照：同一个虚拟实验，一组由智能体代做后让学生复述，一组由智能体逐步指引、学生自己操作，然后比较学生事后独立完成同一实验的步骤正确率。这只是可以验证的方案，作者没有做过这个实验，也没有数据。</p>
+<h2 id="一张可复用的检查表"><a href="#一张可复用的检查表" class="headerlink" title="一张可复用的检查表"></a>一张可复用的检查表</h2><p>把两份文档合起来，评估任何一个“和你共用设备”的智能体工具时，至少可以问五个问题，并且尽量找能<strong>自己验证</strong>的证据：</p>
+<ol>
+<li>**可见：**它动的时候，我在哪里能看到？（状态胶囊、专属光标、窗口标记）</li>
+<li>**可停：**有没有总开关？我碰屏幕时它会不会自己停？恢复后会不会重新读屏？</li>
+<li>**输入归属：**它用的是我的鼠标键盘，还是应用接口或另一块屏幕？有没有工具能核对？PC-Control 自带 <code>tools/input_monitor.py</code>，用来记录焦点变化和输入去向，检查它是否抢过焦点。</li>
+<li>**谁拦关键按钮：**拦截在提示词里，还是在工具层？默认对哪些应用强制？模型能不能碰到批准界面本身？</li>
+<li>**限制的日期：**我读到的限制，对应哪个版本、哪一天的文件？</li>
+</ol>
+<h2 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h2><p>让智能体用你的手机或电脑，难点不只是让它学会点按钮，而是让它学会和人共处：被看见、能被打断、不抢输入、碰到关键按钮先停下，并且老实写出自己做不到什么。Buddy 和 PC-Control 给出的答案不同，但都把这些规矩写进了公开文档和代码里，这正是可以核对的地方。至于它们在你的设备上是否真的这样工作，仍要以你自己的观察为准；本文作者没有实际运行过。</p>
+<h2 id="参考来源"><a href="#参考来源" class="headerlink" title="参考来源"></a>参考来源</h2><ul>
+<li>Buddy：<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android">ghorbelhamdi&#x2F;buddy-android</a>（Apache-2.0；核验时最新正式版 v2.6.0，星标 355，会变化）、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/blob/main/README.md">README</a>、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/blob/main/docs/GUIDE.md">用户指南 docs&#x2F;GUIDE.md</a>、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/releases/tag/v2.1.0">v2.1.0 发布说明</a>、<a target="_blank" rel="noopener" href="https://github.com/ghorbelhamdi/buddy-android/releases/tag/v2.6.0">v2.6.0 发布说明</a>、<a target="_blank" rel="noopener" href="https://ghorbelhamdi.github.io/buddy-android/">官方站点</a></li>
+<li>PC-Control：<a target="_blank" rel="noopener" href="https://github.com/VortexJer/PC-Control">VortexJer&#x2F;PC-Control</a>（MIT；核验时 <code>pyproject.toml</code> 版本 0.8.6.2，星标 48，会变化）、<a target="_blank" rel="noopener" href="https://github.com/VortexJer/PC-Control/blob/main/README.md">README</a>、<a target="_blank" rel="noopener" href="https://github.com/VortexJer/PC-Control/blob/main/docs/APP-MATRIX.md">docs&#x2F;APP-MATRIX.md</a></li>
+<li>选题线索（仅作线索）：<a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases/blob/main/sources/daily/2026-11-29.md">eanfs&#x2F;ai-agent-enterprise-use-cases 2026-11-29 日报</a></li>
+</ul>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">26 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">37 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E9%A1%B9%E7%9B%AE%E5%90%84%E6%98%AF%E4%BB%80%E4%B9%88"><span class="toc-number">1.</span> <span class="toc-text">两个项目各是什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E4%B8%80%EF%BC%9A%E4%BD%A0%E6%80%8E%E4%B9%88%E7%9F%A5%E9%81%93%E5%AE%83%E6%AD%A4%E5%88%BB%E5%9C%A8%E5%8A%A8"><span class="toc-number">2.</span> <span class="toc-text">问题一：你怎么知道它此刻在动</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E4%BA%8C%EF%BC%9A%E4%BD%A0%E6%83%B3%E6%8F%92%E6%89%8B%E6%97%B6%EF%BC%8C%E5%AE%83%E6%80%8E%E4%B9%88%E5%81%9C"><span class="toc-number">3.</span> <span class="toc-text">问题二：你想插手时，它怎么停</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E4%B8%89%EF%BC%9A%E8%BE%93%E5%85%A5%E8%AE%BE%E5%A4%87%E5%BD%92%E8%B0%81"><span class="toc-number">4.</span> <span class="toc-text">问题三：输入设备归谁</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E5%9B%9B%EF%BC%9A%E5%85%B3%E9%94%AE%E6%8C%89%E9%92%AE%E8%B0%81%E6%9D%A5%E6%8B%A6"><span class="toc-number">5.</span> <span class="toc-text">问题四：关键按钮谁来拦</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E4%BA%94%EF%BC%9A%E4%BD%A0%E8%AF%BB%E5%88%B0%E7%9A%84%E9%99%90%E5%88%B6%EF%BC%8C%E8%BF%98%E6%98%AF%E5%BD%93%E4%B8%8B%E7%9A%84%E9%99%90%E5%88%B6%E5%90%97"><span class="toc-number">6.</span> <span class="toc-text">问题五：你读到的限制，还是当下的限制吗</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%9C%E8%80%85%E8%AE%BE%E6%83%B3%EF%BC%9A%E6%95%99%E5%AD%A6%E8%BD%AF%E4%BB%B6%E5%8F%AF%E4%BB%A5%E5%80%9F%E4%BB%80%E4%B9%88"><span class="toc-number">7.</span> <span class="toc-text">作者设想：教学软件可以借什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E5%BC%A0%E5%8F%AF%E5%A4%8D%E7%94%A8%E7%9A%84%E6%A3%80%E6%9F%A5%E8%A1%A8"><span class="toc-number">8.</span> <span class="toc-text">一张可复用的检查表</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%93%E8%AF%AD"><span class="toc-number">9.</span> <span class="toc-text">结语</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%82%E8%80%83%E6%9D%A5%E6%BA%90"><span class="toc-number">10.</span> <span class="toc-text">参考来源</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=/null></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+<!-- 引用依赖 -->
+<script>document.write(aplayerconf)</script>
+
+
+
+
+</html>
