@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>用智能体写出甘特图组件，先分清“能对上功能表”和“能用基准接住变慢” - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 2 日约 17:50—18:10（上海时间），依据 innerstacklabs&amp;#x2F;tachlon 当时的 GitHub 元数据（默认分支 main，最新,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+    <script>var musiclist = ""</script>
+    
+<script src="/js/loadaplayer.js"></script>
+
+    <!-- 引用依赖 -->
+    
+<link rel="stylesheet" href="/aplayer/dist/APlayer.min.css">
+
+    
+<script src="/aplayer/dist/APlayer.min.js"></script>
+<script src="/js/Meting.min.js"></script>
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">用智能体写出甘特图组件，先分清“能对上功能表”和“能用基准接住变慢”</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 02, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/02/tachlon-features-vs-harness/" title="用智能体写出甘特图组件，先分清“能对上功能表”和“能用基准接住变慢”" class="">用智能体写出甘特图组件，先分清“能对上功能表”和“能用基准接住变慢”</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    11k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    10 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E5%BC%80%E6%BA%90/" rel="tag">开源</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E6%80%A7%E8%83%BD/" rel="tag">性能</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 2 日约 17:50—18:10（上海时间），依据 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon">innerstacklabs&#x2F;tachlon</a> 当时的 GitHub 元数据（默认分支 <code>main</code>，最新提交 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/commit/32968d451d5a2cc5f69bb9dc3775bb8d76189380"><code>32968d45</code></a>，星标 2，fork 0，12 个未关闭 issue）、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/LICENSE"><code>LICENSE</code></a>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/README.md"><code>README.md</code></a>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/CHANGELOG.md"><code>CHANGELOG.md</code></a>、<code>Cargo.toml</code>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/docs/features.md"><code>docs/features.md</code></a>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/docs/MEASURING.md"><code>docs/MEASURING.md</code></a>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/docs/HOW-THIS-WAS-BUILT.md"><code>docs/HOW-THIS-WAS-BUILT.md</code></a>、<code>packages/gantt/package.json</code>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/packages/gantt/AGENTS.md"><code>packages/gantt/AGENTS.md</code></a>、<a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/demos/bench/results/2026-12-01.json"><code>demos/bench/results/2026-12-01.json</code></a>，以及 0.6.0 发布提交 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/commit/56706d133c04c78f1e65d16ad79ac8caa19c32b2"><code>56706d13</code></a>；并对照当时的 <a target="_blank" rel="noopener" href="https://tachlon.com/">官方站点</a>、<a target="_blank" rel="noopener" href="https://www.npmjs.com/package/tachlon">npm 包装 tachlon 0.6.0</a>，以及作者于 2026 年 12 月 2 日 00:46（上海时间）发布的 <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717316">Show HN</a>。作者关于其智能体系统的公开说明见 <a target="_blank" rel="noopener" href="https://daveremy.github.io/warm/">WARM</a> 与 <a target="_blank" rel="noopener" href="https://daveremy.github.io/agent-scrum/">Agent Scrum</a>，本文只把它们当作背景，不把其中的冲刺统计写成 Tachlon 的评测结果。仓库、星标、功能表、未发布变更和评测数字都会变化，细节请以各页面与文件的最新文本为准。本文只转述这些公开文本怎样写，作者没有安装、运行或评测该软件，也没有复现 2026-12-01 的速度对比，或打开真实的 Primavera P6 &#x2F; Microsoft Project 文件，不构成选型、发布或商业使用的背书。文中标明“作者判断”“作者设想”的部分是推论，不是已核验的事实。</p>
+</blockquote>
+<p>智能体现在已经能在很短的周期里，写出一个看起来像产品的复杂组件。最诱人的叙述往往是两句话叠在一起：功能对比表上已经对上了四十多项，官网又写着“五万任务大约 0.3 秒打开”。听起来，性能问题已经被流程接住了，剩下的只是把它嵌进你的页面。</p>
+<p>真正要先分清的是：功能对比表证明了什么，某一天、某一台机器、某一组生成数据上的速度基准又证明了什么。这两份证据叠在一起，并不自动等于“可以替换你产品里正在用的排程组件”。</p>
+<p>本博客写过<a href="/2026/11/24/fast-anything-port-vs-prove/">用编程智能体改写慢函数，先分清“能搬到 Rust”和“能证明行为一致”</a>。那一篇关心的是改写之后，行为有没有对上。今天把镜头转到另一类门禁：功能在增加时，速度有没有被悄悄放掉。它也和<a href="/2026/11/10/agent-stop-points/">给编程智能体放权之前，先想清楚它在哪里必须停下</a>里的问题相邻——速度基准一旦写成不可跳过的检查，就成了一个智能体不能自行放宽的停点。</p>
+<p>公开仓库 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases">eanfs&#x2F;ai-agent-enterprise-use-cases</a> 在 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases/blob/main/sources/daily/2026-12-02.md">2026-12-02 的来源精选</a>里，把 <a target="_blank" rel="noopener" href="https://tachlon.com/">Tachlon</a> 记为当天收录的一条用例，转述来自 <a target="_blank" rel="noopener" href="https://agentusecases.ai/use-case/build-a-gpu-gantt-chart-component-with-ai-agents">agentusecases.ai 的条目</a>。本文只把它当作线索。下面的事实全部回到该项目当时的一手文件、官方站点和作者自己的说明核对。</p>
+<h2 id="它把自己放在哪一步"><a href="#它把自己放在哪一步" class="headerlink" title="它把自己放在哪一步"></a>它把自己放在哪一步</h2><p>Tachlon 的定位很明确：做一个可以嵌进产品里的甘特图与排程组件，而不是再做一个桌面版的 Project 或 P6。调度引擎用 Rust 写成，编译成 WebAssembly；时间线由 GPU 绘制（有 WebGPU 时用 WebGPU，否则自行落到 WebGL2）。对使用方来说，安装的是一个 npm 包，构建时不必再编译 Rust。</p>
+<p>核验时 GitHub 显示仓库 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon">innerstacklabs&#x2F;tachlon</a> 为公开仓库，默认分支 <code>main</code>，最新提交 <code>32968d45</code>（2026 年 12 月 2 日 15:27，上海时间），提交说明是资源相关的边角打磨。仓库创建于 2026 年 11 月 18 日 07:55（上海时间），当时有 2 个星标、0 个 fork、12 个未关闭的 issue，没有 GitHub Releases。主要语言是 Rust。许可证是 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/LICENSE">MIT</a>，版权写明为 <code>Copyright (c) 2026 Inner Stack Labs LLC</code>。</p>
+<p>npm 上的包装名是 <a target="_blank" rel="noopener" href="https://www.npmjs.com/package/tachlon">tachlon</a>。核验时最新正式版是 <strong>0.6.0</strong>，发布于 2026 年 12 月 1 日 21:47（上海时间），与仓库里 0.6.0 的发布提交 <code>56706d13</code>（2026 年 12 月 1 日 21:43，上海时间，说明为“the 0.6.0 release: the version and the changelog”）相符。<code>packages/gantt/package.json</code> 在核验时的 <code>main</code> 上仍写着 <code>0.6.0</code>；<code>CHANGELOG.md</code> 把当天合并进主分支的资源编辑写在 <strong>Unreleased</strong> 一节，并提醒：带有任务资源字段的文档，用 0.6.0 或更早版本打开会被拒绝。</p>
+<p>作者 Dave Remy 在 <a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50717316">Show HN</a>（2026 年 12 月 2 日 00:46，上海时间）里说，这是一个可嵌进网页应用的 MIT 许可组件，用 Rust &#x2F; WebAssembly，并借助 GPU；功能对比表覆盖了 48 项里的 44 项，并在生成的 5 万任务排程上做过比较充分的测试。当时他把“还不能编辑资源”写成眼下最大的缺口，并写明还缺少资源平衡、工作量视图和拆分任务。仓库里的 <code>README.md</code> 在核验时仍然把拆分任务、编辑资源分配、资源工作量视图和自定义条模板列为尚未完成。与此同时，主分支当天的未发布变更已经在写资源编辑。功能表、发布说明和主分支头上的代码，并不是同一份证据。</p>
+<h2 id="它是怎样被写出来的"><a href="#它是怎样被写出来的" class="headerlink" title="它是怎样被写出来的"></a>它是怎样被写出来的</h2><p>仓库里的 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/docs/HOW-THIS-WAS-BUILT.md"><code>docs/HOW-THIS-WAS-BUILT.md</code></a> 把分工写得很清楚：Dave Remy 拥有产品并决定它是什么；一组 AI 智能体负责编写、测试和审查代码。文档写明，第一次提交是 2026 年 10 月 20 日，在更早的代码仓库里。以 2026 年 11 月 17 日用 <code>gh pr list</code> 统计的结果：更早的仓库有 1299 个已合并的拉取请求，2026 年 11 月 16 日迁过来的仓库另有 52 个，合计 1351 个；当前这个公开仓库自己的编号从 1 起算，不含在上述合计里。</p>
+<p>同一页还写了工作是在哪些机器上跑的：智能体运行和构建在一台 Linux 服务器上，基准测试跑在一台 Mac mini 上，演示录像在一台带有帧率守卫所需 GPU 的 MacBook Pro 上。这些机器属于维护者，贡献者不需要同样的硬件；测量方法写在 <code>docs/MEASURING.md</code> 里，并说明可以在任意机器上复跑。</p>
+<p>Show HN 里，作者把这件事说得更直接：他做过不少项目，性能被留到最后，或者达到目标之后又被后续改动慢慢吃掉。他认为，在有智能体协助时，“先避免过早优化、把性能放到最后”可能更不适用。速度测试装置让他们可以继续加功能，同时抓住性能回退，并且让性能这个“北极星”变得不可自行放宽。他写自己的角色其实是产品经理和 staff engineer，构建过程借助了他的智能体平台 <a target="_blank" rel="noopener" href="https://daveremy.github.io/warm/">WARM</a> 和软件工厂式安排 <a target="_blank" rel="noopener" href="https://daveremy.github.io/agent-scrum/">Agent Scrum</a>。</p>
+<p>这两份公开说明值得当作背景来读，但它们证明的是作者如何组织智能体工作，而不是 Tachlon 在你的机器上有多快。WARM 0.1.1（2026 年 11 月 17 日）自己写明：这是主要从一套系统里抽出来的工作模型，还没有证据表明这样组织会让系统变得更好。Agent Scrum 0.1.1（2026 年 11 月 11 日）给出的冲刺统计，覆盖的是 2026 年 9 月 20 日至 10 月 28 日的两小时冲刺，正文没有把这些数字写成 Tachlon 的发布指标。本文也不把它们转写成这样的指标。</p>
+<h2 id="功能对比表证明了什么"><a href="#功能对比表证明了什么" class="headerlink" title="功能对比表证明了什么"></a>功能对比表证明了什么</h2><p><code>README.md</code> 的 “Compared” 一节，和它的源文件 <code>docs/features.md</code>，在核验时都写着：<strong>48 行里，Tachlon 为 44 项 Yes、4 项 No</strong>。表里对照的是 Bryntum Gantt、DHTMLX Gantt 和 Syncfusion Gantt。四个 No 是：拆分任务、编辑资源分配、资源工作量或直方图视图，以及自定义条模板。</p>
+<p>这张表本身相当谨慎。Tachlon 的单元格只有在“从本仓库构建出的 npm 包 <code>tachlon</code> 能够到达该功能”时才标 Yes；厂商单元格来自对方文档、功能表或定价页，读取日期写的是 2026 年 11 月 12 日和 11 月 15 日。“Not found” 的意思是所列出的页面上没看到，而不是断言对方没有这个功能。部分 Yes 还带着边界：例如基线可以读 MS Project XML，但 P6 的基线尚不能读；资源名可以从 MS Project XML 里来，一次 P6 打开则读不到资源。无障碍那一行写了时间线条可以被屏幕阅读器访问，同时写明口述文本没有真正用屏幕阅读器试过。</p>
+<p>所以，44 &#x2F; 48 证明的是：在功能表被写入并检查为与源文件一致时，作者愿意把哪些能力标成“包里到得了”，哪些标成还没有。它不证明主分支头上刚刚合并、尚未写入功能表和 0.6.0 发布说明的改动已经算数，也不证明一张真实的施工进度文件打开之后，表上的 Yes 仍然全部成立。</p>
+<h2 id="速度基准证明了什么"><a href="#速度基准证明了什么" class="headerlink" title="速度基准证明了什么"></a>速度基准证明了什么</h2><p>官网把这句话放得很靠前：5 万任务大约 0.3 秒打开。仓库里的 <code>README.md</code> 给的是未四舍五入的中位数，并写明比较对象和条件。</p>
+<p>2026 年 12 月 1 日，在一台 Apple M4 的 Mac mini、Chrome 156 上，针对 Tachlon 0.6.0（构建 <code>56706d1</code>，结果文件写明完整提交为 <code>56706d133c04c78f1e65d16ad79ac8caa19c32b2</code>），对照 DHTMLX Gantt Community 10.0.3，用生成的 <code>tree4</code> 与 <code>chain</code> 两类排程做了负载匹配的重复测量。每个单元格至少 4 对匹配运行，取中位数。结果写在 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/demos/bench/results/2026-12-01.json"><code>demos/bench/results/2026-12-01.json</code></a>，方法在 <a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/docs/MEASURING.md"><code>docs/MEASURING.md</code></a>。<code>README.md</code> 里的对照表是：</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><code>tree4</code>（Tachlon &#x2F; DHTMLX）</th>
+<th><code>chain</code>（Tachlon &#x2F; DHTMLX）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>打开 1 万任务（毫秒）</td>
+<td>140.9 &#x2F; <strong>107.0</strong></td>
+<td><strong>151.8</strong> &#x2F; 191.5</td>
+</tr>
+<tr>
+<td>打开 5 万任务（毫秒）</td>
+<td><strong>304.5</strong> &#x2F; 338.9</td>
+<td><strong>303.5</strong> &#x2F; 782.7</td>
+</tr>
+<tr>
+<td>滚动 5 万任务时最慢的一帧（毫秒）</td>
+<td><strong>18.8</strong> &#x2F; 35.4</td>
+<td><strong>18.8</strong> &#x2F; 35.3</td>
+</tr>
+<tr>
+<td>拖动时的帧间隔 p95，5 万任务（毫秒）</td>
+<td>18.7 &#x2F; 18.7</td>
+<td>18.6 &#x2F; <strong>17.8</strong></td>
+</tr>
+<tr>
+<td>拖动提交，5 万任务（毫秒）</td>
+<td><strong>16.8</strong> &#x2F; 64.3</td>
+<td><strong>16.4</strong> &#x2F; 49.3</td>
+</tr>
+<tr>
+<td>内存，5 万任务（MB）</td>
+<td>448.5 &#x2F; <strong>379.2</strong></td>
+<td>448.7 &#x2F; <strong>407.8</strong></td>
+</tr>
+</tbody></table>
+<p>粗体是该格里更快或占用更少的一侧，依 README 原文。官网也写了“完整表格里包含 DHTMLX 领先的行”，并指出：DHTMLX 打开 1 万任务的树更快，库加载更快，内存也更少。5 万任务的链式排程上，Tachlon 的打开时间是 0.30 秒对 0.78 秒，约 2.5 倍；树形排程上则只是 0.30 秒对 0.34 秒，领先幅度小得多。拖动时的帧间隔基本持平。</p>
+<p>还有一个不能略过的前提。结果文件和官网都写明：这次对比量的是加载和绘制；DHTMLX 的 MIT &#x2F; Community 版本不能做排程计算，而 Tachlon 在打开时会求解排程。<code>README.md</code> 在解释“拖动提交”时也写了：对不重新排程的图表——这里就是 DHTMLX——提交时间是把被拖动任务的开始时间写回它的存储。换言之，打开时间和拖动提交这两行，两边做的工作并不完全一样。把 0.30 秒对 0.78 秒直接读成“同样做完排程之后快 2.5 倍”，并不符合作者自己写下的条件。</p>
+<p>基准还只覆盖了生成数据。<code>README.md</code> 写明：这些数字测的是生成的排程，仓库里没有私有进度计划，每个夹具都是公开样例或生成文件。医院、机场和电厂在官网上被用来说明 1 万到 5 万活动这个量级，但核验时看不到对真实 P6 或 MS Project 文件的对照测量。<code>docs/MEASURING.md</code> 开头也写了：还没有和 P6 或 MS Project 做过测量。Windows、平板和手机尚未测量；仓库也写明没有在 Windows 上跑的 CI 任务。对照对象目前主要是 DHTMLX 的免费版，官网写明尚未测量 SVAR 或 Bryntum；并说明 Syncfusion 的许可证不允许他人发布对其产品的基准，测试装置也还没有公开。</p>
+<p>因此，这张表证明的是：在 2026 年 12 月 1 日、一台 Apple M4 的 Mac mini、Chrome 156、0.6.0 这个构建，以及两组生成数据上，作者按公开方法得到的中位数是什么，以及在哪些格子里自己并没有领先。它不证明 <code>main</code> 头上当天的未发布改动仍然是这些数字，也不证明你的真实进度文件、你的浏览器和你的操作系统会得到同一张表。</p>
+<h2 id="第三种检查：智能体能否通过“医生”这一关"><a href="#第三种检查：智能体能否通过“医生”这一关" class="headerlink" title="第三种检查：智能体能否通过“医生”这一关"></a>第三种检查：智能体能否通过“医生”这一关</h2><p>Tachlon 还把自己写成面向编程助手的包。官网和 README 都给出了一段可粘贴的提示词：安装 npm 包，跟随包内的 <code>AGENTS.md</code>，把图放进已有页面且不要改别的东西，然后跑项目构建和 <code>npx tachlon doctor</code>，直到两者都通过；在新分支上提交，不要推送。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/innerstacklabs/tachlon/blob/main/packages/gantt/AGENTS.md"><code>packages/gantt/AGENTS.md</code></a> 把步骤写得很硬。助手必须先看、再开分支、再安装；用 <code>npx tachlon doctor --json</code> 检查，退出码必须为 0，且不能有状态为 <code>fail</code> 的发现。若医生报告 <code>GPU_SKIPPED</code>，意思是这台机器上没有浏览器回答 GPU 检查——文档写明，跳过并不等于通过。最后还要求对着真正画出任务行的页面再跑一次医生。禁止事项包括：不要整页替换，不要手工改锁文件。</p>
+<p>这是第三种证据。它证明的是：按作者写下的步骤，助手有没有把包装进一个页面，以及医生有没有在这台机器上画出一行任务。它既不代替功能表，也不代替速度基准，更不保证打开你的 <code>.xer</code> 文件时，导入面板里“没读到的东西”是可以接受的。<code>README.md</code> 已经写明：P6 基线尚不能读，XER 只在 P6 19.12 上试过；资源平衡不会靠移动任务来消除过载，P6 打开也读不到资源；打开文件时，面板会统计“文件里的日期和 Tachlon 算出的日期不一致”的进行中活动，但仓库没有记录任何一份真实 P6 进度的这类计数。</p>
+<h2 id="作者判断"><a href="#作者判断" class="headerlink" title="作者判断"></a>作者判断</h2><p>在有智能体持续加功能的项目里，最容易混在一起的，是三种不同的“已经很好了”。</p>
+<p>第一种是清单。48 项里对上 44 项，读起来像接近完成。可是清单上的 Yes 有边界，No 也还在，而且清单的更新速度不必和主分支上的合并速度一致。核验当天就能看到这种错位：Show HN 和 README 仍把“不能编辑资源”当作最大缺口，未发布的变更日志却已经在写资源编辑，功能表也还没有把这一行改成 Yes。引用这些数字时，需要同时写清版本：是 0.6.0，还是某一天的 <code>main</code>。</p>
+<p>第二种是速度。把性能测试装置从第一天就接入，并且不让智能体自行放宽，这是对“先堆功能、最后再优化”的一项很具体的修正。公开中位数、公开自己落后的格子、公开数据集哈希和复跑方法，也比只放一句“大约 0.3 秒”更有用。可是，一旦对比对象在打开时并不求解排程，标题里的倍数就不能被读成同一件事上的快慢。生成数据上的中位数，也不能代替真实文件、其他操作系统和尚未测量的商业组件。</p>
+<p>第三种是安装检查。<code>doctor</code> 把“助手有没有把图真正画出来”变成一条可重复的命令，这和本博客谈过的停点是同一类设计：检查必须发生，且跳过不能被说成通过。它仍然只覆盖接入，不覆盖验收。</p>
+<p>作者判断是：对智能体写出来的组件，这三道门禁值得分开设立，也值得分开阅读。它们可以同时为真，却没有一扇门能替你签署“可以替换现有排程软件”。若要进入那一步，至少还要看你自己的文件能否完整往返、日期差异是否可接受，以及在你实际使用的系统上，速度数字会不会换一张表。这些本文都没有做。</p>
+<h2 id="作者设想"><a href="#作者设想" class="headerlink" title="作者设想"></a>作者设想</h2><p>一个尚未测试的设想是：如果把“速度基准必须随功能一起跑，并且不准自行跳过”写成和其他仓库门禁同级的检查，那么它也许同样适用于并不是甘特图的项目——例如生成式视频的修补流程，或是把慢函数搬到另一种语言之后的等价测试。设想停留在这里：本文没有在其他仓库里接入这样的装置，也没有比较它会抓住多少回退。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">29 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">38 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E6%8A%8A%E8%87%AA%E5%B7%B1%E6%94%BE%E5%9C%A8%E5%93%AA%E4%B8%80%E6%AD%A5"><span class="toc-number">1.</span> <span class="toc-text">它把自己放在哪一步</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%83%E6%98%AF%E6%80%8E%E6%A0%B7%E8%A2%AB%E5%86%99%E5%87%BA%E6%9D%A5%E7%9A%84"><span class="toc-number">2.</span> <span class="toc-text">它是怎样被写出来的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8A%9F%E8%83%BD%E5%AF%B9%E6%AF%94%E8%A1%A8%E8%AF%81%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88"><span class="toc-number">3.</span> <span class="toc-text">功能对比表证明了什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%80%9F%E5%BA%A6%E5%9F%BA%E5%87%86%E8%AF%81%E6%98%8E%E4%BA%86%E4%BB%80%E4%B9%88"><span class="toc-number">4.</span> <span class="toc-text">速度基准证明了什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E7%A7%8D%E6%A3%80%E6%9F%A5%EF%BC%9A%E6%99%BA%E8%83%BD%E4%BD%93%E8%83%BD%E5%90%A6%E9%80%9A%E8%BF%87%E2%80%9C%E5%8C%BB%E7%94%9F%E2%80%9D%E8%BF%99%E4%B8%80%E5%85%B3"><span class="toc-number">5.</span> <span class="toc-text">第三种检查：智能体能否通过“医生”这一关</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%9C%E8%80%85%E5%88%A4%E6%96%AD"><span class="toc-number">6.</span> <span class="toc-text">作者判断</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%9C%E8%80%85%E8%AE%BE%E6%83%B3"><span class="toc-number">7.</span> <span class="toc-text">作者设想</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=/null></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+<!-- 引用依赖 -->
+<script>document.write(aplayerconf)</script>
+
+
+
+
+</html>
