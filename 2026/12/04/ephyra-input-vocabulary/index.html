@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>535 个缺陷之外，测试智能体留下的是一份会生长的输入词表 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 4 日约 18:00—18:40（上海时间），依据 Datadog 官方博客 2026 年 11 月 24 日的 Ephyra: A new agentic pr,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+    <script>var musiclist = ""</script>
+    
+<script src="/js/loadaplayer.js"></script>
+
+    <!-- 引用依赖 -->
+    
+<link rel="stylesheet" href="/aplayer/dist/APlayer.min.css">
+
+    
+<script src="/aplayer/dist/APlayer.min.js"></script>
+<script src="/js/Meting.min.js"></script>
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">535 个缺陷之外，测试智能体留下的是一份会生长的输入词表</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 04, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/04/ephyra-input-vocabulary/" title="535 个缺陷之外，测试智能体留下的是一份会生长的输入词表" class="">535 个缺陷之外，测试智能体留下的是一份会生长的输入词表</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    4.8k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    4 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BB%A3%E7%A0%81%E8%B4%A8%E9%87%8F/" rel="tag">代码质量</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E5%BC%80%E6%BA%90/" rel="tag">开源</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95/" rel="tag">软件测试</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 4 日约 18:00—18:40（上海时间），依据 Datadog 官方博客 2026 年 11 月 24 日的 <a target="_blank" rel="noopener" href="https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/">Ephyra: A new agentic property-based testing library to find the bugs you missed</a>（作者 Alp Keles，Research Scientist），以及核验时 <a target="_blank" rel="noopener" href="https://github.com/datadog-labs/ephyra">datadog-labs&#x2F;ephyra</a> 的 GitHub 元数据（默认分支 <code>main</code>，提交 <code>28159097507ef770f1273020985460d2886969a1</code>，MIT 许可证，README 描述为 “A property-based testing library for the LLM era”）。仓库仍在更新，星标、文档与实验数字都会变化，请以官方页面和仓库最新文本为准。本文只分析这些公开文本当时怎么写；作者没有安装或运行 Ephyra，没有复现其中任何缺陷，也不构成对工具、基准或研究结论的背书。文中标明“作者判断”“作者建议”的部分是推论，不是已核验的事实。</p>
+</blockquote>
+<p>一个 21 岁的 PostgreSQL 解析缺陷，一个 24 岁的 OCaml 内存安全缺陷，还有一个在 SQLite 里待了快 13 年的数据库损坏问题。它们都活在长期有人测试、被大量生产环境使用过的开源系统里。</p>
+<p>Datadog 研究科学家 Alp Keles 在 2026 年 11 月 24 日的官方博客里公布了 Ephyra 的实验结果：在 26 个经过充分测试的开源系统上，找到 535 个此前未知且已去重的缺陷，每一个都带最小复现；维护者已确认 373 个，其中 313 个已经修复。这些缺陷的存活时间从 1 天到 24 年不等，博客还给了三例：SQLite 里三条 <code>DELETE</code> 语句会让数据库把自己的文件报告为损坏；PostgreSQL 有一个指数级解析问题；OCaml 有一处内存安全问题。</p>
+<p>值得追问的不是“智能体也会找 bug 了”。这些系统并不缺测试，缺的是另一件更具体的东西：让测试走到某些输入上去的能力。</p>
+<h2 id="规则早就写好了，缺的是把输入送到规则面前"><a href="#规则早就写好了，缺的是把输入送到规则面前" class="headerlink" title="规则早就写好了，缺的是把输入送到规则面前"></a>规则早就写好了，缺的是把输入送到规则面前</h2><p>基于性质的测试（property-based testing）不是新方法。工程师先写一条性质，也就是系统在任何合法输入下都必须成立的规则；测试框架再随机生成输入，逐个检查规则是否被违反；一旦失败，收缩器把输入缩到最小，留下一个仍然能触发问题的小例子。</p>
+<p>这套方法里，工程师原本最花时间的工作不是写规则，而是写生成器：怎样随机造出结构合法、又能覆盖足够多分支的输入。Ephyra 把这件事交给了编程智能体。人定义性质，智能体根据测试执行反馈，反复编写和改进随机输入生成器，把覆盖率往上推；框架负责跑测试、收缩失败样例，智能体还可以对缺陷做分类、去重和定位，博客甚至提到“也许还能修”。</p>
+<p>SQLite 的实验把这条循环拆得很清楚。团队先让智能体生成合法的数据库文件，再引导它往测试装置里加新性质、加 SQLite 尚未被探索的功能。每一轮加进去的功能，都会成为生成器“词汇表”的一部分；新功能既可能暴露自己的缺陷，也可能暴露它与已有功能交互时的缺陷。37 轮之后，生成器覆盖的 SQL 功能从 79 个增加到 261 个，对 SQLite 插桩计数器的覆盖率从 35.9% 升到 74.1%，找到 26 个缺陷。</p>
+<p>这里的 74.1% 说的是“插桩计数器覆盖率”，不是笼统的行覆盖率；博客没有把它包装成更高大上的指标。这个细节很重要，因为它说明智能体优化的目标是可以被观测、被复跑的东西，而不是一句“我已经理解了这个代码库”。</p>
+<h2 id="535-是结果，词表才是资产"><a href="#535-是结果，词表才是资产" class="headerlink" title="535 是结果，词表才是资产"></a>535 是结果，词表才是资产</h2><p>如果只记住 535，这件事会被理解成一次规模更大的众包找 bug。作者判断，Ephyra 更值得带走的，是那份被 37 轮撑大的输入词表。</p>
+<p>理由有三层。</p>
+<p>第一层，性质可以跨系统复用。博客用三值逻辑划分（Ternary Logic Partitioning，TLP）做例子：SQL 的每个谓词只会取 <code>TRUE</code>、<code>FALSE</code>、<code>NULL</code> 三种值，把查询按谓词分区后分别求值，再与整体结果对照，就构成一条适用于所有数据库和查询的规则。同一条 TLP 被用来测试 SQLite、Turso、PostgreSQL、DataFusion 和 DuckDB。规则本身不绑定某个代码库，换一个数据库，规则还在。</p>
+<p>第二层，生成器必须按系统重写，而这正是智能体擅长的地方。每个系统的合法输入语法不同，可探索的功能不同，插桩计数器也不同；把 SQLite 的生成器直接搬去测 PostgreSQL 没有意义。智能体的工作不是“判断这段代码对不对”，而是持续把“这个系统还能接受哪些输入”变成可执行的生成逻辑。判断对错的是性质，智能体负责扩大搜索面。</p>
+<p>第三层，词表会带来组合效应。博客里有一句话值得单独拎出来：每加入一个新功能，都可能暴露该功能自身、以及它与“已经在测的功能”之间的交互缺陷。功能从 79 个到 261 个，增加的不只是 182 个孤立检查点，还有它们之间数量大得多的组合。老缺陷之所以能活十几年，往往不是因为从来没人测，而是因为测试生成的输入从未同时具备那几个特征。词表一旦扩到那里，缺陷就自己浮出来了。</p>
+<p>所以 535 更像这套循环排出的废气，而不是它唯一的产出。缺陷修完就消失了；性质、生成器、最小复现和分类规则会留下，下一版代码、下一次重构、甚至下一个模型接手时，它们还能再跑一遍。</p>
+<h2 id="数字的漏斗和人的最后一公里"><a href="#数字的漏斗和人的最后一公里" class="headerlink" title="数字的漏斗和人的最后一公里"></a>数字的漏斗和人的最后一公里</h2><p>把 535 当作“AI 测试已经可用”的证据，会跳过博客自己写下的漏斗。</p>
+<p>535 个报告上去，373 个被维护者确认，313 个已修复。按原文数字做除法，确认率约七成，修复率不到六成。这个比例不算低，但也说明“智能体报出来的”和“维护者认账的”之间还有一段路。博客没有给出 26 个系统各自的分布，也没有说剩下那些未确认的报告里，有多少是重复、误报或仍在等待处理。</p>
+<p>更关键的是最后一公里。博客明确写道：闭环实验从一个简短的系统描述和固定预算开始，能产出详细的分类报告，但“我们仍然亲自验证并提交了每一份缺陷报告”。也就是说，智能体可以自主选择要覆盖的区域、可以去重和定位，甚至被期待去修，但公开实验里，把报告送进上游仓库的那一步仍由人完成。博客推荐的起步提示词也写着 “validate, triage, and notify me”，保留了一个通知人的边界。</p>
+<p>Ephyra 的定位同样克制：它是 Datadog Labs 的开源研究项目，实验性质，不是 Datadog 支持的产品；博客说目前的工作只提供了证据，表明“自主优化生成器是一种有效的测试策略”，还没有验证 Ephyra 的设计选择，也没有确立它在整个智能体测试版图里的位置。可靠性（能不能稳定地找到同一个缺陷）、成本（时间、算力和 token）、通用性（能找到哪些类型、什么比例的缺陷），都列在下一步的受控实验里。配套论文将在 2027 年 1 月的 POPL 27 “Future of Property-Based Testing” 工作坊发表。</p>
+<p>这些限制不影响 535 的分量，反而让这份报告更可信：它没有把“人还在回路里”藏起来。对准备采用类似方法的团队，这恰恰是最该抄的部分——不是抄一个“全自动 QA”的口号，而是抄它把边界写清楚的习惯。</p>
+<h2 id="想试的话，先盯住生成器而不是缺陷数"><a href="#想试的话，先盯住生成器而不是缺陷数" class="headerlink" title="想试的话，先盯住生成器而不是缺陷数"></a>想试的话，先盯住生成器而不是缺陷数</h2><p>Ephyra 仓库以 MIT 许可证公开，主体用 Rust 写，可以测试 C++、Python 等多种语言的目标；仓库里有测试库、案例、命令行工具和 Datadog 集成。博客给出的起步方式很直接：让编程智能体先读仓库的 README 和 STARTUP.md，再自主编写并优化 Ephyra 测试，直到发现缺陷，然后验证、分类并通知人。</p>
+<p>以下是作者建议，不是博客原文，也没有经过实测：如果要在自己的项目上试，先把一条性质写成一句能说清、对所有合法输入都成立的话；给这一轮一个固定预算，别让“再跑一会儿”变成无底洞；迭代时盯生成器覆盖了哪些功能、计数器覆盖率怎么变，而不是只盯找到几个 bug；每一份准备上报的报告都要有最小复现，并经过人工确认；最后，把生成器和性质一起纳入版本管理，让它们跟代码一起演进。只留下聊天记录里的缺陷清单，收益会随着修复归零；留下可复跑的生成器，收益才会累积。</p>
+<p>前一篇写的是智能体改进量子算法时，形式化证明如何充当验收门槛（<a href="https://eanfs.github.io/2026/12/03/quantum-agents-frozen-spec/">智能体改进了量子算法，被接受的不是会议上的发言</a>）。这里的性质不是证明，而是一条可以在运行时检查的规则；智能体交出来的也不是“正确性证明”，而是一个个违反规则的反例。两种路线都在回答同一个工程问题：智能体产出越来越多之后，人拿什么接住它。此前写智能体接手拉取请求时也遇到过类似的分工问题（<a href="https://eanfs.github.io/2026/11/27/claude-ship-green-vs-approve/">让智能体接手打开拉取请求之后的工作，先分清“能修绿”和“能当作合并依据”</a>）——能修绿、能找到缺陷，都不等于可以替人签字。</p>
+<p>那三个活了十几二十年的缺陷，等的不是一双更聪明的眼睛，而是一个从未被生成过的输入。模型会换，工具会换，那份把输入空间一点点撑开的词表，才是团队真正能留在手里的东西。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">34 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">48 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A7%84%E5%88%99%E6%97%A9%E5%B0%B1%E5%86%99%E5%A5%BD%E4%BA%86%EF%BC%8C%E7%BC%BA%E7%9A%84%E6%98%AF%E6%8A%8A%E8%BE%93%E5%85%A5%E9%80%81%E5%88%B0%E8%A7%84%E5%88%99%E9%9D%A2%E5%89%8D"><span class="toc-number">1.</span> <span class="toc-text">规则早就写好了，缺的是把输入送到规则面前</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#535-%E6%98%AF%E7%BB%93%E6%9E%9C%EF%BC%8C%E8%AF%8D%E8%A1%A8%E6%89%8D%E6%98%AF%E8%B5%84%E4%BA%A7"><span class="toc-number">2.</span> <span class="toc-text">535 是结果，词表才是资产</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%95%B0%E5%AD%97%E7%9A%84%E6%BC%8F%E6%96%97%E5%92%8C%E4%BA%BA%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E5%85%AC%E9%87%8C"><span class="toc-number">3.</span> <span class="toc-text">数字的漏斗和人的最后一公里</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%83%B3%E8%AF%95%E7%9A%84%E8%AF%9D%EF%BC%8C%E5%85%88%E7%9B%AF%E4%BD%8F%E7%94%9F%E6%88%90%E5%99%A8%E8%80%8C%E4%B8%8D%E6%98%AF%E7%BC%BA%E9%99%B7%E6%95%B0"><span class="toc-number">4.</span> <span class="toc-text">想试的话，先盯住生成器而不是缺陷数</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=/null></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+<!-- 引用依赖 -->
+<script>document.write(aplayerconf)</script>
+
+
+
+
+</html>
