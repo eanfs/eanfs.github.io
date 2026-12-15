@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>编码智能体的框架税，短任务和长任务不是同一笔 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 11 日约 18:05—19:30（上海时间）。线索来自用户公开仓库 eanfs&amp;#x2F;ai-agent-enterprise-use-cases 的 12-,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">编码智能体的框架税，短任务和长任务不是同一笔</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 11, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/11/harness-tax-short-vs-long/" title="编码智能体的框架税，短任务和长任务不是同一笔" class="">编码智能体的框架税，短任务和长任务不是同一笔</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    7.3k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    7 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E5%95%86%E4%B8%9A%E5%8C%96/" rel="tag">AI商业化</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC/" rel="tag">推理成本</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E7%BC%96%E7%A0%81%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">编码智能体</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 11 日约 18:05—19:30（上海时间）。线索来自用户公开仓库 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases">eanfs&#x2F;ai-agent-enterprise-use-cases</a> 的 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases/blob/main/sources/daily/2026-12-11.md">12-11 日报</a>，只作线索；下面的事实全部回到一手材料核对：论文 <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.05657">HarnessTax: How Much Does the Harness Matter for Coding Agents?</a>（arXiv:2612.05657，页面标注 2026-12-03；Hugging Face 论文页标注 daily 收录于 2026-12-09，页面列出的作者机构为加州大学伯克利分校，作者含 Ion Stoica、Matei Zaharia、Wei-Lin Chiang 等）的 HTML 版与附录，项目页 <a target="_blank" rel="noopener" href="https://harnesstax.github.io/">harnesstax.github.io</a>，以及代码仓库 <a target="_blank" rel="noopener" href="https://github.com/HarnessTax/harnesstax">HarnessTax&#x2F;harnesstax</a> 的 <code>README.md</code>（核验时 23 个星标）。作者没有安装或运行 HarnessTax，没有复跑任何基准，也没有独立验证论文的任何数字；文中数字取自上述页面核验时的文本，论文与工具都会更新，请以原页面为准。文中标注“作者判断”“作者建议”的部分是推论，不是已核验事实。</p>
+</blockquote>
+<p>同一个模型，同一批任务，换一层外壳，账单可以差出两倍多，成功率却找不到可检测的差别。这不是“哪家贵、哪家便宜”的问题。账单本身由两种费用叠成：一种每次调用都要交，一种随运行越滚越大。任务短的时候，前者说了算；任务长的时候，后者反超。把这两笔混在一起比，得到的结论会互相打架。</p>
+<p>12 月 3 日挂上 arXiv 的论文《HarnessTax: How Much Does the Harness Matter for Coding Agents?》把这件事做成了一个系统实验，还给“外壳”起了个名字：harness。本文沿用论文的说法，称它为“框架”——它不是模型，而是决定每次模型调用里放什么的那层软件。</p>
+<h2 id="实验是怎么摆的"><a href="#实验是怎么摆的" class="headerlink" title="实验是怎么摆的"></a>实验是怎么摆的</h2><p>论文的规模不小：8 个模型、3 套生产级框架、4 个基准，合计 7,092 次运行。</p>
+<ul>
+<li>模型：Claude Fable 5、Opus 5.5、Opus 4.8、Sonnet 4.6、Haiku 4.5，GPT-5.6 Sol、GPT-5.6 Luna，以及开放权重的 Kimi K3。</li>
+<li>框架：Claude Code、Codex，以及只有四个工具的 Pi。Cursor CLI 只在部分组合上做了端到端对比，因为它不提供逐次调用的记录。</li>
+<li>基准：SWE-bench Lite、Terminal-Bench 2.0、Terminal-Bench 4.0、Terminal-Bench Science 0.1。</li>
+</ul>
+<p>论文把 SWE-bench Lite 和 Terminal-Bench 2.0 归为“短任务”——中位一次运行约两分钟；把 Terminal-Bench 4.0 和 Terminal-Bench Science 归为“长任务”，后者中位要跑约两小时。这个区分不是装饰，后面的账单结构会随它翻转。</p>
+<p>实验的控制也说明了他们想回答什么：固定模型、固定任务、对齐推理力度，先比较整套框架；再把框架拆成五个部件，一次只改一个，看成本和成功率各自怎么动。论文自己的比喻是，模型是编码智能体的 CPU，框架是它的操作系统：工具集是系统调用，上下文是内存管理，超时控制是执行监控，子智能体是进程。</p>
+<h2 id="换框架，成功率几乎不动"><a href="#换框架，成功率几乎不动" class="headerlink" title="换框架，成功率几乎不动"></a>换框架，成功率几乎不动</h2><p>先把最反直觉的一组数放出来。</p>
+<p>论文统计了“固定模型、换框架”和“固定框架、换模型”两种情况下的波动。把三个基准合起来看，成功率的波动在换框架时只有换模型时的约九分之一；成本上，换框架带来的波动约为换模型的 1&#x2F;3。短任务上这个差距更极端：成功率的框架间波动与模型间波动之比是 0.04。到了长任务 Terminal-Bench 4.0，比值升到 0.16——框架开始影响能不能做成了，但仍是小头。</p>
+<p>一个具体的例子：Claude Fable 5 在 Terminal-Bench 4.0 上，Claude Code 的成本是 Pi 的 2.1 倍，成功率没有统计上可检测的差异。而只声明四个工具的 Pi，在每一个基准上都落在“成本—成功率”的帕累托前沿上。论文还发现，模型放到别家框架里跑，成功率往往仍然有竞争力，成本还更低。</p>
+<p>作者判断：这组结果把“选型”拆成了两件事。模型决定能不能做对，框架决定做对要花多少钱。日常讨论里这两件事经常被压成一句“哪家智能体更强”，于是框架的成本差异被模型的光环盖住了。</p>
+<p>还有一个例外值得记住：在长任务上，成功率确实会出现差异，而差异的一部分来自模型自己给不了的系统级能力，比如把过大的图片缩小后再送进上下文、把卡死的命令掐断。这些不是提示词技巧，是框架才能做的事。这一点后面还会回来。</p>
+<h2 id="短任务收在固定头部，长任务收在滚动上下文"><a href="#短任务收在固定头部，长任务收在滚动上下文" class="headerlink" title="短任务收在固定头部，长任务收在滚动上下文"></a>短任务收在固定头部，长任务收在滚动上下文</h2><p>现在看钱具体花在哪。</p>
+<p>论文把每套框架相对 Pi 的“额外成本”拆成几块：工具定义、其他前缀（系统提示等）、工具输出、更早的模型回复、以及输出 token。结论是结构性的，不是一句“Claude Code 更贵”。</p>
+<p>短任务 SWE-bench Lite 上，Claude Code 相对 Pi 的额外成本里，前缀占了 88%–94%（Fable 5 和 Opus 4.8 两对）。其中仅工具定义一项，Fable 5 就占 66%，Opus 4.8 占 68%。换句话说，短任务里贵出来的部分，几乎全在“每次调用都重发的那段固定文本”。</p>
+<p>长任务 Terminal-Bench 4.0 上，结构反了过来。以 Fable 5 的 Claude Code 相对 Pi 的额外成本为例：工具定义 6%、其他前缀 17%，两项合计 23%；而更早的模型回复 45%、工具输出 6%，累积上下文合计 51%；输出 token 另占 25%。长任务里贵出来的，主要是一路滚大的历史和输出。</p>
+<p>这两个数字并不矛盾，因为它们量的是不同的东西。前缀是每次调用都交一次的固定费用：系统提示多长、工具定义多长，乘以调用次数。累积上下文是滚动费用：任务越久、轮次越多，历史越长，每一次调用都要把越来越长的那段再送一遍。论文专门定义了一个“交叉点”——累积上下文的总花费超过前缀总花费的那一次调用。</p>
+<p>交叉点把两套费用分出了先后。用 Claude 系列模型跑 SWE-bench Lite，Claude Code 只有 14% 的运行越过了交叉点，Codex 是 79%，Pi 是 97%。到 Terminal-Bench 4.0，Claude Code 有 79% 的运行越过了。原因很直白：Claude Code 的前缀大，固定费用高，要跑很多轮，累积上下文才追得上。</p>
+<p>作者判断：同一套框架，在两份账单上可以扮演两个角色。短任务里，它最贵的是固定头部；长任务里，它最贵的是让历史越滚越长。所以“哪套框架更省”没有单一答案，必须先问任务有多长。用短任务的数据去推长任务，或者反过来，都会得到看似确凿、其实错位的结论。</p>
+<h2 id="账单里有一项是没被调用的工具"><a href="#账单里有一项是没被调用的工具" class="headerlink" title="账单里有一项是没被调用的工具"></a>账单里有一项是没被调用的工具</h2><p>上面那笔“工具定义”还有更扎眼的一层：很多定义，模型整轮都不会调用。</p>
+<p>论文统计了 Claude Code 每个模型下“从未被调用过的工具定义”占成本的比例：SWE-bench Lite 上是 9%–31%，Terminal-Bench 4.0 上是 3%–12%。这些定义包括多智能体工作流、设计系统同步、定时任务、定时唤醒、工作树管理等。它们被写进每一次请求，不管这一轮用不用得上。作为对照，Pi 只声明四个工具，而四个都被调用过。</p>
+<p>还有一组更干净的对照。研究者只把 Codex 的工具描述改短，工具名、参数结构、顺序、处理逻辑都不动，每段描述换成更简洁的写法。结果每次运行第一次调用的输入少了 492 个 token，相当于 Sol 首调用输入的 5%、Luna 的 6%。他们另做了一次理解测试：让 Sol 只看描述回答 39 个关于工具的问题，每个问三遍，改短前后的描述都是 117 题全对。也就是说，省下的是文字，不是信息。</p>
+<p>子智能体是另一笔。论文在 Codex 上把子智能体打开，与默认指令对照，固定 GPT-5.6 Sol：</p>
+<table>
+<thead>
+<tr>
+<th>基准（推理力度）</th>
+<th>每次运行成本</th>
+<th>倍数</th>
+<th>成功率变化</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>TB2（high）</td>
+<td>$0.93 → $2.84</td>
+<td>3.0×</td>
+<td>−3.3 个百分点</td>
+</tr>
+<tr>
+<td>SWE-bench Lite（max）</td>
+<td>$1.12 → $26.93</td>
+<td>24.1×</td>
+<td>−4.4 个百分点</td>
+</tr>
+<tr>
+<td>TB-Science（max）</td>
+<td>$8.67 → $123.26</td>
+<td>14.2×</td>
+<td>+4.4 个百分点</td>
+</tr>
+</tbody></table>
+<p>论文对成功率的判定用了 95% 区间：SWE-bench Lite 那一行是 [−11.1, 0]，按论文自己 ±10% 的相近标准算“差不多”；TB-Science 那一行是 [−15.6, +26.7]，区间跨过零，同样读不出确定收益。论文的原话是，一次改动最多可以把成本抬高 24 倍，却没有统计上可检测的成功率提升。</p>
+<p>作者判断：工具和子智能体不是能力倍增器，首先是一笔每轮重复计费的固定开销。要证明它们值，得拿出成功率的差异；这次实验里，大多数时候拿不出来。真正撑住成功率的，是另一类东西——能在模型之外执行的动作，比如掐断卡死的命令、处理过大的图片输入。</p>
+<h2 id="把自己的日志拆开看"><a href="#把自己的日志拆开看" class="headerlink" title="把自己的日志拆开看"></a>把自己的日志拆开看</h2><p>论文的方法不只停在纸上。作者把同一套拆账方法做成了开源工具，读的是 Claude Code、Codex、Pi 已经留在本机的会话日志，在本地计算，不发起模型调用，因此分析本身不产生费用。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 汇总本机所有会话，并在浏览器里打开看板</span></span><br><span class="line">uvx harnesstax all --open</span><br></pre></td></tr></table></figure>
+
+<p>接入单个会话更直接：Claude Code 和 Pi 里装插件后输入 <code>/ht</code>，Codex 里输入 <code>ht</code>，就能看到当前这次会话的成本构成。</p>
+<p>作者建议：拿到自己的看板后，别急着看总额，按顺序看三件事。</p>
+<p>第一，前缀和累积上下文各占多少。这一项决定你的任务是“短任务型”还是“长任务型”。如果你的运行大多在十几次调用以内，省钱的杠杆在系统提示和工具定义；如果动辄几十上百轮，杠杆在上下文管理和压缩策略。</p>
+<p>第二，有多少成本花在从未被调用的工具上。这一项最容易改：关掉不用的工具、缩短描述，通常不需要牺牲能力。论文里那次只改描述的实验，就是一次几乎零风险的减法。</p>
+<p>第三，子智能体花了多少、换来了什么。这一项最需要证据：把开、关两种配置放在同一批任务上比成功率，别只看它让流程看起来更“工程化”。</p>
+<p>需要说明的是，这个工具拆的是你自己的日志，不是重跑基准；论文里的百分比是基准任务上的形状，不是你的工作负载。你自己的分布可能完全不同，这正是要亲手拆一遍的理由。</p>
+<p>这和我此前写过的两篇可以接起来看。<a href="https://eanfs.github.io/2026/12/10/multi-model-cache-economics/">《多模型接力省下的钱，来自那个没被换掉的模型》</a>讲的是“别换掉手里有上下文的模型”；这篇讲的是“就算不换模型，外壳每轮重发的东西也在计费”。<a href="https://eanfs.github.io/2026/12/09/token-price-anatomy/">《一年便宜了 84%，价目表只解释了 3 个点》</a>讲的是单价解释不了账单；这篇给出了另一半解释：账单的形状由调用次数和每次送进去的内容决定。</p>
+<h2 id="论文没回答的部分"><a href="#论文没回答的部分" class="headerlink" title="论文没回答的部分"></a>论文没回答的部分</h2><p>第一，四个基准都是公开的，模型可能在训练时见过这些任务，这会掩盖框架之间的真实差异。论文自己把这条列为局限。</p>
+<p>第二，实验没有测用户体验、安全性和真实用户会话。交互式功能——补全、预览、人工确认——可能值那份钱，但这次的指标里没有它们的位置。</p>
+<p>第三，只深入比较了三套通用框架，Cursor CLI 只做了部分组合的端到端对比。生产里还有别的框架，结论不能直接外推。</p>
+<p>第四，和公开榜单对不上。论文在 Terminal-Bench 4.0 上，多数模型在榜单所用框架里的分数低于榜单公布值；拒绝回答怎么计分，榜单也没说明；他们跑的是 Terminal-Bench 2.0，而 2.1 改了 89 道题里的 28 道。这些差异论文都摊开了，但也提醒读者：不同来源的分数不能直接拼。</p>
+<p>第五，出工具的团队和写论文的团队是同一批人。这不构成问题，方法是公开的，代码也公开；但读的时候要知道，工具的宣传口径与论文的结论是一体的。</p>
+<p>作者判断：这些数字支持的结论是窄的——在可自动判分的终端任务上，额外的框架复杂度很少换来可检测的成功率提升。它不支持“框架不重要”。安全边界、可观测性、团队协作、审计留痕，这些维度没有被这次评测计价，而它们恰恰是很多团队愿意为框架付钱的理由。</p>
+<h2 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h2><p>如果一项功能在这批评测里从没被触发，却每次都进了请求，那它买的不是能力，是选项。选项本身没有错，问题在于它按次收费：你为“可能用得上”付的是“每一轮都付”。</p>
+<p>模型换代时，先动的是能不能做对；框架换代时，先动的是账单。把这两本账分开记，选型时才不会用一次榜单的名次，去回答一个关于成本的问题。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">37 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">49 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%9E%E9%AA%8C%E6%98%AF%E6%80%8E%E4%B9%88%E6%91%86%E7%9A%84"><span class="toc-number">1.</span> <span class="toc-text">实验是怎么摆的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8D%A2%E6%A1%86%E6%9E%B6%EF%BC%8C%E6%88%90%E5%8A%9F%E7%8E%87%E5%87%A0%E4%B9%8E%E4%B8%8D%E5%8A%A8"><span class="toc-number">2.</span> <span class="toc-text">换框架，成功率几乎不动</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9F%AD%E4%BB%BB%E5%8A%A1%E6%94%B6%E5%9C%A8%E5%9B%BA%E5%AE%9A%E5%A4%B4%E9%83%A8%EF%BC%8C%E9%95%BF%E4%BB%BB%E5%8A%A1%E6%94%B6%E5%9C%A8%E6%BB%9A%E5%8A%A8%E4%B8%8A%E4%B8%8B%E6%96%87"><span class="toc-number">3.</span> <span class="toc-text">短任务收在固定头部，长任务收在滚动上下文</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%B4%A6%E5%8D%95%E9%87%8C%E6%9C%89%E4%B8%80%E9%A1%B9%E6%98%AF%E6%B2%A1%E8%A2%AB%E8%B0%83%E7%94%A8%E7%9A%84%E5%B7%A5%E5%85%B7"><span class="toc-number">4.</span> <span class="toc-text">账单里有一项是没被调用的工具</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8A%8A%E8%87%AA%E5%B7%B1%E7%9A%84%E6%97%A5%E5%BF%97%E6%8B%86%E5%BC%80%E7%9C%8B"><span class="toc-number">5.</span> <span class="toc-text">把自己的日志拆开看</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%BA%E6%96%87%E6%B2%A1%E5%9B%9E%E7%AD%94%E7%9A%84%E9%83%A8%E5%88%86"><span class="toc-number">6.</span> <span class="toc-text">论文没回答的部分</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E5%90%8E"><span class="toc-number">7.</span> <span class="toc-text">最后</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
