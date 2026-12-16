@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>同一套记忆跑三遍，同一批题能从 0 分走到 100 分 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 14 日 18:05—18:45（上海时间）。依据 NVIDIA 与 EPFL 的论文 DejaVuBench: Do Agents Learn from Exp,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">同一套记忆跑三遍，同一批题能从 0 分走到 100 分</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 14, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/14/agent-memory-seed-lottery/" title="同一套记忆跑三遍，同一批题能从 0 分走到 100 分" class="">同一套记忆跑三遍，同一批题能从 0 分走到 100 分</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    5.5k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    5 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0/" rel="tag">持续学习</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E6%99%BA%E8%83%BD%E4%BD%93%E8%AE%B0%E5%BF%86/" rel="tag">智能体记忆</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%AF%84%E6%B5%8B/" rel="tag">评测</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 14 日 18:05—18:45（上海时间）。依据 NVIDIA 与 EPFL 的论文 <em>DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</em>（arXiv:2612.10884v1，2026-12-07 提交，CC BY 4.0），读的是 arXiv HTML 全文版。作者是 Dongyang Fan、Alex Gronskiy、JP Vasseur、Besmira Nushi。作者没有复跑实验、没有拿到原始代码或日志，文中数字都照论文表格与正文转述；我读的 HTML 版没有附可运行代码或数据的链接，所以无法验证其可复现性。标注“作者判断”的部分是推论。</p>
+</blockquote>
+<p>先看一组数字。同一批 45 道费用计算题，同一套“让智能体自己写笔记”的文件记忆，只换随机种子，通过率是 <strong>0%、98%、100%</strong>。没有记忆的对照组，同样三道题的通过率是 7%、11%、9%。</p>
+<p>这不是段子，是论文附录 Table 10 里逐行列出的结果。让分数从 0 跳到 100 的，不是模型换了、任务换了、工具换了，而是智能体在第一道题上碰巧选了哪种“合计”的算法，并且把那个选择写进了笔记。</p>
+<h2 id="记忆把分数变成了抽签"><a href="#记忆把分数变成了抽签" class="headerlink" title="记忆把分数变成了抽签"></a>记忆把分数变成了抽签</h2><p>DejaVuBench 的体量值得先说清楚：6 个任务套件，覆盖数据科学、金融与 API 工作流、工单运营、算法优化和软件工程；每次运行要处理 6 到 3500 万新 token，远超 100 万 token 的上下文窗口；中间还会改规则、插无关任务。对比四种做法：无记忆各自独立做（control）、上下文里带着历史（ICL）、智能体自己维护 markdown 笔记（file store）、以及 Mem0 那种由脚手架抽取事实的存储。9 个模型，3 个随机种子。</p>
+<p>第一个结论就写在摘要里，措辞很克制：<strong>有记忆的运行，通过率跨种子的标准差最高到 41 个百分点；没有记忆的对照组，最高不超过约 5 个百分点。</strong></p>
+<p>看 Table 2 的一个例子。Claude Sonnet 5.5 在 APIArch 上，对照组 57.9（标准差 2.4）；换成文件记忆，31.8（标准差 39.8）；换成 Mem0，32.0（标准差 25.0）。也就是说，记忆不但没有稳定地加分，还把这个配置的分数打下去一截，同时把不确定性放大了十几倍。</p>
+<p>对照组并不是更强，只是更“平均”：每道题独立判断，某一道猜错只影响那一道。记忆的作用是把某一次的判断固定下来，后面几十道题都沿着它走。论文的 ICL 臂也出现同样的病，说明问题不在“用文件还是用向量库”，而在“复用”本身。</p>
+<h2 id="第一道题的猜测，成了后面所有题的规矩"><a href="#第一道题的猜测，成了后面所有题的规矩" class="headerlink" title="第一道题的猜测，成了后面所有题的规矩"></a>第一道题的猜测，成了后面所有题的规矩</h2><p>DABStep 那 45 道题的任务说明里，没有写清楚“一道交易同时匹配多条规则时，费用该怎么合并”。参考答案取的是全部相加——这是“total fees”最字面的读法。但文件记忆的 s42 种子在第一道题上取了平均，然后把这个做法写进笔记，后面每道题都照抄，最终 0%。s43 和 s44 取的是相加，于是 98% 和 100%。</p>
+<p>Mem0 那边反过来：s43 存了一条“只有通配 MCC 规则才算数”的笔记，结果 4%，而同一臂的 s42 是 93%。到了 APIArch 的返利任务，规则更隐蔽——可用余额等于 posted 减 holds 减账户准备金，不能减每单的准备金。三个文件记忆种子里，s42 和 s43 在第一次就把公式写错并且再没回头验证，0% 和 0%；s44 去 <code>/payouts/preview</code> 探了一次，看到全额 posted 被接受，才把正确规则写下来，80%。</p>
+<p>三颗种子，结局的差别发生在最开始那几分钟。论文把这类失败叫“复用未经验证的结论”，并指出一个更麻烦的事实：<strong>上下文继承（ICL）也会犯同样的错</strong>，所以换一个更贵的记忆后端并不能解决它。</p>
+<p>与之对照的是噪声。两个新套件各插了 100 道与业务无关的噪声任务，文件记忆在 PolicyDesk 有 64% 的边界把噪声原文读进了下一道核心题，在 APIArch 是 22%，ICL 几乎每次探测都能看到噪声——但论文说，没有发现任何一例核心任务失败可以直接归因于噪声。<strong>智能体很能容忍无关信息，却很不擅长把过时的规则改掉。</strong> 这两件事经常被混为一谈，实际上一个偏“检索干扰”，一个偏“记忆卫生”。</p>
+<h2 id="省下的-token-是真的，学到的经验不一定"><a href="#省下的-token-是真的，学到的经验不一定" class="headerlink" title="省下的 token 是真的，学到的经验不一定"></a>省下的 token 是真的，学到的经验不一定</h2><p>记忆确实省钱，这一点论文没有否认。Sonnet 5.5 在 APIArch 上，对照组每题输入约 40.8 万 token，文件记忆降到约 15 万；DeepSeek-V4.1-Flash 从约 175.8 万降到约 72.2 万。省下来的主要是“重新摸索环境”的开销，和 <a href="https://eanfs.github.io/2026/12/10/multi-model-cache-economics/">多模型接力省下的钱，来自那个没被换掉的模型</a> 里那种“用缓存摊薄重复计算”是同一类收益。</p>
+<p>问题在于，省 token 不等于做对题。论文的原话是，记忆可能让智能体<strong>更高效地沿着一条错误路线走下去</strong>。它还审计了 1 万多条记忆读写事件，发现 SWE-Marathon 里超过 80% 的“有用读取”是在恢复工作进度——把上一次的构建产物、脚本、笔记搬回来，而不是在诊断上一次为什么失败。这更像给智能体配了一块硬盘，而不是让它变聪明了一点。</p>
+<p>跨尝试重试的结论更直接。最多重试 10 次、只给“过&#x2F;不过”的二元反馈时，文件记忆对 GPT-6-Astra 只是追平独立抽 10 次（Best-of-10），对 Claude Opus 5.5 只多解出一道题。换成详细验证器反馈后，同样的记忆臂跳到 80.0% 和 93.3%，二元反馈下是 46.7% 和 60.0%。</p>
+<p><strong>这说明那 40 多个百分点的提升，主要来自反馈的粒度，不是记忆本身。</strong> 而且收益和能力绑定：在 SWE-Bench-Verified-Hard 的二元反馈设置里，Sonnet 5.5 和 GPT-6.1-Sol 靠记忆拿到了提升，GPT-6-Luna、Qwen3.8-27B 没有优势，Nemotron-3.5-Super-VL 反而变差。论文的说法是“自我改进是有条件的”。</p>
+<h2 id="用户说压缩会变笨，跑分说不会"><a href="#用户说压缩会变笨，跑分说不会" class="headerlink" title="用户说压缩会变笨，跑分说不会"></a>用户说压缩会变笨，跑分说不会</h2><p>论文里有一个我没预料到的对撞。作者在 NVIDIA 内部调查了 102 位智能体用户（2026 年 7—8 月），<strong>最常被报告的失败模式是上下文压缩（compaction）导致的退化</strong>。可实验里，很多 ICL 运行经历了超过 15 次压缩，通过率并没有随任务推进而下降；最长的 SWE-Marathon 上，带详细反馈的 ICL 和文件记忆打平。</p>
+<p>两种测量都不像在说谎。用户看到的是真实工作区里的长任务：文件多、依赖乱、路径绕；基准里的任务流是受控的，噪声是设计出来的，规则变化有明确时点。作者自己也把差异归到“基准可能没覆盖真实工作区的复杂与波动，或者用户把别的原因误记成了压缩”。</p>
+<p>这里值得停一下：<strong>当主观报告和受控指标打架时，先别急着选一个信。</strong> 它们测的可能根本不是同一件事。用户那边“压缩后变笨”的体感，可能是长任务里另一处错误在压缩之后才暴露；基准那边“压缩无害”，也可能是任务设计得太干净。作者没有替任何一方下判决，这个态度比结论本身更有参考价值。</p>
+<h2 id="作者判断：给记忆加一列“这条结论是怎么来的”"><a href="#作者判断：给记忆加一列“这条结论是怎么来的”" class="headerlink" title="作者判断：给记忆加一列“这条结论是怎么来的”"></a>作者判断：给记忆加一列“这条结论是怎么来的”</h2><p>这篇论文最锋利的地方，不是“记忆不可靠”这个结论，而是它把“不可靠”定位到了具体的一句话上：<strong>记忆保存的是结论，不保存这个结论当时只是猜测。</strong></p>
+<p>一条写着“ALWAYS try refund first for EU”的笔记，和一条写着“我在第 7 题上试过一次，退款请求被 API 拒绝，原因未知”的观察，在文件系统里长得一样，检索出来也一样好用。可前者是规则，后者是证据；前者被复用会放大错误，后者被复用会提醒人重测。论文里 Mem0 存的是观察而不是规则，结果每个种子都要在每道题上重新做判断——方差反而来自“每次都重新猜”，而不是“一次猜错后面全错”。两种失败恰好是同一枚硬币的两面。</p>
+<p>如果要把智能体记忆接进真实流程，我觉得下面四件事比挑哪个记忆库更值得先做（作者判断）：</p>
+<ol>
+<li><strong>至少跑三个种子，报分布，不报单次。</strong> 论文里同一个配置能从 0% 到 100%，单次演示的“提升 20 个点”没有统计意义。这和验收报告里只贴一张成功截图是同一类问题。</li>
+<li><strong>把笔记分成“观察”和“规则”两类。</strong> 规则必须带来源：哪道题、哪次验证、什么结果。没有来源的规则，退回成观察。</li>
+<li><strong>给规则加一条“重估触发”。</strong> 环境改了就作废旧规则，而不是等它把后面几十道题带偏。论文里 s42 和 s43 的返利公式从第一题错到最后一题，中间没有任何机制提醒它们回头。</li>
+<li><strong>比较对象要是独立重试，不是无记忆单跑。</strong> 想知道记忆有没有让人“学到”，得和 Best-of-N 比；否则你测到的可能只是多给了几次机会。</li>
+</ol>
+<h2 id="这篇论文没证明的事"><a href="#这篇论文没证明的事" class="headerlink" title="这篇论文没证明的事"></a>这篇论文没证明的事</h2><p>作者把边界写得很清楚，我也照抄几条：</p>
+<ul>
+<li>只有 3 个随机种子，跨种子标准差的估计本身就不稳；41 个百分点是一个上限值，不是每个配置的常态。</li>
+<li>用户调查只来自 NVIDIA 一家公司，作者自己说“当作动机，不当作代表性样本”。</li>
+<li>环境是受控的合成套件，真实工作区的杂糅程度没有覆盖。</li>
+<li>Mem0 抽取记忆所用的 token 没有计入成本，所以它的“省 token”被高估了一点。</li>
+<li>文件记忆的笔记是 markdown，覆盖、删除、重写都由智能体自己决定；换成别的存储形态，结论可能变。</li>
+</ul>
+<p>论文最后一句写得很老实：它提供的是一个“研究累积经验何时能带来可靠改进”的测试台，而不是对真实部署的判决。</p>
+<h2 id="结尾"><a href="#结尾" class="headerlink" title="结尾"></a>结尾</h2><p>我们习惯把“智能体会记笔记”当成能力升级。这篇论文提醒的是另一面：<strong>笔记会把一次偶然的猜测变成一条长期生效的规矩，而系统里没有任何字段记录“这只是猜测”。</strong></p>
+<p>记忆系统真正缺的，可能不是更大的库、更聪明的检索，而是一列 provenance——这条结论从哪来、验证过没有、什么时候该作废。没有这一列，跑分再高也只是把抽签的签筒换大了一点。</p>
+<p>同一套记忆跑三遍，0 分、98 分、100 分。这三个数字放在一起，比任何一个单独的数字都更接近真相。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">39 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">55 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%AE%B0%E5%BF%86%E6%8A%8A%E5%88%86%E6%95%B0%E5%8F%98%E6%88%90%E4%BA%86%E6%8A%BD%E7%AD%BE"><span class="toc-number">1.</span> <span class="toc-text">记忆把分数变成了抽签</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AC%AC%E4%B8%80%E9%81%93%E9%A2%98%E7%9A%84%E7%8C%9C%E6%B5%8B%EF%BC%8C%E6%88%90%E4%BA%86%E5%90%8E%E9%9D%A2%E6%89%80%E6%9C%89%E9%A2%98%E7%9A%84%E8%A7%84%E7%9F%A9"><span class="toc-number">2.</span> <span class="toc-text">第一道题的猜测，成了后面所有题的规矩</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%9C%81%E4%B8%8B%E7%9A%84-token-%E6%98%AF%E7%9C%9F%E7%9A%84%EF%BC%8C%E5%AD%A6%E5%88%B0%E7%9A%84%E7%BB%8F%E9%AA%8C%E4%B8%8D%E4%B8%80%E5%AE%9A"><span class="toc-number">3.</span> <span class="toc-text">省下的 token 是真的，学到的经验不一定</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%94%A8%E6%88%B7%E8%AF%B4%E5%8E%8B%E7%BC%A9%E4%BC%9A%E5%8F%98%E7%AC%A8%EF%BC%8C%E8%B7%91%E5%88%86%E8%AF%B4%E4%B8%8D%E4%BC%9A"><span class="toc-number">4.</span> <span class="toc-text">用户说压缩会变笨，跑分说不会</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BD%9C%E8%80%85%E5%88%A4%E6%96%AD%EF%BC%9A%E7%BB%99%E8%AE%B0%E5%BF%86%E5%8A%A0%E4%B8%80%E5%88%97%E2%80%9C%E8%BF%99%E6%9D%A1%E7%BB%93%E8%AE%BA%E6%98%AF%E6%80%8E%E4%B9%88%E6%9D%A5%E7%9A%84%E2%80%9D"><span class="toc-number">5.</span> <span class="toc-text">作者判断：给记忆加一列“这条结论是怎么来的”</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E7%AF%87%E8%AE%BA%E6%96%87%E6%B2%A1%E8%AF%81%E6%98%8E%E7%9A%84%E4%BA%8B"><span class="toc-number">6.</span> <span class="toc-text">这篇论文没证明的事</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BB%93%E5%B0%BE"><span class="toc-number">7.</span> <span class="toc-text">结尾</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
