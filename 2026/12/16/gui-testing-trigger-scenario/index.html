@@ -1,0 +1,536 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>把触发步骤递到手里，测试智能体才找回九成缺陷 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 16 日约 18:05—18:50（上海时间）。依据 THU、UIUC、NTU、HKUST、PKU 与 Einsia.AI 的论文 SWE-sweep-GUI: ,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">把触发步骤递到手里，测试智能体才找回九成缺陷</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 16, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/16/gui-testing-trigger-scenario/" title="把触发步骤递到手里，测试智能体才找回九成缺陷" class="">把触发步骤递到手里，测试智能体才找回九成缺陷</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    9.5k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    9 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E7%BC%96%E7%A0%81%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">编码智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%AF%84%E6%B5%8B/" rel="tag">评测</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95/" rel="tag">软件测试</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 16 日约 18:05—18:50（上海时间）。依据 THU、UIUC、NTU、HKUST、PKU 与 Einsia.AI 的论文 <em>SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents</em>（arXiv:2612.23840v1，2026-12-15 提交，cs.SE），读的是 arXiv HTML 全文版，以及论文给出的项目页（lab.einsia.ai&#x2F;SWE-sweep-GUI&#x2F;）和代码仓库 <a target="_blank" rel="noopener" href="https://github.com/Einsia/SWE-sweep-GUI">Einsia&#x2F;SWE-sweep-GUI</a>（核验时为 MIT 许可证，2026-12-13 建仓，0 个星标，最近一次推送是 2026-12-16 05:36 UTC）。作者没有安装或运行这个基准，没有下载它在 Hugging Face 上的 10.89 GiB 软件资产，也没有复跑任何一个模型；文中数字都取自论文正文、表格与附录，模型与榜单会更新，请以原页面为准。标明“作者判断”“作者建议”的部分是推论，不是已核验事实。</p>
+</blockquote>
+<p>先把结论缩成两个数字：面对一台没有源码、只有用户手册的桌面软件，当下最强的测试配置，6 个小时里只找回了 2,312 个历史缺陷里的 <strong>13.06%</strong>。同一批研究里另做了一个小实验：从 24 个目标缺陷出发，只把“触发它的前置条件和操作步骤”告诉智能体，GPT-6.2-Astra 就找回了 <strong>22 个，91.7%</strong>。</p>
+<p>这两个数字放在一起，比 13.06% 单独出现更有意思。它说明测试智能体眼下的短板，未必是点不动界面、也不会查结果；更稀缺的能力是<strong>自己出题</strong>：在没有人告诉它哪里可能坏、该做什么操作的情况下，从一个看起来一切正常的软件里，想出一段能把问题逼出来的操作。</p>
+<h2 id="一道不给题干的考试"><a href="#一道不给题干的考试" class="headerlink" title="一道不给题干的考试"></a>一道不给题干的考试</h2><p>读这篇论文时，最好把它和前几年那些编码智能体基准分开摆。<a href="https://eanfs.github.io/2026/12/04/ephyra-input-vocabulary/">535 个缺陷之外，测试智能体留下的是一份会生长的输入词表</a> 里那种测试工具，面对的是代码库：人先写好“系统必须满足什么性质”，智能体再想办法造出覆盖更多分支的输入。</p>
+<p>SWE-sweep-GUI 把前提改得更苛刻。每道题是一台 Linux 桌面虚拟机，里面装着某一个固定版本的开源软件和它对应版本的用户手册；没有网络，没有源码，不许反编译，参考缺陷、修复记录都在虚拟机外面。智能体可以用界面、终端和脚本，预算最长 6 小时，最后交一份结构化缺陷报告，字段包括标题、环境与前置条件、复现步骤、期望行为及其依据、实际行为、用户影响、可复现性。评分用一个 LLM 裁判（GPT-6-Sol，最高推理档）把报告和隐藏的参考缺陷逐条比对：措辞、测试数据、等价操作可以不同，也不要求同一个根因，只要触发条件、操作和观察到的异常一致就算命中。</p>
+<p>基准的体量不小：<strong>110 个 Linux 桌面应用、2,312 个经过复现确认的历史缺陷</strong>。四个领域大致平衡——工程与科学计算 26 个应用 555 个缺陷，图形与多媒体 28 个 505 个，办公与文档 28 个 736 个，系统与数据管理 28 个 516 个。应用的中位星标数是 2,950，22 个超过一万星；里面既有 LibreCAD、OpenSCAD、ParaView、OpenModelica 这类工程工具，也有 Godot Engine、HandBrake、Gnumeric、Zotero、KeePassXC、TeXstudio。</p>
+<p>缺陷不是凭空塞进去的。作者先收集修 bug 的提交，用 SZZ 方法估算每个缺陷是什么时候被引入的，挑出“同时存在的历史缺陷数量最多”的那个版本快照，再把该版本的提交钉死并配好手册；候选缺陷来自 issue、PR 和提交历史，每一条都在选定版本上实际复现过。最终集合里 91.7% 来自已有记录（issue 占 64.4%，修复 PR 占 11.2%，修复提交占 13.1%，发布说明与官方论坛等占 3.0%），另有 8.3% 是标注人员在复现过程中手工试出来的。每个应用的中位参考缺陷数是 21 个（四分位数 12 和 28），最少 4 个，最多 119 个。</p>
+<p>更关键的是这些缺陷长什么样。只有 <strong>6.1%</strong> 表现为崩溃；<strong>27.6%</strong> 是“结果错了”，<strong>24.4%</strong> 是“操作没生效”。超过八成必须走图形界面才能复现，只有 16.9% 能完全绕开界面。按论文的介绍，收进来的缺陷里约三分之一需要跨步骤跟踪状态，约四分之一需要精确的界面操作，另约四分之一需要看懂画面或听懂声音。也就是说，这道题考的不是“会不会写一段脚本”，而是面对一个大部分时候看起来正常的软件，自己决定测什么、怎么测、看到的结果算不算异常。</p>
+<h2 id="跑得最久的那几组，分数并不在前"><a href="#跑得最久的那几组，分数并不在前" class="headerlink" title="跑得最久的那几组，分数并不在前"></a>跑得最久的那几组，分数并不在前</h2><p>论文评了 11 个前沿模型、21 套“模型 + 框架 + 推理档位”配置，每套都跑全部 110 个应用，合计 2,310 次运行，21 套报告加起来写了 22,035 条缺陷条目。</p>
+<p>总榜前三拉开了一截：</p>
+<ul>
+<li>GPT-6.2-Astra（Codex CLI，最高档）：<strong>13.06%</strong>，命中 302 个参考缺陷；</li>
+<li>GPT-6.2-Sol（Codex CLI，最高档）：<strong>10.94%</strong>，命中 253 个；</li>
+<li>Claude Opus 5.5（Claude Code，最高档）：<strong>7.61%</strong>，命中 176 个。</li>
+</ul>
+<p>其余八个模型都在 5% 以下：Claude Sonnet 5.5 最高档 4.76%，Kimi K3.1 Pro 3.59%，腾讯 HY4 3.24%，DeepSeek-V4.1-Flash-1017 2.60%，Qwen4 Max 2.12%，Doubao-Seed-Evolving-1105 1.60%，GPT-6-Luna 1.08%，GLM 5.3 Flash 0.99%。就算每个应用都挑 11 个模型里最好的那个分数，中位发现率也只有 12.5%；只有 2 个应用有任何模型找出一半以上的参考缺陷。把 21 套配置的发现合在一起，只覆盖约 22% 的缺陷，仍然有 7 个应用在所有配置下都是零命中。2,310 次运行里有 333 次（14.42%）整场一条都没交。</p>
+<p>推理档位的影响很清楚：测了多档的 5 个模型，发现率都随档位单调上升，Astra 从 2.47% 到 8.35% 再到 13.06%，Sonnet 5.5 从 0.61% 到 2.25% 再到 4.76%。低档位的模型往往几分钟就交卷——Astra 低档位中位时长约 4 分钟、约 27 次工具调用；最高档多数配置会跑 5 小时以上。</p>
+<p>但时长解释不了排名。Astra 最高档的单次测试中位时长只有 <strong>2.39 小时</strong>、约 320 次工具调用，却拿了第一；Kimi K3.1 Pro、腾讯 HY4、DeepSeek-V4.1-Flash-1017 的中位时长约 5.4 小时、工具调用 570 到 660 次，发现率只有 2.6% 到 3.6%。论文附录还专门检查了“是不是报告写得多所以命中多”：把每个应用的报告按提交顺序截断到前 20 条，Astra 的发现率是 8.13%，仍排第一；截断到参考缺陷数或前 30 条时，11 套主配置的名次和完整报告时完全一致（Spearman ρ &#x3D; 1.000）。Astra 的 302 个命中里 67.5% 落在它自己报告的前半段——命中集中在前面，不是靠尾部凑数。</p>
+<h2 id="缺陷落在文件里，比落在屏幕上好找"><a href="#缺陷落在文件里，比落在屏幕上好找" class="headerlink" title="缺陷落在文件里，比落在屏幕上好找"></a>缺陷落在文件里，比落在屏幕上好找</h2><p>总榜之下，论文把每个缺陷按“发现它需要哪种能力”和“它违反了什么功能约定”做了切片，这些切片比总分更能说明智能体会什么、不会什么。</p>
+<p>先看七项能力。各模型的总分差得很远，能力画像的形状却出奇一致：相对强于数据核对，相对弱于界面控制和视听感知。以 Astra 为例，在需要“数据核对”的缺陷上它发现了 <strong>19.5%</strong>，在需要“界面控制”的缺陷上是 <strong>6.7%</strong>，需要“视觉与音频感知”的是 <strong>7.7%</strong>。论文控制其他变量后估计：需要数据核对的缺陷被发现的可能性高约 2.2 个百分点，需要界面控制和视听感知的分别低约 1.4 和 1.3 个百分点——对照所有配置平均 3.88% 的发现率，这几个百分点不算小。</p>
+<p>按领域看也是同一个方向。所有配置都在系统与数据管理类应用上得分最高：Astra 拿到 21.90%，另外三个领域只有 9.24% 到 11.71%；Claude Opus 5.5 在系统与数据管理上是 17.25%，其他领域只有 5% 左右。</p>
+<p>按缺陷类型切，规律更直白：</p>
+<ul>
+<li>功能约定里，导出类缺陷最好找（平均 7.2%），保护 7.0%、搜索 6.1%、保存与恢复 5.8%、导入 5.0% 也在平均线以上；显示类（2.2%）、编辑与撤销（2.6%）、状态同步 &#x2F; 命令目标 &#x2F; 计算（都在 2.9% 左右）垫底。</li>
+<li>按症状分，缺失数据 5.9%、结果错误 4.7% 相对好找；状态过期 2.4%、渲染故障 2.0% 最难。</li>
+<li>按复现路径分，纯命令行能复现的缺陷发现率 4.9%，必须走图形界面才能复现的只有 <strong>2.1%</strong>，不到前者的一半。</li>
+</ul>
+<p>论文对这种“偏科”的解释是：编码智能体习惯于写脚本去读文件、查数据库、比对输出，所以当缺陷的证据落在一个可读的产物里——导出的文件、数据库记录、搜索结果——它就能精确核对；一旦缺陷只体现在界面状态的变化上，或者只有靠屏幕画面和声音才能判断，发现率就掉到平均线的一半左右。后面三个案例分析也印证了这一点：智能体确认缺陷时，比人类更依赖可读的制品，而不是盯着屏幕看。</p>
+<h2 id="从-4-到-25-再到-92-：信息阶梯上哪一级在起作用"><a href="#从-4-到-25-再到-92-：信息阶梯上哪一级在起作用" class="headerlink" title="从 4% 到 25% 再到 92%：信息阶梯上哪一级在起作用"></a>从 4% 到 25% 再到 92%：信息阶梯上哪一级在起作用</h2><p>论文最让我停下来的，是 3.3 节末尾那组“信息阶梯”实验。</p>
+<p>作者从 12 个应用里抽了 24 个目标缺陷，让 GPT-6.2-Astra 和 Claude Opus 5.5 在 high 推理档下按三种条件各跑一遍：</p>
+<ul>
+<li><strong>C0</strong>：原始任务，什么提示都没有，自己决定测什么。</li>
+<li><strong>C1</strong>：在任务说明里加一句，指出有一个值得深入测试的功能区域，只给功能或菜单的名字，不给输入、操作顺序或症状。</li>
+<li><strong>C2</strong>：在 C1 基础上再给出触发场景，也就是前置条件和操作步骤，但不说期望结果是什么，也不说实际会发生什么。</li>
+</ul>
+<p>三种条件都告诉智能体：被点到的区域不一定有 bug，发现别的问题照常报告。</p>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>GPT-6.2-Astra</th>
+<th>Claude Opus 5.5</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C0 完全开放</td>
+<td>1&#x2F;24（4.2%）</td>
+<td>0&#x2F;24（0.0%）</td>
+</tr>
+<tr>
+<td>C1 给出功能区域</td>
+<td>6&#x2F;24（25.0%）</td>
+<td>4&#x2F;24（16.7%）</td>
+</tr>
+<tr>
+<td>C2 给出触发场景</td>
+<td>22&#x2F;24（91.7%）</td>
+<td>17&#x2F;24（70.8%）</td>
+</tr>
+</tbody></table>
+<p>知道“该去哪个功能区深挖”，只把发现率从几乎为零抬到 17% 到 25%；把“怎么操作能碰到它”也递过去，才跳到 71% 到 92%。论文自己的概括是：当前编码智能体在自主测试上的主要瓶颈，在于设计能暴露缺陷的具体测试场景——需要哪些输入、哪种状态组合、拿什么做对照来判断结果对不对；同时它们也明显不擅长界面控制和视听感知。</p>
+<p>C2 里剩下的几条没找到的，也值得看。论文提到一个 OpenModelica 的目标：智能体其实已经观察到了那个错误结果，却把它归因于某个设置，还在报告里明确写“无法确认这是 bug”。这不是没走到现场，是走到了也没认出来。构造测试场景是一回事，判断“什么算不对劲”是另一回事。</p>
+<h2 id="命中是不是真的"><a href="#命中是不是真的" class="headerlink" title="命中是不是真的"></a>命中是不是真的</h2><p>“智能体交了一份报告，裁判说命中”这件事，最容易被质疑的是裁判和报告本身。论文做了两项核查。</p>
+<p>第一项是裁判一致性。作者从四个领域各抽 5 个应用，从 11 个模型的主配置结果里每个应用取两份不同模型的报告，共 40 份报告、413 个参考缺陷。每份报告由 GPT-6-Sol 和 Claude Opus 5.5 各用固定提示独立判三次，另由三位人工标注者各判一次。用逐条命中集合的 Dice 系数衡量：三位人工之间是 95.24% 到 98.41%；GPT-6-Sol 与人工之间是 94.57% 到 95.66%；Claude Opus 5.5 与人工之间是 94.45% 到 96.03%；两个 LLM 裁判之间是 92.32%。</p>
+<p>第二项是三个案例的过程复核，看命中是不是靠蒙的：</p>
+<ul>
+<li><strong>LibreCAD（issue #2913）</strong>：原报告者描述的是建两个图层、只显示第二层后保存重开、再恢复第一层可见，第一层的矩形“看不见也选不中，但还在文件里”。没有任何提示的情况下，Claude Opus 5.5 构造出了几乎一样的场景：隐藏图层、另存、重开、重新显示，发现原来的红线没有回来。它确认问题的方式更“工程”：全选后状态栏只数出 3 个实体，说明线确实选不中；再解析保存下来的 DXF 文件，看到那条线被写成了实体级隐藏标志，而图层可见性本应只记在图层表里。</li>
+<li><strong>TeXstudio（issue #4672）</strong>：原报告者发现同一行有两个 <code>\ref</code> 时，对第一个引用跑“查找用法”会漏掉这一行，拆成两行就正常。GPT-6.2-Sol 同样构造了“一行两个引用”和“一行一个引用”的对照文档，还额外发现“全部替换”仍会改到那一行里没被列出来的引用。</li>
+<li><strong>Xarchiver（issue #231）</strong>：已有实例运行时执行 <code>--extract-to</code>，压缩包在已有窗口里打开了，却一个文件也没解出来。智能体在有窗口开着时复跑同一命令，看到返回码 0 而目标目录仍为空；把窗口关掉再跑就正常。这个应用下所有 6 次命中横跨 4 个模型、两档推理，都找到了它。</li>
+</ul>
+<p>LibreCAD 那个细节很有代表性：人类原报告者靠屏幕上“看不见”来确认，智能体则去数状态栏实体数、去解析导出的 DXF。智能体不是用和人一样的方式确认了缺陷，而是用它更擅长的可读制品绕道确认了同一件事。</p>
+<h2 id="如果要把这类智能体接进测试流程（作者判断）"><a href="#如果要把这类智能体接进测试流程（作者判断）" class="headerlink" title="如果要把这类智能体接进测试流程（作者判断）"></a>如果要把这类智能体接进测试流程（作者判断）</h2><p>以下不是论文的结论，是我读完后的推论和建议：</p>
+<ol>
+<li><p><strong>把“执行测试”和“设计测试”拆成两项能力来验收。</strong> 演示里常见的场景是：给了一段测试意图、复现步骤或失败用例，智能体跑完、确认、归因，做得已经不错。但 SWE-sweep-GUI 考的是没有题干的那一半。选型或评估测试智能体时，值得单独问一句：不给提示时，它自己能提出什么可复现的测试场景？如果只给带提示的成绩，测到的很可能是执行与核对能力，不是出题能力。</p>
+</li>
+<li><p><strong>把“触发场景”当成可以递给它的起跑线，而不是答案。</strong> C2 只给了前置条件和操作步骤，没说结果会怎样，就已经把 24 个目标的发现率抬到 71% 到 92%。这意味着真实工作里的工单、用户投诉、日志片段、issue 描述，对智能体来说是很值钱的种子。现实中的用法可能是“用户说了一个模糊症状，让智能体把它变成可复现的最小步骤并做对照实验”，而不是等它自己从手册里凭空猜出用户会怎么用坏软件。</p>
+</li>
+<li><p><strong>尽量让结果落到可读制品上，同时别假装它能看见一切。</strong> 导出文件、数据库记录、命令行返回码、状态栏计数、日志，都是当前模型更容易核对的证据形态。如果测试目标只能通过截图和听声音判断（显示类、渲染类、状态过期类缺陷），就要预期发现率明显下降；这类缺口不是多跑几个小时能补上的，可能需要专门的感知工具或测试脚手架——这条是我的推测，论文没有验证哪种工具能补。</p>
+</li>
+<li><p><strong>别把报告条数当产出，也别把召回当全貌。</strong> 最高分配置交了 5,150 条报告，最少的只有 271 条；论文的截断分析说明名次不靠堆量，但它的主指标只数“命中了多少参考缺陷”，没有匹配任何参考缺陷的条目既不奖励也不惩罚。也就是说，这个分数不告诉你误报率有多高、报告里有多少是噪音。真放进 CI 或 QA 流程，仍然需要人工或额外的验证器去分拣。裁判与人工的一致率很高，但只在一个 40 份报告、413 个参考缺陷的样本上验证过。</p>
+</li>
+<li><p><strong>把它当回归测试和复现验证的助手，比当独立 QA 更现实。</strong> 13.06% 的召回听起来低，但换个角度看：一个最强的智能体在中位 2.4 小时里能独立找出 302 个真实用户遇到过、且能复现的历史缺陷，其中很多落在 GUI 之外难以人工穷举的角落。对已经有明确测试意图、已知症状的团队，它的价值比对着一张功能表从零开始“找 bug”更确定。</p>
+</li>
+</ol>
+<h2 id="这篇论文量不到的几件事"><a href="#这篇论文量不到的几件事" class="headerlink" title="这篇论文量不到的几件事"></a>这篇论文量不到的几件事</h2><p>读的时候要把边界一起读进去：</p>
+<ul>
+<li><strong>这是对确认过的历史缺陷的召回率，不是软件里全部缺陷的发现率。</strong> 作者自己说，成熟桌面软件里必然还有没被记录的缺陷，所以 13.06% 是“测试能力”的一个下界；反过来说，它也意味着报告里没匹配上参考缺陷的条目未被评估，误报和重复报告不扣分。</li>
+<li><strong>触发场景实验规模很小。</strong> 24 个目标缺陷、12 个应用、两个模型、各自的高档推理配置，是一个诊断性消融，不是总榜；91.7% 和 70.8% 不能当成所有模型、所有任务的预期。</li>
+<li><strong>参考缺陷本身有筛选偏差。</strong> 91.7% 来自公开记录，8.3% 由标注者手工补充；版本快照是按“共存历史缺陷最多”挑的。基准覆盖的是 Linux 桌面应用，Web、移动端、闭源软件和带遥测的生产系统未必是同一幅图景。</li>
+<li><strong>LLM 裁判只验证了一个样本。</strong> 一致性核查用的是 40 份报告、413 个参考缺陷、三位标注者和两个裁判模型；主评测的 2,310 次运行并没有逐条人工复核。</li>
+<li><strong>模型分数是 2026 年 12 月的快照。</strong> 榜单里的模型、框架和推理档位都会变；论文的 HTML 版里也没有单列“局限性”一节，上面几条来自正文、附录与脚注自己交代的内容。</li>
+</ul>
+<p>回到标题那句话。13.06% 和 91.7% 之间的落差，与其说是模型能力不够，不如说是任务定义不同：给它一个已知怎么触发的缺陷，它已经能跑、能核、能写出像样的报告；什么提示都不给、只给一台看起来正常的软件，它还不知道该往哪里伸手。<strong>会操作软件，离会质疑软件，中间隔着的是一整套自己出题的本事。</strong> 这套本事眼下值多少分？2,312 个缺陷里，最强配置找回了 302 个。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">40 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">55 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E9%81%93%E4%B8%8D%E7%BB%99%E9%A2%98%E5%B9%B2%E7%9A%84%E8%80%83%E8%AF%95"><span class="toc-number">1.</span> <span class="toc-text">一道不给题干的考试</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%B7%91%E5%BE%97%E6%9C%80%E4%B9%85%E7%9A%84%E9%82%A3%E5%87%A0%E7%BB%84%EF%BC%8C%E5%88%86%E6%95%B0%E5%B9%B6%E4%B8%8D%E5%9C%A8%E5%89%8D"><span class="toc-number">2.</span> <span class="toc-text">跑得最久的那几组，分数并不在前</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%BC%BA%E9%99%B7%E8%90%BD%E5%9C%A8%E6%96%87%E4%BB%B6%E9%87%8C%EF%BC%8C%E6%AF%94%E8%90%BD%E5%9C%A8%E5%B1%8F%E5%B9%95%E4%B8%8A%E5%A5%BD%E6%89%BE"><span class="toc-number">3.</span> <span class="toc-text">缺陷落在文件里，比落在屏幕上好找</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%8E-4-%E5%88%B0-25-%E5%86%8D%E5%88%B0-92-%EF%BC%9A%E4%BF%A1%E6%81%AF%E9%98%B6%E6%A2%AF%E4%B8%8A%E5%93%AA%E4%B8%80%E7%BA%A7%E5%9C%A8%E8%B5%B7%E4%BD%9C%E7%94%A8"><span class="toc-number">4.</span> <span class="toc-text">从 4% 到 25% 再到 92%：信息阶梯上哪一级在起作用</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%91%BD%E4%B8%AD%E6%98%AF%E4%B8%8D%E6%98%AF%E7%9C%9F%E7%9A%84"><span class="toc-number">5.</span> <span class="toc-text">命中是不是真的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%A6%82%E6%9E%9C%E8%A6%81%E6%8A%8A%E8%BF%99%E7%B1%BB%E6%99%BA%E8%83%BD%E4%BD%93%E6%8E%A5%E8%BF%9B%E6%B5%8B%E8%AF%95%E6%B5%81%E7%A8%8B%EF%BC%88%E4%BD%9C%E8%80%85%E5%88%A4%E6%96%AD%EF%BC%89"><span class="toc-number">6.</span> <span class="toc-text">如果要把这类智能体接进测试流程（作者判断）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E7%AF%87%E8%AE%BA%E6%96%87%E9%87%8F%E4%B8%8D%E5%88%B0%E7%9A%84%E5%87%A0%E4%BB%B6%E4%BA%8B"><span class="toc-number">7.</span> <span class="toc-text">这篇论文量不到的几件事</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
