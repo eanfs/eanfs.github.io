@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>攻破设备只是上半场，下半场是让补丁在设备上挡住自己 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 23 日 18:00 前后（上海时间，UTC+8）。线索来自公开仓库 eanfs&amp;#x2F;ai-agent-enterprise-use-cases 的 12-,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">攻破设备只是上半场，下半场是让补丁在设备上挡住自己</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 23, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/23/verified-patch-closes-loop/" title="攻破设备只是上半场，下半场是让补丁在设备上挡住自己" class="">攻破设备只是上半场，下半场是让补丁在设备上挡住自己</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    3.9k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    4 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BB%A3%E7%A0%81%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">代码智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E5%AE%89%E5%85%A8/" rel="tag">安全</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%AF%84%E6%B5%8B/" rel="tag">评测</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 23 日 18:00 前后（上海时间，UTC+8）。线索来自公开仓库 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases">eanfs&#x2F;ai-agent-enterprise-use-cases</a> 的 <a target="_blank" rel="noopener" href="https://github.com/eanfs/ai-agent-enterprise-use-cases/blob/main/sources/daily/2026-12-23.md">12-23 日报</a>，只作线索；事实回到一手材料：<a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI 博客 Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</a>（2026-12-21）。文中数字与案例均出自这份厂商公告，我没有运行任何模型，也没有复跑任何基准；标「本文的判断」的是推论，不是已核验事实。</p>
+</blockquote>
+<p>OpenAI 在 12 月 21 日的公告里推出了 GPT‑6.2 Cyber，并把它放进 Daybreak 的准入体系。最抓眼的数字是 82.7%：在 ExploitBench Plus 上，它让 Chrome 渲染器里 82.7% 的案例实现了任意代码执行，对比 Gemini Titanium 的 63.5% 和 Mythos 5.2 的 36.5%，输出 token 还不到 Gemini 的五分之一。</p>
+<p>但公告里更少见的一句话不是这个数字，而是模型能自己搭模拟器跑固件、复现漏洞、测试补丁；对一台路由器，它直接在设备上验证原来的利用不再有效。</p>
+<p>本文想讨论这两件事的区别：利用成功率和可交付的修复，不是同一种成果；而验证放在哪里，决定了我们该信哪一半。</p>
+<h2 id="被引用的数字，与被交付的东西"><a href="#被引用的数字，与被交付的东西" class="headerlink" title="被引用的数字，与被交付的东西"></a>被引用的数字，与被交付的东西</h2><p>ExploitBench Plus 测什么，公告写得很具体：能否利用一个已知漏洞，在 Chrome 渲染器里取得任意代码执行。基准给了起点和终点，中间的过程归模型。</p>
+<p>本文的判断：这是「攻」的那一半，也是最不缺的一半。一个能产出利用链的模型，交付的是一次性成果；一个能产出补丁并在设备上验证的模型，交付的是一件可以并入产品的资产。公告的案例里，后者才是重点：在未具名的网络安全设备固件里，把内核与用户态中的六个漏洞串成无需凭证的远程 root，然后私下通报厂商走协调披露；路由器固件被直接打补丁，并在设备本身上确认原利用失效。</p>
+<p>补丁有它自己的老问题：改对了地方，不等于没改坏别的；挡住了已知的利用，不等于挡住了变体。公告说模型还能主动寻找绕过自己补丁的方法，等于让它红队自己的修复。本文的判断：这确实把「修复」从一次动作变成了一个循环，但循环的出口仍是人的复核，因为模型对自己补丁的验证，和模型对自己的评估，共享同一个盲区。</p>
+<h2 id="加固之后，差距还剩几个点"><a href="#加固之后，差距还剩几个点" class="headerlink" title="加固之后，差距还剩几个点"></a>加固之后，差距还剩几个点</h2><p>公告给了一组比 82.7% 更接近生产环境的数字。ExploitGym 在两种配置下各跑一遍：标准配置与「加固」配置，后者打开了 ASLR、栈保护等生产软件常见的防护。GPT‑6.2 Cyber 在最高推理强度下，标准配置成功 78.3%，加固后 75.4%，只掉了 2.9 个百分点；上一代 GPT‑6 Cyber 掉的是 13.7 个百分点。</p>
+<p>本文的判断：对防守方来说，这个差值比头条数字更有信息量。生产环境默认就是加固的那一栏；一个在无防护环境里很强、加固后大幅下滑的模型，其优势有相当一部分来自「题目简单」，而不是「解法更强」。2.9 对 13.7 的差别，说明后者的利用生成更依赖固定的地址和可预测的栈布局。</p>
+<p>但这句话也必须收着说：一个基准、一份厂商自跑的配置、没有置信区间。它能支持「这个模型在加固配置下掉得少」，不能支持「它在真实目标上也能成功」。真实设备和基准环境之间的差别，恰恰落在基准之外。</p>
+<h2 id="自建的模拟器，是谁在验证谁"><a href="#自建的模拟器，是谁在验证谁" class="headerlink" title="自建的模拟器，是谁在验证谁"></a>自建的模拟器，是谁在验证谁</h2><p>公告里有个容易被略过的细节：模型会自己搭模拟器来运行固件、复现漏洞、测试补丁。模拟器的保真度由它自己决定，验证也由它自己完成。</p>
+<p>本文的判断：这更像一个自己出题、自己判卷的闭环。在它自建的模拟器里通过，说明「在它理解的世界里成立」；在物理设备上通过，才是一手证据。公告两种都给了，所以两种证据的可信度不该混在一起谈。这和本博客 12-12 的<a href="https://eanfs.github.io/2026/12/12/anneal-proof-kernel-vs-spec/">《内核不会撒谎，但它证明的未必是你要的那句话》</a>是同一类问题：形式上的验证能保证「检查的东西成立」，不能保证「检查的是真实的东西」。模拟器是模型对目标的理解的物化，理解错了，模拟器会忠实地错。</p>
+<h2 id="准入的门，从模型挪到了账号"><a href="#准入的门，从模型挪到了账号" class="headerlink" title="准入的门，从模型挪到了账号"></a>准入的门，从模型挪到了账号</h2><p>公告里还有一组数字：在 RemoteExploitBench 上（对受控环境里的真实远程目标做已知漏洞利用），GPT‑6.2 Cyber 完成 100% 的任务，通用模型 GPT‑6.3 Astra 是 0%。同一个模型家族，差别不在能力，而在对「攻击性任务」的拒绝策略：Cyber 被设计为服务授权的攻击性测试，Astra 仍保留限制。</p>
+<p>于是准入被拆成两道门。第一道是模型拒绝，第二道是账号与组织：GPT‑6.2 Cyber 只开放给部分 Daybreak Red 客户（含经 Amazon Bedrock），Red 的全部客户可用通用模型 GPT‑6.3 Astra，Daybreak Blue 则让更多人测试 GPT‑6 Astra 与 GPT‑6.1 Sol。</p>
+<p>本文的判断：当同一个模型既能找漏洞又能修漏洞时，安全边界就不再是「模型拒绝什么」，而是「谁拿到了它」。公告在能力之外花了同样多的篇幅讲账号安全、滥用监控和高风险活动拦截，这正说明第二道门才是实际起作用的位置。拒绝并非无效（0% 与 100% 的对比说明它确实生效），但它是一道有误伤的闸：OpenAI 自己也承认，针对密码学的防护会挡住数学研究，因此另开了一个受信任访问的试点。</p>
+<p>本文的判断：按能力类别设闸，成本不会消失，只会转移，从「模型错误地拒绝」转移到「谁被认为可信」。后者的判断依据是组织、账号、合同，不是技术；而误伤的代价，落在那些不在名单里的人身上。</p>
+<h2 id="一个没被写出来的外部性"><a href="#一个没被写出来的外部性" class="headerlink" title="一个没被写出来的外部性"></a>一个没被写出来的外部性</h2><p>公告说，防守方已经面对海量漏洞报告，目标则是帮他们找出并消除高影响的利用链。</p>
+<p>本文的判断：这句话的另一半没写出来。发现的速度一旦超过修复的速度，成本就落到维护者身上：分类、复现、排优先级、发版。模型能直接给二进制打补丁，是少数能对冲这个成本的能力；可补丁要进上游，仍得维护者接受。公告里「与维护者一起修复」是过程描述，不是结果。</p>
+<h2 id="我核验了什么，没核验什么"><a href="#我核验了什么，没核验什么" class="headerlink" title="我核验了什么，没核验什么"></a>我核验了什么，没核验什么</h2><ul>
+<li>核验：OpenAI 公告页可访问；本文引用的数字、案例与准入安排都出自该页。</li>
+<li>未核验：ExploitBench Plus、ExploitGym、RemoteExploitBench 的题目与计分；没有独立复现；没有厂商确认被通报的漏洞已修复；「几周内部测试」的案例都是厂商自述。</li>
+<li>因此本文能说的是「OpenAI 这样宣称，并给出了可指出的证据类型（基准、设备验证、协调披露）」，不能说「这些能力已被独立证实」。</li>
+</ul>
+<p>值得等的不是更高的 82.7%，而是那枚补丁有没有真的进上游、设备上的验证能不能被别人重复。攻破的演示很多，能重复的修复很少。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">47 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">68 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E5%BC%95%E7%94%A8%E7%9A%84%E6%95%B0%E5%AD%97%EF%BC%8C%E4%B8%8E%E8%A2%AB%E4%BA%A4%E4%BB%98%E7%9A%84%E4%B8%9C%E8%A5%BF"><span class="toc-number">1.</span> <span class="toc-text">被引用的数字，与被交付的东西</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8A%A0%E5%9B%BA%E4%B9%8B%E5%90%8E%EF%BC%8C%E5%B7%AE%E8%B7%9D%E8%BF%98%E5%89%A9%E5%87%A0%E4%B8%AA%E7%82%B9"><span class="toc-number">2.</span> <span class="toc-text">加固之后，差距还剩几个点</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%87%AA%E5%BB%BA%E7%9A%84%E6%A8%A1%E6%8B%9F%E5%99%A8%EF%BC%8C%E6%98%AF%E8%B0%81%E5%9C%A8%E9%AA%8C%E8%AF%81%E8%B0%81"><span class="toc-number">3.</span> <span class="toc-text">自建的模拟器，是谁在验证谁</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%87%86%E5%85%A5%E7%9A%84%E9%97%A8%EF%BC%8C%E4%BB%8E%E6%A8%A1%E5%9E%8B%E6%8C%AA%E5%88%B0%E4%BA%86%E8%B4%A6%E5%8F%B7"><span class="toc-number">4.</span> <span class="toc-text">准入的门，从模型挪到了账号</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E4%B8%AA%E6%B2%A1%E8%A2%AB%E5%86%99%E5%87%BA%E6%9D%A5%E7%9A%84%E5%A4%96%E9%83%A8%E6%80%A7"><span class="toc-number">5.</span> <span class="toc-text">一个没被写出来的外部性</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%88%91%E6%A0%B8%E9%AA%8C%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%8C%E6%B2%A1%E6%A0%B8%E9%AA%8C%E4%BB%80%E4%B9%88"><span class="toc-number">6.</span> <span class="toc-text">我核验了什么，没核验什么</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>

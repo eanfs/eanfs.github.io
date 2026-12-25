@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>1Password 把审查画在合并上，部署流水线却只认标签 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 20 日约 18:02—18:30（上海时间）。线索来自 Hacker News 12 月 19 日关于 1Password 停用内部 Linux 设备的讨论帖（,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">1Password 把审查画在合并上，部署流水线却只认标签</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 20, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/20/1password-review-tag-vs-merge-boundary/" title="1Password 把审查画在合并上，部署流水线却只认标签" class="">1Password 把审查画在合并上，部署流水线却只认标签</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    18k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    16 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BA%8B%E4%BB%B6%E5%A4%8D%E7%9B%98/" rel="tag">事件复盘</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BE%9B%E5%BA%94%E9%93%BE%E5%AE%89%E5%85%A8/" rel="tag">供应链安全</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/" rel="tag">网络安全</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 20 日约 18:02—18:30（上海时间）。线索来自 Hacker News 12 月 19 日关于 1Password 停用内部 Linux 设备的<a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50965782">讨论帖</a>（核验时 364 分、331 条评论）。事实核对以一手页面为准：1Password 2026-12-17 的<a target="_blank" rel="noopener" href="https://1password.com/blog/security-incident-root-cause-remediation-nov-2026">《November 2026 security incident: Root cause and remediation》</a>、同日发布的 <a target="_blank" rel="noopener" href="https://1password.com/blog/security-incident-technical-analysis-nov-2026">30 分钟技术复盘</a>、2026-11-25 的<a target="_blank" rel="noopener" href="https://1password.com/blog/update-on-nov-2026-security-incident">事件更新</a>，以及 The Register 2026-12-18 的<a target="_blank" rel="noopener" href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">报道</a>。报告里的阶段编号、UTC 时间与英文引语均取自上述页面，引语后附中文译文；标注“作者计算”的时长和概率是本文按原文数据算的，报告没有直接给出；标注“作者判断”的段落是推论，不是已核验事实。作者没有接触 1Password、CrowdStrike 或任何当事方，没有复现攻击步骤，也没有看到报告之外的日志。1Password 说 CrowdStrike 的独立复核仍在进行，页面如有更新，以原文为准。</p>
+</blockquote>
+<p>11 月 19 日 13:40:28（UTC），1Password 内部 GitHub 组织里，一份工作流文件被改写。按这家公司 12 月 17 日公开的时间表，6 分 21 秒后的 13:46:49，攻击者推送的代码已经作为生产后端服务上线；又过了约 24 分钟，14:11，响应者将它回滚。就在这不到半小时里，那段代码用服务自己的数据库凭据读了两张表，把一部分用户记录经服务自己的 CDN 导了出去。</p>
+<p>这不是一次漏洞利用。1Password 公开的是一份写到秒和用户代理的复盘：11 月 14 日，一名开发者在个人电脑上运行了“假面试”发来的编程题，恶意代码经一条既有的 SSH 连接跳到他的企业 Linux 设备，偷走 GitHub CLI 的 OAuth 令牌；11 月 17 日 20:35:39（UTC），攻击者第一次使用这枚令牌，此后的事都从这里展开。让一家做密码管理的公司走到这一步的，不只是那一次误运行，还有三处画错位置的信任边界——设备、审查、凭据。最容易照着自己的仓库检查的是审查：公司的规则要求进入受保护分支的代码先经过人工批准，而部署流水线看的不是合并，是一个符合 <code>release/</code> 模式的标签。</p>
+<h2 id="从一条-LinkedIn-消息到生产环境：报告里的时间"><a href="#从一条-LinkedIn-消息到生产环境：报告里的时间" class="headerlink" title="从一条 LinkedIn 消息到生产环境：报告里的时间"></a>从一条 LinkedIn 消息到生产环境：报告里的时间</h2><p>技术复盘把经过拆成从“阶段零”到“阶段九”的十段。起因写在阶段零：2026 年 11 月初，一个自称招聘方的人在 LinkedIn 上联系了一名 1Password 开发者，介绍一家“大型欧洲金融科技公司”的后端岗位；开发者同意参加流程，并在 11 月 14 日把对方发来的仓库下载到自己的个人电脑上，完成“现场编程挑战”——那份下载里带着攻击者的恶意代码。调查认为，攻击者随后借一条已建立的 SSH 连接跳到这名开发者的 1Password Linux 设备上；那台设备只部署了部分安全工具。这一步换来的是该开发者的 GitHub CLI OAuth 令牌，属于 1Password 的内部 GitHub 组织。报告写道，开发者最后一次正常使用这枚令牌是 11 月 16 日，攻击者第一次使用它在 11 月 17 日，来自攻击者自己的基础设施。</p>
+<p>把技术复盘末尾的 Timeline 表摘出关键节点（时间为原文的 UTC，事件为原文的中译）：</p>
+<table>
+<thead>
+<tr>
+<th>时间（UTC）</th>
+<th>阶段</th>
+<th>发生了什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>11-14</td>
+<td>零</td>
+<td>开发者在个人电脑上运行含恶意代码的“现场编程挑战”</td>
+</tr>
+<tr>
+<td>11-17 20:35:39</td>
+<td>一</td>
+<td>首次使用偷来的 GitHub CLI OAuth 令牌，来源 IP <code>45[.]155[.]39[.]82</code></td>
+</tr>
+<tr>
+<td>11-17 20:43:32</td>
+<td>一</td>
+<td>克隆第一批仓库；距首次使用 7 分 53 秒（作者计算）</td>
+</tr>
+<tr>
+<td>11-19 04:23:14</td>
+<td>二</td>
+<td>测试从某个被克隆仓库里找到的第一把 AWS 访问密钥；它只能列举一个非生产存储桶的文件名</td>
+</tr>
+<tr>
+<td>11-19 12:31:33</td>
+<td>三</td>
+<td>大范围 REST API 侦察开始：查看仓库的环境、密钥名与保护规则（ruleset）</td>
+</tr>
+<tr>
+<td>11-19 13:40:28</td>
+<td>四</td>
+<td>第一次改写工作流并在新分支上运行，把仓库密钥编码后打印进日志</td>
+</tr>
+<tr>
+<td>11-19 13:40:41</td>
+<td>六</td>
+<td>推送第一个恶意发布提交并打上标签 <code>release/2026.11.19.dump-git</code></td>
+</tr>
+<tr>
+<td>11-19 13:43:02–13:43:47</td>
+<td>六</td>
+<td>第一次发布失败；30 秒后补推修复</td>
+</tr>
+<tr>
+<td>11-19 13:46:49</td>
+<td>六</td>
+<td>恶意版本第一次在生产上线</td>
+</tr>
+<tr>
+<td>11-19 13:46:50</td>
+<td>七</td>
+<td>开始把数据库行写成文件，放进客户附件存储桶</td>
+</tr>
+<tr>
+<td>11-19 13:53</td>
+<td>七</td>
+<td>第一批导出文件经 CDN 被下载（距上线 6 分 11 秒，作者计算）</td>
+</tr>
+<tr>
+<td>11-19 13:47:45–14:04:18</td>
+<td>六、七</td>
+<td>持续推优化版发布、修失败；原文称 21 分钟内共推 5 次代码、3 次成功部署</td>
+</tr>
+<tr>
+<td>11-19 14:11</td>
+<td>八</td>
+<td>服务回滚：上线后 24 分钟，其中 4 分钟用于 CDN 传播；持续交付系统被暂停</td>
+</tr>
+<tr>
+<td>11-19 14:18:38–14:23:28</td>
+<td>四</td>
+<td>第二轮：在更多仓库开拉取请求窃取密钥，下载最后一批含密钥的工作流日志</td>
+</tr>
+<tr>
+<td>11-19 15:41:44–15:43:33</td>
+<td>八</td>
+<td>11 次尝试解封一个 GitHub App，用时 1 分 49 秒</td>
+</tr>
+<tr>
+<td>11-20 18:25 起</td>
+<td>九</td>
+<td>探测已被移除的导出路由、反复轮询失效路由、重试已被吊销的凭据</td>
+</tr>
+<tr>
+<td>11-26 13:58:41</td>
+<td>九</td>
+<td>最后一次未经授权访问尝试的证据，用户代理为 <code>OpenCode-User/1.0</code></td>
+</tr>
+</tbody></table>
+<p>作者计算：从 11 月 17 日首次使用令牌，到 11 月 19 日 14:11 回滚，共 41 小时 35 分 21 秒；从 11 月 14 日运行那份编程题（时间表只给了日期，按当日零时起算）到恶意版本上线，约 5 天 13 小时 46 分。报告没有直接给出这两个总时长。</p>
+<h2 id="审查停在合并，标签不听它的"><a href="#审查停在合并，标签不听它的" class="headerlink" title="审查停在合并，标签不听它的"></a>审查停在合并，标签不听它的</h2><p>先看第一处，也是整份复盘里最反直觉的一处。</p>
+<p>1Password 的组织级规则（Rulesets）要求合并请求必须经过他人批准，作者不能自行合并。技术复盘对这套设计的描述是：</p>
+<blockquote>
+<p>The trust boundary was the merge itself: code that reached a default branch had been reviewed.</p>
+<p>信任边界就是合并本身：进入默认分支的代码，就是经过审查的代码。</p>
+</blockquote>
+<p>紧接着的下一句把缺口说了出来：部署工作流“没有被妥善地系在那条受门禁管制的路径上”（were not properly tied to that gated path）。</p>
+<p>报告给了一个背景：1Password 是从自建的 GitLab 实例迁到 GitHub 的，迁移在 2026 年年中完成。与代码合并相关的工作流在全组织是标准化的，因此在组织级强制执行合并审批并不难；部署则有好几种模式，标签和发布相关的保护“历史上一直配置在仓库一级”，各仓库的写法因此出现了差异。报告原文：</p>
+<blockquote>
+<p>In our normal flow, release automation creates these tags after a change is merged. The write permission that lets someone contribute to a repository also lets them create tags, so repositories that accept contributions across teams need an explicit tag rule to keep release tags restricted. The threat actor’s tag matched the repository’s release pattern, so the pipeline built and deployed it.</p>
+<p>在正常流程里，发布标签由发布自动化在改动合并之后创建。让一个人能向仓库贡献代码的写权限，也让他能创建标签；所以接受跨团队贡献的仓库，需要一条明确的标签规则把发布标签管起来。攻击者的标签匹配了该仓库的发布模式，流水线于是构建并部署了它。</p>
+</blockquote>
+<p>攻击者是先侦察、再动手的。阶段三里，它用被盗令牌读取各仓库的 ruleset（<code>GET /repositories/{id}/rulesets</code> 等），报告的结论是“在建立一份目标清单：哪些仓库放着部署凭据、叫什么名字、哪些分支和标签受保护”。原文的下一句解释了为什么先读规则：</p>
+<blockquote>
+<p>Reading rulesets first allowed the threat actor to avoid protected branches and tags, limiting failed attempts in logs. Combined with the tool-like user agent names, we assessed this activity as deliberate defense evasion.</p>
+<p>先读保护规则，让攻击者能避开受保护的分支和标签，减少日志里失败的尝试。结合那些工具式的用户代理名称，我们判断这是有意的防御规避。</p>
+</blockquote>
+<p>阶段六的执行只用了三步。攻击者向一个后端服务仓库推送自己的提交，署名 <code>dump-bot</code>，提交信息是“Add streaming offline dump”（添加流式离线转储）；提交里加了一个数据库导出、改了一条既有 API 路径，还重写了该服务的发布工作流，“去掉部署不需要的步骤，比如测试”。然后直接在同一个提交上打出符合发布模式的标签 <code>release/2026.11.19.dump-git</code>。报告写道，正常情况下发布标签由发布自动化在合并后创建；配置有误的标签保护规则“让部署与审批流程被绕过”，流水线于是把这份未经审查的提交构建成容器镜像，部署到了生产。第一次发布失败，攻击者下载失败任务的日志，30 秒后补推了一个恢复所需辅助容器的修复，下一次构建成功上线。整个过程中，21 分钟内它向这个仓库推了 5 次代码，部署成功 3 次。</p>
+<p>作者判断：这里错的不是“要不要审查”，而是审查这道门装在了哪条路上。合并门检查的是“有没有人批准这次合并”，而部署这条路的实际输入是“有一个名字匹配 <code>release/*</code> 的标签，创建它的人对这个仓库有写权限”。同一份写权限，既可以开一条会被规则拦住等待审查的拉取请求，也可以直接打出一个不被规则过问的标签。报告里那句“信任边界就是合并本身”在流程图上成立，在权限图上不成立：标签的创建权限跟着写权限走，而写权限是每个能贡献代码的人本来就有的。审查不是被攻破了，是根本没接到发布那条线上。</p>
+<h2 id="分支保护只管到-main-和-release，密钥却跟着每条分支走"><a href="#分支保护只管到-main-和-release，密钥却跟着每条分支走" class="headerlink" title="分支保护只管到 main 和 release，密钥却跟着每条分支走"></a>分支保护只管到 main 和 release，密钥却跟着每条分支走</h2><p>第二处缺口和第一处紧挨着，同一天、几乎同一分钟被用到。</p>
+<p>阶段四里，攻击者从 <code>main</code> 的最新提交拉出一个新分支，命名为 <code>audit-&lt;repo&gt;-&lt;number&gt;</code>。报告写道：“分支保护只覆盖了 main 和发布分支，所以新分支不受保护。”在这个新分支上，攻击者把仓库里原有的工作流文件（例如 <code>deploy.yml</code>）替换成自己的版本；“新版本把工作流的密钥编码后打印到任务日志里”。触发方式有两种：能手动触发的工作流，用 <code>POST /actions/workflows/{existing}.yaml/dispatches</code> 直接跑；只能在拉取请求上触发的工作流，就从新分支向 <code>main</code> 开一个拉取请求。报告解释了后者为什么可行：“因为这条分支在 1Password 自己的仓库里、不是复刻（fork），GitHub 把它当作受信任的。”两种方式下，GitHub 都把工作流的密钥交给了任务，攻击者的代码把密钥以编码形式打印出来——“GitHub 的密钥遮蔽（secret masking）识别不出编码后的密钥。”随后它轮询工作流运行状态，下载包含编码密钥的日志归档。</p>
+<p>阶段五清点了这批密钥的用处：</p>
+<ul>
+<li><strong>三个 GitHub App 私钥。</strong> 报告说它们“让攻击者获得了代码和发布的写权限”。它们来自阶段四的工作流日志，攻击者当时还没有使用，直到阶段八才动用。</li>
+<li><strong>第二把 AWS 访问密钥。</strong> 在工作流日志中的编码密钥下载完成两秒后就被拿来测试，只能代入一个只读角色（会话名 <code>read-only-inventory</code>），其他操作均被拒绝。</li>
+<li><strong>一个机器人账号的个人访问令牌。</strong> 对多个仓库尝试，全部返回 404，之后没有再用。报告还提到，该组织在 2026 年早些时候已经为组织访问禁用了 GitHub classic personal access token，改用细粒度令牌。</li>
+</ul>
+<p>这三个 GitHub App 私钥在阶段八派上了用场：响应者吊销被盗的 OAuth 令牌之后，攻击者转而使用它们继续尝试恢复访问，包括在两分钟之内 11 次尝试解封其中一个 App。</p>
+<p>作者判断：仓库级密钥（repository-level secrets）这个名字里藏着一个没有写出来的假设——仓库是一个信任单位，仓库里的代码就是“这个仓库的代码”。可工作流文件本身就是代码：只要有任意一条不受保护的分支能运行工作流，这个仓库里就有了一份未经审查、却带着仓库密钥运行的程序。分支保护只保护了 main 和发布分支，而密钥跟着每一条能跑工作流的分支走。日志遮蔽是日志的功能，不是权限边界。</p>
+<p>报告在“既有防护”一节里还写了一个对照，值得放在一起看：1Password 的许多工作流并不把密钥存在 GitHub 里，而是持有一枚 1Password Connect 令牌，运行时从限定到该工作流的保险库中取密钥；令牌暴露之后，每枚令牌的保险库范围让公司立刻知道“它够得着哪些密钥”，吊销令牌能立刻切断访问。本博客 12 月 6 日在<a href="https://eanfs.github.io/2026/12/06/dictator-vm-isolation/">模型密钥没有进那台虚拟机</a>里写过类似的边界设计：密钥留在代理手里，不进入那个它不信任的进程。1Password 这次被用来重新进入的三个 GitHub App 私钥，走的恰好是相反的路径——它们作为仓库级密钥，被交到了任意一条分支都能运行的工作流手里。</p>
+<h2 id="拿到密钥之后，攻击者没有直接连数据库"><a href="#拿到密钥之后，攻击者没有直接连数据库" class="headerlink" title="拿到密钥之后，攻击者没有直接连数据库"></a>拿到密钥之后，攻击者没有直接连数据库</h2><p>第三处要看的是攻击者拿到密钥之后如何使用它们。阶段七的开头两句话是全篇最值得记住的：</p>
+<blockquote>
+<p>The threat actor never connected to the database or the storage directly. The code ran inside the production service and used that service’s own cloud role.</p>
+<p>攻击者从未直连数据库或存储。代码跑在生产服务里面，用的是那个服务自己的云角色。</p>
+</blockquote>
+<p>具体路径是：先部署改过的服务（阶段六）；代码在服务内用其生产数据库凭据对表执行 <code>SELECT *</code>；把读到的行分块写成文件，放进客户文件附件的存储桶，每个文件都挂在一个编造的账户 ID 下；接管一条已有的路由 <code>GET /api/v2/template/default/{uuid}</code>，让它返回由服务自己的 CDN 签名密钥签出的、有效期 24 小时的下载链接；再从 <code>45[.]155[.]39[.]82</code> 轮询这条路由，经由存储桶前面的 CDN（<code>f.1passwordusercontent.com</code>）把暂存好的用户记录和文件引用行下载走。报告写道：“攻击者从未直接访问存储桶。每一个文件都是经由它前面的 CDN 拿走的。”</p>
+<p>时间上，13:46:49 首个恶意版本上线，13:46:50 第一批导出文件写完，一秒之差；13:53 第一批文件被下载；14:11 服务回滚。报告在时间表里给回滚那行加了一段括号注：<code>24 minutes after going live, 4 of the 24 minutes were related to the propagation over the CDN</code>（上线后 24 分钟回滚，其中 4 分钟与 CDN 传播有关）。</p>
+<p>作者判断：这条外传路径的每一步，用的都是生产服务本来就有的权限、本来就有的路由、本来就有的签名密钥和 CDN。边界防火墙、数据库白名单之类“从外面进不来”的控制，在一条全程由内部受信任服务自己发起的路径面前看不到异常。报告同时列出了当时仍然守住了的边界：1Password 的 Kubernetes 平台里每个服务有自己的命名空间、由各自的 GitHub 仓库管理，默认拒绝访问，攻击者试图从另一个仓库跨命名空间改动时被拒绝；各区域（美国、加拿大、欧洲）的数据环境相互独立，被下载的数据只来自美国环境；最重要的，客户保险库的加密钥匙从不经过服务器。</p>
+<h2 id="被拿走的两张表和没被碰的保险库"><a href="#被拿走的两张表和没被碰的保险库" class="headerlink" title="被拿走的两张表和没被碰的保险库"></a>被拿走的两张表和没被碰的保险库</h2><p>被盗的是美国环境（1Password.com）里两张数据库表的一部分行：<code>users</code> 和 <code>file_references</code>。报告写明并非所有用户记录都被下载，凡是数据被拿到的用户都收到了通知。The Register 12 月 18 日的报道补充说，1Password 仍未公布受影响客户的具体数量。</p>
+<p>按技术复盘的逐字段说明，<code>users</code> 表被带走的内容可以归成几类：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>主要字段（报告所列）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>资料与联系方式</td>
+<td>名、姓、邮箱、语言</td>
+</tr>
+<tr>
+<td>内部标识与账户元数据</td>
+<td>行内与用户唯一标识、账户标识、法律保留状态标记，创建、更新、归档、最近认证、修改主密码等时间戳与版本号</td>
+</tr>
+<tr>
+<td>用户元数据</td>
+<td>状态、类型（普通用户、访客、服务账号等）、权限位图、偏好设置位图（含旅行模式等）、邮件订阅偏好、头像文件名</td>
+</tr>
+<tr>
+<td>SRP 与登录元数据</td>
+<td>SRP verifier、salt、算法、迭代次数，公钥，Secret Key 开头两个字符的格式标识（A3 现行、A2 旧版；也反映是否走 SSO 或通行密钥）与紧随其后的标识符（如 <code>A3-ABC123</code>）</td>
+</tr>
+<tr>
+<td>验证令牌</td>
+<td>13 个字符的 <code>verification_token</code>，用于部分找回与开通邀请邮件</td>
+</tr>
+<tr>
+<td>文件引用表</td>
+<td>哪个文件属于哪个条目、使用哪些内部标识、是否当前版本、关联创建时间等；不含文件名和内容</td>
+</tr>
+</tbody></table>
+<p>报告花了很大篇幅解释这些字段为什么不能直接换来账户访问。保险库里的条目用一把由“账户密码 + Secret Key”派生出来的密钥加密；Secret Key 是设备上随机生成的 128 位密钥，SSO 用户则用 Device Key 起同样作用。服务器从未持有账户密码、Secret Key 或 Device Key，只持有 SRP 协议里的 verifier：它只能验证对方是否知道那个组合，本身不可逆，单靠它既猜不出密码，也不能用来登录。报告由此给出结论：审查访问日志、攻击者活动和恶意代码之后，没有发现保险库内容被访问或下载；没有发现有人用这些数据接管账户。报告还说，针对调查、遏制与修复的 CrowdStrike 独立复核仍在进行，目前没有发现与上述结论矛盾之处。</p>
+<p>关于验证令牌，报告的说法是它单独不能完成找回或开通，还必须加上发送到注册邮箱的确认码；当时确认码是六位数字，服务器允许最多尝试输入六次。报告称没有发现任何猜测或滥用确认码流程的尝试，但出于谨慎，在事件后把确认码从六位数字改成了十位字母数字。</p>
+<p>作者计算：如果每次猜测独立且均匀，六位数字的一百万种组合、六次尝试，一次窗口的理论命中上限是 6&#x2F;1,000,000 &#x3D; 0.0006%，约 16.7 万分之一。十位字母数字若按 36 个字符（大写字母加数字）保守计算，组合数为 36^10 ≈ 3.66×10^15，六次尝试的理论上限约 1.6×10^-15，约为六位数字的 36.6 亿倍；若区分大小写（62 个字符），空间还要大。以上是作者按报告口径做的算术，不是报告给出的数字，也没有考虑现实中的速率限制等因素。</p>
+<p>作者判断：这一节的写法本身值得留意。报告没说“拿走的这些数据没有价值”，而是逐个字段解释为什么不够用：verifier 不可逆、公钥和 Secret Key 的格式标识本来就不是秘密、验证令牌必须配上邮箱确认码。把“掉了什么”和“能拿它做什么”分开写清楚，是这份复盘里最克制的部分；保险库没事也不是侥幸，而是零知识架构在这一次的具体兑现。</p>
+<h2 id="“像是-AI-辅助”：证据和保留"><a href="#“像是-AI-辅助”：证据和保留" class="headerlink" title="“像是 AI 辅助”：证据和保留"></a>“像是 AI 辅助”：证据和保留</h2><p>技术复盘里有一节叫“威胁画像”（Threat profile），开头写着：</p>
+<blockquote>
+<p>Several aspects of the attack suggest it was AI-assisted:</p>
+<p>这场攻击的若干方面提示它得到了 AI 辅助：</p>
+</blockquote>
+<p>下面四条依据是：</p>
+<ul>
+<li><strong>用户代理。</strong> 攻击者为每项任务用了各不相同、描述性很强的用户代理，例如 <code>credential-audit/1.0</code>、<code>repo-inventory/1.0</code>、<code>repository-audit-readonly</code>、<code>dump-assessment</code>、<code>offline-dump</code>。“这可能是规避防御的尝试，但这些命名习惯也与 AI 生成相符。”报告还写道，攻击者的登录尝试和网页抓取里出现了与 AI 编码智能体 OpenCode 相关的用户代理。</li>
+<li><strong>速度。</strong> “攻击者在几秒之内就会窃取并使用凭据，或评估失败并部署修复。这些任务需要快速解决问题，支持存在 AI 辅助的合理性。”</li>
+<li><strong>描述性提交信息。</strong> 提交信息“极其具体且冗长”，报告称“与 AI 生成代码的模式相符”。</li>
+<li><strong>单一 IP 与重复动作。</strong> “攻击者几乎全程用同一个 IP 地址反复重试失败的路由和被拒的凭据。这与会轮换 IP 或改换手法的老练操作者不同。”</li>
+</ul>
+<p>报告把这一评估放进了 MITRE ATT&amp;CK 对照表：“资源开发：获取能力——人工智能（T1588.007）”，对应阶段九与威胁画像；另外把阶段四与阶段六标为“被投毒的流水线执行（Poisoned Pipeline Execution，T1677）”。</p>
+<p>不过，报告没有把这写成定论，也没有做任何归因。它的指标表里虽然列了 <code>OpenCode/1.0.0</code> 和 <code>OpenCode-User/1.0</code>，旁边注明的语境是“登录尝试与网页抓取（合法工具）”；最后一次未经授权访问尝试的证据（11 月 26 日 13:58:41）用的正是这个用户代理。The Register 的报道同时提到，借虚假招聘面试入侵开发者电脑是朝鲜黑客中的老手法，尤其见于“Contagious Interview”行动，但 1Password 没有公开把这次入侵归因于任何一方。</p>
+<p>作者判断：“提示”“相符”“支持合理性”这些措辞，与“证实”之间还有距离。用户代理是可以随手伪造的字符串；同一件事实（每项任务一个描述性很强的用户代理）被报告读成了两种可能——规避防御，或者 AI 生成；而“单一 IP、反复重试”更像说明操作者缺少老练的伪装，并不直接指向某个模型。可以稳妥地记下的结论有两条：一是 1Password 自己的评估是“很可能有 AI 辅助”，依据是行为特征和速度，不是工具链取证；二是即使有 AI 辅助，这条路线上没有一个环节需要新能力。本博客 12 月 15 日在<a href="https://eanfs.github.io/2026/12/15/software-key-no-second-factor/">程序用的那把钥匙，没有第二重验证，也没有下班时间</a>里写过 Group-IB 报告里的那句话：AI 没有发明新的攻击技术，它拿掉了“费力”这件事。1Password 的复盘里，攻击者也没有发明任何东西——读保护规则、开分支、改写工作流、打标签、轮询任务日志，全是 GitHub 的现成功能；快的是执行：13:40:28 改写工作流，13:40:41 打出标签，相隔 13 秒。</p>
+<h2 id="报告改了什么，没说什么"><a href="#报告改了什么，没说什么" class="headerlink" title="报告改了什么，没说什么"></a>报告改了什么，没说什么</h2><p>根因报告和“如何打断攻击链”一节列出的改动，可以按位置分成四组：</p>
+<ul>
+<li><strong>设备与远程访问。</strong> 禁止他机对企业的设备发起入站远程会话，原本只是政策，现在加上了技术控制来阻断；Linux 设备只有跑齐全套强制安全工具才能登录敏感公司资源，同时“彻底停止在企业内部使用 Linux 设备”。此前 1Password 的端点控制“没有阻止其他设备在公司笔记本上打开远程会话”。</li>
+<li><strong>发布与标签。</strong> 只有获批的发布自动化能创建发布标签；组织级标签规则保留 <code>release/</code> 前缀下的所有标签，禁止其余人创建、修改、删除，且这类规则只能由一小份管理员名单修改。发布凭据改为由 CI runner 按任务发放、与工作流能改动的东西隔离，只发给“默认分支上经过审查的代码，或获批发布自动化创建的发布标签”，且只能访问本仓库自己的容器镜像。共享构建缓存与 CI 基础镜像也只允许由所属仓库的已审查代码写入。长期发布令牌移出仓库级密钥、放进受保护环境，删掉过宽的 CI 角色，移除不必要维护者权限。</li>
+<li><strong>检测与密钥扫描。</strong> 提高对 ruleset、环境与仓库密钥变更的告警；在原有针对已知格式密钥的扫描之外，增加了能发现密码、私钥等无固定格式密钥的检测并轮换；把禁用 classic PAT 的措施扩展到其余组织。</li>
+<li><strong>找回与开通确认码。</strong> 从六位数字改为十位字母数字。</li>
+</ul>
+<p>报告里有一句应当单独抄出来：“第一把 AWS 访问密钥被 secret scanning 检出了，但没有被轮换。”那把密钥权限很有限，攻击者没从中得到有用的东西；但“检出了”与“处理了”之间的这道缝，报告自己承认了，并说借这次事件重新检查了如何处理 secret scanning 告警。</p>
+<p>没有写的部分同样值得记下来：报告说 11 月 19 日“开始调查”，但没写清楚是哪条告警或线索触发的调查，也没写从发现到 14:11 回滚之间隔了多久；受影响客户数只说“一部分”，没有数字；三个 GitHub App 私钥之外，是否还有别的仓库级密钥落在同一批分支上，没有逐一列举；也没有给出对全部仓库做过一次标签规则普查的结果。</p>
+<h2 id="Hacker-News-上争的是-Linux，还是设备边界"><a href="#Hacker-News-上争的是-Linux，还是设备边界" class="headerlink" title="Hacker News 上争的是 Linux，还是设备边界"></a>Hacker News 上争的是 Linux，还是设备边界</h2><p><a target="_blank" rel="noopener" href="https://news.ycombinator.com/item?id=50965782">Hacker News 的讨论帖</a>（核验时 364 分、331 条评论）挂在报道 1Password 停用 Linux 设备的标题下，评论最先争论的自然是 Linux。但几条评论很快落回了设备与凭据边界。</p>
+<p>用户 SoftTalker 写道：</p>
+<blockquote>
+<p>This seems like the fundamental issue, not developers using Linux. … Their firewalls should be airtight. If your policy is “no access to corporate devices from outside”, then that should not be possible. You can’t rely on people to remember policies, or realize that they are breaking them, or even that they will not knowingly break them.</p>
+<p>这看起来才是根本问题，而不是开发者用 Linux。……他们的防火墙本该是密不透风的。如果你的政策是“不允许从外部访问企业设备”，那它就该做不到。你不能指望人记住政策，或者意识到自己在违反它，甚至指望他们不会明知故犯。</p>
+</blockquote>
+<p>用户 nbf_1995 问的是凭据为什么会在个人机器上：</p>
+<blockquote>
+<p>Why did the developer have credentials to their corporate machine on their personal machine? That seems like the real problem. Also this isn’t a linux only problem, you can ssh into Macs, and WSL.</p>
+<p>为什么开发者的个人机器上会有登录企业设备的凭据？这似乎才是真正的问题。而且这不只是 Linux 的问题，Mac 和 WSL 一样能 SSH 进去。</p>
+</blockquote>
+<p>用户 jt2190 给出了另一面：眼下要先保护的是已经发出去的那批设备；用户 dathinab 则把矛头指向令牌形态本身——“像 API 密钥那样工作的认证令牌也许很普遍，但是一种糟糕的认证方式”。</p>
+<p>作者判断：讨论的标题是 Linux，但被认同的观点和 1Password 自己的根因分析指向同一处：政策不等于控制，个人设备上的企业凭据是短路通道，能独立使用的长期令牌一旦被复制就与设备脱钩。报告自己也是这么写的：“这台 Linux 设备没有运行全套安全工具，而其他端点都运行了”——Linux 只是这次缺工具的那一台，不是原则本身；停用 Linux 是立刻收紧的动作，真正通用的修法是把入站远程访问加上技术控制、把发布凭据按任务发给经过审查的代码。</p>
+<h2 id="要是对着这份复盘查自己的-GitHub-组织（作者判断）"><a href="#要是对着这份复盘查自己的-GitHub-组织（作者判断）" class="headerlink" title="要是对着这份复盘查自己的 GitHub 组织（作者判断）"></a>要是对着这份复盘查自己的 GitHub 组织（作者判断）</h2><p>以下不是 1Password 的清单，而是读者可以拿去对照自己仓库的问题：</p>
+<ul>
+<li><strong>标签。</strong> 谁能创建 <code>release/*</code> 或你们自己的发布标签？有没有一条组织级规则把它锁给发布自动化？部署工作流拿到标签后，会不会先核验标签指向的提交确实来自经审查合并的受保护分支，还是只看标签名匹配模式？</li>
+<li><strong>分支。</strong> 分支保护覆盖了哪些引用？在一条不受保护的新分支上，能不能运行 <code>pull_request</code> 或 <code>workflow_dispatch</code> 工作流并拿到仓库级密钥？报告写道，同仓库分支开的拉取请求被 GitHub 当作受信任——也就是说，有仓库写权限的人就能让带密钥的工作流跑自己写的代码。</li>
+<li><strong>密钥。</strong> 哪些密钥是仓库级的，哪些放在需要审批的受保护环境里？假设一份工作流被改写，它能读到的最大权限是什么？别把日志遮蔽当访问控制：报告原话是“GitHub 的密钥遮蔽识别不出编码后的密钥”。</li>
+<li><strong>告警之后。</strong> secret scanning 检出之后，有没有必须轮换的流程？报告里那句“被检出但没被轮换”就是现成的反例。</li>
+<li><strong>设备。</strong> “禁止入站远程访问企业设备”是写在政策里，还是由技术控制阻断？有没有不跑全套安全工具的 Linux 或其他端点能登录敏感资源？个人电脑上是否放着企业的 SSH 通道或 CLI OAuth 令牌？</li>
+<li><strong>凭据形态。</strong> 能用 OIDC、每任务短时凭据或限定范围的令牌替代的，是否还在用长期仓库级密钥？GitHub App 私钥这类能写代码和发布的凭据，是否直接放在仓库级 secret 里？</li>
+<li><strong>出事后的顺序。</strong> 停掉持续交付、回滚、吊销与轮换之后，还要查攻击者是否已经拿到了“回来”的凭据：本案中 OAuth 令牌被吊销后，攻击者靠阶段四从工作流日志里偷到的三个 GitHub App 私钥继续尝试，并在两分钟里 11 次试图解封其中一个 App。报告说持续交付被暂停后，攻击者在两个别的仓库里推工作流、改 Kubernetes 清单想重新部署，都被拒绝了。</li>
+</ul>
+<h2 id="这篇复盘量不到的几件事"><a href="#这篇复盘量不到的几件事" class="headerlink" title="这篇复盘量不到的几件事"></a>这篇复盘量不到的几件事</h2><ul>
+<li>作者没有复现任何一步攻击，也没有向 1Password 求证；所有事实取自公开的根因报告、技术复盘、11 月 25 日更新和 The Register 报道。</li>
+<li>从发现到回滚的确切时间线、触发调查的告警来源、受影响客户数量，公开页面都没有给出；“AI 辅助”是 1Password 的评估，不是取证结论，报告也没有做归因。</li>
+<li>文中所有用时与概率计算（41 小时 35 分、6 分 21 秒、6&#x2F;1,000,000 等）是作者按报告时间表与口径算的，不是报告原文数字。</li>
+<li>1Password 说 CrowdStrike 的独立复核仍在进行，若结论变化会更新报告；本文依据的是 12 月 17 日的版本。Hacker News 评论是核验时页面上的抽样，不代表参与者整体，也不等于事实。</li>
+</ul>
+<p>回到标题。1Password 把审查画在合并上，部署流水线却只认标签：同一份写权限，能开出一条要等人批准的合并请求，也能直接打出一个没人过问的发布标签；同一个组织里，有把密钥留在限定范围的保险库里、运行时凭令牌取用的工作流，也有把三个可写代码和发布的 App 私钥放进仓库级密钥、交给任意分支运行的用法。攻击者没有撬门，他顺着现成的规则走：先读保护规则避开硬门，再挑那两扇只查名字不查审查的门。真正在 24 分钟里救下保险库的，不是哪一道人为设置的门禁，而是按设计就打不开的那一扇——零知识加密让服务器手里的数据不足以解密。这份复盘最值得别的团队拿去照镜子的，也正是标题里那道错位的门：把审查画在哪儿，得看你的发布流水线实际认的是什么。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">47 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">68 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BB%8E%E4%B8%80%E6%9D%A1-LinkedIn-%E6%B6%88%E6%81%AF%E5%88%B0%E7%94%9F%E4%BA%A7%E7%8E%AF%E5%A2%83%EF%BC%9A%E6%8A%A5%E5%91%8A%E9%87%8C%E7%9A%84%E6%97%B6%E9%97%B4"><span class="toc-number">1.</span> <span class="toc-text">从一条 LinkedIn 消息到生产环境：报告里的时间</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%AE%A1%E6%9F%A5%E5%81%9C%E5%9C%A8%E5%90%88%E5%B9%B6%EF%BC%8C%E6%A0%87%E7%AD%BE%E4%B8%8D%E5%90%AC%E5%AE%83%E7%9A%84"><span class="toc-number">2.</span> <span class="toc-text">审查停在合并，标签不听它的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%86%E6%94%AF%E4%BF%9D%E6%8A%A4%E5%8F%AA%E7%AE%A1%E5%88%B0-main-%E5%92%8C-release%EF%BC%8C%E5%AF%86%E9%92%A5%E5%8D%B4%E8%B7%9F%E7%9D%80%E6%AF%8F%E6%9D%A1%E5%88%86%E6%94%AF%E8%B5%B0"><span class="toc-number">3.</span> <span class="toc-text">分支保护只管到 main 和 release，密钥却跟着每条分支走</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8B%BF%E5%88%B0%E5%AF%86%E9%92%A5%E4%B9%8B%E5%90%8E%EF%BC%8C%E6%94%BB%E5%87%BB%E8%80%85%E6%B2%A1%E6%9C%89%E7%9B%B4%E6%8E%A5%E8%BF%9E%E6%95%B0%E6%8D%AE%E5%BA%93"><span class="toc-number">4.</span> <span class="toc-text">拿到密钥之后，攻击者没有直接连数据库</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A2%AB%E6%8B%BF%E8%B5%B0%E7%9A%84%E4%B8%A4%E5%BC%A0%E8%A1%A8%E5%92%8C%E6%B2%A1%E8%A2%AB%E7%A2%B0%E7%9A%84%E4%BF%9D%E9%99%A9%E5%BA%93"><span class="toc-number">5.</span> <span class="toc-text">被拿走的两张表和没被碰的保险库</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E2%80%9C%E5%83%8F%E6%98%AF-AI-%E8%BE%85%E5%8A%A9%E2%80%9D%EF%BC%9A%E8%AF%81%E6%8D%AE%E5%92%8C%E4%BF%9D%E7%95%99"><span class="toc-number">6.</span> <span class="toc-text">“像是 AI 辅助”：证据和保留</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8A%A5%E5%91%8A%E6%94%B9%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%8C%E6%B2%A1%E8%AF%B4%E4%BB%80%E4%B9%88"><span class="toc-number">7.</span> <span class="toc-text">报告改了什么，没说什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Hacker-News-%E4%B8%8A%E4%BA%89%E7%9A%84%E6%98%AF-Linux%EF%BC%8C%E8%BF%98%E6%98%AF%E8%AE%BE%E5%A4%87%E8%BE%B9%E7%95%8C"><span class="toc-number">8.</span> <span class="toc-text">Hacker News 上争的是 Linux，还是设备边界</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A6%81%E6%98%AF%E5%AF%B9%E7%9D%80%E8%BF%99%E4%BB%BD%E5%A4%8D%E7%9B%98%E6%9F%A5%E8%87%AA%E5%B7%B1%E7%9A%84-GitHub-%E7%BB%84%E7%BB%87%EF%BC%88%E4%BD%9C%E8%80%85%E5%88%A4%E6%96%AD%EF%BC%89"><span class="toc-number">9.</span> <span class="toc-text">要是对着这份复盘查自己的 GitHub 组织（作者判断）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%BF%99%E7%AF%87%E5%A4%8D%E7%9B%98%E9%87%8F%E4%B8%8D%E5%88%B0%E7%9A%84%E5%87%A0%E4%BB%B6%E4%BA%8B"><span class="toc-number">10.</span> <span class="toc-text">这篇复盘量不到的几件事</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
