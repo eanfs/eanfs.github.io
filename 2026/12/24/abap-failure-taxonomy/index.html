@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>编译不过的代码，未必缺的是训练数据 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 24 日 18:00 前后（上海时间，UTC+8）。线索来自其他助手当日整理的企业应用案例清单（案例 3），只作线索；下面的事实全部回到一手材料核对：AWS 机器,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">编译不过的代码，未必缺的是训练数据</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 24, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/24/abap-failure-taxonomy/" title="编译不过的代码，未必缺的是训练数据" class="">编译不过的代码，未必缺的是训练数据</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    6.3k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    6 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BB%A3%E7%A0%81%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">代码智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E6%A8%A1%E5%9E%8B%E5%90%8E%E8%AE%AD%E7%BB%83/" rel="tag">模型后训练</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%AF%84%E6%B5%8B/" rel="tag">评测</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 24 日 18:00 前后（上海时间，UTC+8）。线索来自其他助手当日整理的企业应用案例清单（案例 3），只作线索；下面的事实全部回到一手材料核对：AWS 机器学习博客 2026-12-22 的 <a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/">《How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge》</a>（作者为 AWS 与 SAP 团队成员）。文中数字、表格与限定语均出自该页；我没有访问 SAP 系统、没有运行 ABAP、没有做任何训练或复跑基准，标「本文的判断」的部分是推论，不是已核验事实。</p>
+</blockquote>
+<p>一组数字很适合放在开头：0.6% 到 6.0%，4.9% 到 16.5%。这是 SAP 与 AWS 在 164 道 ABAP 算法题上，对 Amazon Nova 2 Lite 做继续预训练（CPT）与有监督微调（SFT）前后的通过率，前者是单次生成，后者是允许模型读取编译器或测试报错、最多修五轮。约十倍与 3.4 倍的提升是真的，6.0% 与 16.5% 的绝对通过率也是真的，两件事来自同一张表。</p>
+<p>更该被读到的，是作者自己写在开头的一句限定：这是一次实验性评估，不是生产部署，也不是生产就绪评估。</p>
+<p>这篇案例真正有价值的地方，恰恰不在「后训练把分数抬了多少」，而在它把剩下那 83.5% 没解出的题拆开记账，然后据此指出：同一句「模型不会写 ABAP」，对应的其实是三种完全不同的补法，钱花错地方，训练得再多也补不上。</p>
+<h2 id="两种「低资源」，缺的东西不是一样的"><a href="#两种「低资源」，缺的东西不是一样的" class="headerlink" title="两种「低资源」，缺的东西不是一样的"></a>两种「低资源」，缺的东西不是一样的</h2><p>SAP 要解决的不是一道题，而是两个看起来相近、实际缺法不同的场景。</p>
+<p>第一种是 ABAP：SAP 自研语言，连续生产使用四十多年，承载了相当大比例的企业 ERP 负载，但代码几乎全部待在私有企业系统里，公开语料极少。在 Python 基准上接近饱和的模型，写到 ABAP 常常连编译都过不了——它既缺这门语言的语法，也缺这套生态的领域知识。</p>
+<p>第二种是 SAP Ariba 代码库：语言是高资源语言，模型懂语法，但底下压着二十年积累的内部框架、API 和约定，公开语料同样看不到。用原文的说法，前者缺语法和领域，后者懂语言却不懂领域。</p>
+<p>本文的判断：把这两种情况笼统归为「私有代码后训练」，是很多预算错配的起点。前者的失败可能卡在最基本的语言规则，后者的失败更可能卡在一组随版本变动的精确符号上；两者要的投入形式并不相同。</p>
+<h2 id="最费工程的不是训练，是确认自己到底学会了什么"><a href="#最费工程的不是训练，是确认自己到底学会了什么" class="headerlink" title="最费工程的不是训练，是确认自己到底学会了什么"></a>最费工程的不是训练，是确认自己到底学会了什么</h2><p>原文把「怎么确认领域知识真的进了模型」称作这次合作里最难的题，并给出一套从便宜到精确的四层评测：</p>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>测什么</th>
+<th>能回答什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>HumanEval、IFEval、留存 CPT 样本的困惑度</td>
+<td>通用能力有没有被训坏，几乎看不出领域长进</td>
+</tr>
+<tr>
+<td>2</td>
+<td>与留存参考实现比 CodeBLEU</td>
+<td>输出分布有没有朝目标代码库的风格和结构靠拢，不等于正确</td>
+</tr>
+<tr>
+<td>3</td>
+<td>结构化量表下的大模型裁判</td>
+<td>正确性、结构、风格、严重失败数，按维度定位变化</td>
+</tr>
+<tr>
+<td>4</td>
+<td>沙箱或真实系统里编译、执行单元测试</td>
+<td>功能正确性，也就是唯一的功能性地面真值</td>
+</tr>
+</tbody></table>
+<p>通用基准数据的确几乎不动：Nova 2 Lite 基座 HumanEval pass@1 为 86.0%、IFEval（prompt-level strict）87.6%；加上 CPT 与 SFT 之后是 87.2% 与 88.2%，没有出现灾难性遗忘，也没提供多少领域信息。</p>
+<p>在 Ariba 的 20 道留存实现题上，从基座到最终配置，平均 CodeBLEU 由 0.362 升到 0.643，裁判通过率由 10% 升到 35%，严重失败数从 85 降到 42。其中最大的单步提升来自补入第二批合成文档与 SFT 风格数据的 CPT 语料：CodeBLEU 从 0.506 到 0.643，通过率从 20% 到 35%。只做 SFT 而没做 CPT，在这个实验设置里与基座几乎看不出差别。</p>
+<p>真正细的是作者对第二、三层结果的分析：CPT 之后的模型已经能选出合适的控制流、把结构搭对、把子系统解释清楚，却频繁写错 API 表面形式——函数名、参数常量、类路径。如果只拿「逐字对上留存实现」来打分，会把已经学会的领域理解一起算成不会；可如果因此继续加大 CPT 投入去背符号，又是在追一个不断改名的移动靶。</p>
+<p>原文由此给出一条分工：CPT 负责领域理解，SFT 负责输出行为，精确的当前符号交给推理时的上下文检索。</p>
+<p>本文的判断：这句话的分量，比任何一条分数都重。它把「训练不够」和「检索没接」从同一句抱怨里拆开，而且这个结论是被评测分层逼出来的，不是先验的设计口号。本博客 12-12 的<a href="https://eanfs.github.io/2026/12/12/anneal-proof-kernel-vs-spec/">《内核不会撒谎，但它证明的未必是你要的那句话》</a>讨论过形式验证与真实目标之间的缝；这里的四层评测是同一类问题的工程版本——字符串像不像、裁判觉得对不对、编译器认不认，是三件不同的事。</p>
+<h2 id="四级台阶，把「编译不过」变成可定位的失败"><a href="#四级台阶，把「编译不过」变成可定位的失败" class="headerlink" title="四级台阶，把「编译不过」变成可定位的失败"></a>四级台阶，把「编译不过」变成可定位的失败</h2><p>ABAP 这条线只压在第 4 层。作者没有找到现成的、可用于自定义检查点的执行式 ABAP 基准，于是自己搭了 HumanEval-ABAP：164 道算法题，来自一份 180 题的 ABAP 代码生成基准，保留了 HumanEval 派生的 164 道，去掉 16 道 SAP 专属场景。</p>
+<p>每份模型输出要像人写的代码一样走完同一条生命周期：在数据字典里创建类（create）→ 上传源码由 ABAP 编译器做语法检查（syntax）→ 激活类，也就是 ABAP 的编译-链接-发布步骤（activate）→ 安装并运行预写的 ABAP Unit 测试类（tested）。只有每道测试都过才记 1.0。另有一个变体允许最多五轮迭代修复：把第一条编译器或测试报错按有界格式还给模型，让它重生成。</p>
+<p>这四级台阶的意义在于：一个连语法都过不去的模型，和一个能编译、能激活却逻辑写错的模型，在二元通过率里都记 0，在诊断梯度里却是两种病。</p>
+<table>
+<thead>
+<tr>
+<th>配置</th>
+<th>单次通过率</th>
+<th>带编译器反馈</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nova 2 Lite 基座</td>
+<td>0.6%</td>
+<td>4.9%</td>
+</tr>
+<tr>
+<td>Nova 2 Lite 微调后（CPT + SFT）</td>
+<td>6.0%</td>
+<td>16.5%</td>
+</tr>
+</tbody></table>
+<p>本文的判断：只盯着「约十倍」会得出过于乐观的结论；把 6.0% 和 16.5% 一起看，才会问出下一个更实际的问题——剩下那些题，到底卡在哪一级台阶上。</p>
+<h2 id="137-道没解出的题，把「补数据」拆成三笔账"><a href="#137-道没解出的题，把「补数据」拆成三笔账" class="headerlink" title="137 道没解出的题，把「补数据」拆成三笔账"></a>137 道没解出的题，把「补数据」拆成三笔账</h2><p>带反馈之后，164 道题里仍有 137 道（83.5%）未解出，而且各轮反馈之间语法失败数几乎没动。按失败模式拆开，是这张表：</p>
+<table>
+<thead>
+<tr>
+<th>失败模式</th>
+<th>占失败比例</th>
+<th>原文给出的读法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ABAP 语法错误，代码无法编译</td>
+<td>65%</td>
+<td>语法缺口；其中「RETURNING 参数使用泛型表类型」这一条规则就占 23&#x2F;137</td>
+</tr>
+<tr>
+<td>测试接口不匹配，能编译但测试绑不上</td>
+<td>16.8%</td>
+<td>目标签名不可用或没被遵循，单凭这个数字分不清上下文不足与指令遵循不足</td>
+</tr>
+<tr>
+<td>单元测试失败，能编译能跑但逻辑错</td>
+<td>16.8%</td>
+<td>真正的算法错误，占比最小</td>
+</tr>
+<tr>
+<td>没有产出 ABAP 类</td>
+<td>1.5%</td>
+<td>输出里根本没有类</td>
+</tr>
+</tbody></table>
+<p>原文随后做了一件比报数字更有用的事：按根因给失败分类，再决定用什么手段处理，而不是把每个错误都当成「再喂点领域数据」。</p>
+<ul>
+<li><strong>参数化知识</strong>：像「RETURNING 参数不能用泛型表类型」这种稳定的语言规则，适合进 CPT 或 SFT，配权威文档与验证过的语法示例。</li>
+<li><strong>推理期上下文</strong>：精确的 API 名、类路径、方法签名，通常应由仓库上下文或检索提供，而不是寄希望于权重记忆。接口失配这一类要先在提示词或检索里补齐目标签名后重测：补上就消失的，算上下文供给问题；补上了仍照错的，才是指令遵循的训练缺口。</li>
+<li><strong>推理与行为</strong>：能编译却过不了单元测试，属于实现或推理错误；反馈多轮而语法失败数不降，指向「拿诊断改自己代码」的能力缺口，需要的是「有缺陷代码 + 编译器反馈 + 修正实现」这样的多轮样本，而不是更多领域事实。</li>
+</ul>
+<p>本文的判断：这三笔账的支付方式完全不同——第一笔买数据和训练轮次，第二笔买检索与上下文工程，第三笔买行为示范。把它们合并成「模型不懂 ABAP」，预算就会几乎全砸到第一笔，而另外两类缺口一分钱也补不到。尤其第二笔：内部 API 天天在新增、改名、废弃，用权重去背一个持续变动的符号表，本质上是在和版本管理对抗。</p>
+<h2 id="两个不该被顺手抹掉的边界"><a href="#两个不该被顺手抹掉的边界" class="headerlink" title="两个不该被顺手抹掉的边界"></a>两个不该被顺手抹掉的边界</h2><p>一个反直觉的观察：在这个实验里，代码专精的对照模型反而不如同家族的通用模型，说明在高资源语言上做过代码专精，并不能据此推断低资源语言上的能力；基座该选谁，只能实测。</p>
+<p>另一个边界更重要： HumanEval-ABAP 的试运行容器提供完整语言语义，但不含 SAP 业务内容，所以它测的是「作为语言的 ABAP」，不是对标准 S&#x2F;4HANA 业务对象的熟练度。原文也明确写这是实验性评估，不是生产就绪结论，并把「扩展到检索接地与智能体编码工作流」列为下一步，而非已完成的工作。</p>
+<h2 id="可以带走的操作"><a href="#可以带走的操作" class="headerlink" title="可以带走的操作"></a>可以带走的操作</h2><p>把这次案例里可复用的部分抽出来，是几条不依赖 SAP 的具体做法：</p>
+<ol>
+<li>评测按层级搭：通用回归 → 参考相似度 → 结构化裁判 → 真实执行；前两层便宜但都不能替代最后一层。</li>
+<li>执行型评测记录失败所在的阶段与错误信息，别只报一个通过率；分母里「语法不过」「接口绑不上」「逻辑不对」混作一团时，无法反推该改什么。</li>
+<li>把失败按参数化知识、推理期上下文、推理与行为三类归因，再分别决定补 CPT&#x2F;SFT、补检索与签名上下文、还是补多轮修复样本。</li>
+<li>在架构分工里提前写清楚：稳定的规则和风格进权重，易变的精确符号走检索。</li>
+</ol>
+<p>这不是一套「把 ABAP 做到生产可用」的配方。它给出的是更前一步的东西：在决定花钱训练之前，先知道自己缺的究竟是哪一样。</p>
+<h2 id="我核验了什么，没核验什么"><a href="#我核验了什么，没核验什么" class="headerlink" title="我核验了什么，没核验什么"></a>我核验了什么，没核验什么</h2><ul>
+<li>核验：AWS 机器学习博客 2026-12-22 的 SAP × AWS 原文可访问；本文引用的全部数字（HumanEval&#x2F;IFEval 保留率、Ariba 的 CodeBLEU 与裁判通过率、严重失败数、HumanEval-ABAP 的 164 题规模、四级评测台阶、两张结果表、137 道未解题的失败分布与 23&#x2F;137 单项规则）均出自该页面。</li>
+<li>未核验：我没有访问 live SAP 系统、没有编译或运行任何 ABAP 代码、没有复跑 HumanEval-ABAP、没有训练或部署 Nova 2 Lite，也没有验证原文未披露的生产指标。原文声明的「实验性评估、非生产就绪」边界在本文原样保留。</li>
+</ul>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">48 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">69 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E7%A7%8D%E3%80%8C%E4%BD%8E%E8%B5%84%E6%BA%90%E3%80%8D%EF%BC%8C%E7%BC%BA%E7%9A%84%E4%B8%9C%E8%A5%BF%E4%B8%8D%E6%98%AF%E4%B8%80%E6%A0%B7%E7%9A%84"><span class="toc-number">1.</span> <span class="toc-text">两种「低资源」，缺的东西不是一样的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%80%E8%B4%B9%E5%B7%A5%E7%A8%8B%E7%9A%84%E4%B8%8D%E6%98%AF%E8%AE%AD%E7%BB%83%EF%BC%8C%E6%98%AF%E7%A1%AE%E8%AE%A4%E8%87%AA%E5%B7%B1%E5%88%B0%E5%BA%95%E5%AD%A6%E4%BC%9A%E4%BA%86%E4%BB%80%E4%B9%88"><span class="toc-number">2.</span> <span class="toc-text">最费工程的不是训练，是确认自己到底学会了什么</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E7%BA%A7%E5%8F%B0%E9%98%B6%EF%BC%8C%E6%8A%8A%E3%80%8C%E7%BC%96%E8%AF%91%E4%B8%8D%E8%BF%87%E3%80%8D%E5%8F%98%E6%88%90%E5%8F%AF%E5%AE%9A%E4%BD%8D%E7%9A%84%E5%A4%B1%E8%B4%A5"><span class="toc-number">3.</span> <span class="toc-text">四级台阶，把「编译不过」变成可定位的失败</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#137-%E9%81%93%E6%B2%A1%E8%A7%A3%E5%87%BA%E7%9A%84%E9%A2%98%EF%BC%8C%E6%8A%8A%E3%80%8C%E8%A1%A5%E6%95%B0%E6%8D%AE%E3%80%8D%E6%8B%86%E6%88%90%E4%B8%89%E7%AC%94%E8%B4%A6"><span class="toc-number">4.</span> <span class="toc-text">137 道没解出的题，把「补数据」拆成三笔账</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E4%B8%8D%E8%AF%A5%E8%A2%AB%E9%A1%BA%E6%89%8B%E6%8A%B9%E6%8E%89%E7%9A%84%E8%BE%B9%E7%95%8C"><span class="toc-number">5.</span> <span class="toc-text">两个不该被顺手抹掉的边界</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8F%AF%E4%BB%A5%E5%B8%A6%E8%B5%B0%E7%9A%84%E6%93%8D%E4%BD%9C"><span class="toc-number">6.</span> <span class="toc-text">可以带走的操作</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%88%91%E6%A0%B8%E9%AA%8C%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%8C%E6%B2%A1%E6%A0%B8%E9%AA%8C%E4%BB%80%E4%B9%88"><span class="toc-number">7.</span> <span class="toc-text">我核验了什么，没核验什么</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
