@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="zh_CN" class="loading">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>驻场工程师轮换离场后，AWS 把交付留下的积木做成了一份可检索的目录 - 大晨小昕</title>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="google" content="notranslate" />
+    <meta name="keywords" content="TriDiamond Obsidian,"> 
+    <meta name="description" content="
+资料核验：2026 年 12 月 30 日 18:00 前后（上海时间，UTC+8）。线索来自公开一手来源，我直接读了两篇 AWS 官方博客：2026-12-29《Reuse Layer: Wha,"> 
+    <meta name="author" content="大晨"> 
+    <link rel="alternative" href="atom.xml" title="大晨小昕" type="application/atom+xml"> 
+    <link rel="icon" href="/img/favicon.png"> 
+    
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1429596_nzgqgvnmkjb.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/animate.css/3.7.2/animate.min.css">
+
+    
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/css/share.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/codemirror.min.css">
+
+    
+<link rel="stylesheet" href="//cdn.bootcss.com/codemirror/5.48.4/theme/dracula.css">
+
+    
+<link rel="stylesheet" href="/css/obsidian.css">
+
+    
+<link rel="stylesheet" href="/css/ball-atom.min.css">
+
+    
+    
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/font-awesome/css/font-awesome.min.css">
+
+    
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body class="loading">
+    <div class="loader">
+        <div class="la-ball-atom la-2x">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <span id="config-title" style="display:none">大晨小昕</span>
+    <div id="loader"></div>
+    <div id="single">
+    <div class="scrollbar gradient-bg-rev"></div>
+<div id="top" style="display: block;">
+    <div class="bar" style="width: 0;"></div>
+    <div class="navigation animated fadeIn fast delay-1s">
+        <img id="home-icon" class="icon-home" src="/img/favicon.png" alt="" data-url="https://eanfs.github.io">
+        <div id="play-icon" title="Play/Pause" class="iconfont icon-play"></div>
+        <h3 class="subtitle">驻场工程师轮换离场后，AWS 把交付留下的积木做成了一份可检索的目录</h3>
+        <div class="social">
+            <!--        <div class="like-icon">-->
+            <!--            <a href="javascript:;" class="likeThis active"><span class="icon-like"></span><span class="count">76</span></a>-->
+            <!--        </div>-->
+            <div>
+                <div class="share">
+                    
+                        <a href="javascript:;" class="iconfont icon-share1"></a>
+                        <div class="share-component-cc" data-disabled="facebook,douban,linkedin,diandian,tencent,google"></div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="section">
+        <div class=article-header-wrapper>
+    <div class="article-header">
+        <div class="article-cover animated fadeIn" style="
+            animation-delay: 600ms;
+            animation-duration: 1.2s;
+            background-image: 
+                radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.65), #100e17),
+                url('/img/cover.jpg') ">
+        </div>
+        <div class="else">
+            <p class="animated fadeInDown">
+                
+                <a href="/categories/AI智能体"><b>「
+                    </b>AI智能体<b> 」</b></a>
+                
+                十二月 30, 2026
+            </p>
+            <h3 class="post-title animated fadeInDown"><a href="/2026/12/30/aws-reuse-layer-fde/" title="驻场工程师轮换离场后，AWS 把交付留下的积木做成了一份可检索的目录" class="">驻场工程师轮换离场后，AWS 把交付留下的积木做成了一份可检索的目录</a>
+            </h3>
+            
+            <p class="post-count animated fadeInDown">
+                
+                <span>
+                    <b class="iconfont icon-text2"></b> <i>Words count</i>
+                    8.8k
+                </span>
+                
+                
+                <span>
+                    <b class="iconfont icon-timer__s"></b> <i>Reading time</i>
+                    8 mins.
+                </span>
+                
+                
+                
+                <span id="busuanzi_container_page_pv">
+                    <b class="iconfont icon-read"></b> <i>Read count</i>
+                    <span id="busuanzi_value_page_pv">0</span>
+                </span>
+                
+            </p>
+            
+            
+            <ul class="animated fadeInDown post-tags-list" itemprop="keywords"><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/AI%E6%99%BA%E8%83%BD%E4%BD%93/" rel="tag">AI智能体</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/FDE/" rel="tag">FDE</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E4%BC%81%E4%B8%9A%E8%90%BD%E5%9C%B0/" rel="tag">企业落地</a></li><li class="animated fadeInDown post-tags-list-item"><a class="animated fadeInDown post-tags-list-link" href="/tags/%E8%AF%81%E6%8D%AE/" rel="tag">证据</a></li></ul>
+            
+        </div>
+    </div>
+</div>
+
+<div class="screen-gradient-after">
+    <div class="screen-gradient-content">
+        <div class="screen-gradient-content-inside">
+            <div class="bold-underline-links screen-gradient-sponsor">
+                <p>
+                    <span class="animated fadeIn delay-1s"></span>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class='main'>
+        <div class="content markdown animated fadeIn">
+            <blockquote>
+<p>资料核验：2026 年 12 月 30 日 18:00 前后（上海时间，UTC+8）。线索来自公开一手来源，我直接读了两篇 AWS 官方博客：2026-12-29《Reuse Layer: What compounds when AI engineers leave the room》（作者 Sabine Khan、Harshit Gupta、Sanchita Basak，AWS Frontier AI Engineering &amp; Services），以及它反复链接的 2026-11-11《Accelerating generative AI delivery with reusable assets》（同一组作者，当时署名 AWS Generative AI Innovation Center，现为 AWS Frontier AI Engineering &amp; Services 的一部分）。文中的架构、服务名、流程、案例和数字都出自这两篇原文；客户数字（DoorDash、Ricoh 等）是 AWS 与客户单方公开的案例说法，没有独立审计、没有失败项目比例，也没有公布“高复用率”“高准确度”的具体数值。作者没有搭建或测试这套 Reuse Layer，没有接触 AWS 内部目录、客户合同或代码库，也没有联系文中任何工程师；文中链接到的 GitHub 仓库与客户案例只作为原文所指核对，未下载运行。标「本文的判断」的段落是推论，不是已核验事实。</p>
+</blockquote>
+<p>12 月 29 日（美国时间），AWS 博客发了一篇讲方法而不是讲新模型的技术文章。开篇先点出一个驻场实施里常见却不容易被记进项目文档的现象：Forward-deployed AI engineering 把人（和 AI Agent）直接放到客户现场，几天内就把系统跑进生产；按理说，知识应该在不同团队之间复利，下一次交付对每个工程师都更快。但现实是，工程师一换项目，学到的东西大多跟着人走了。接手的团队在写第一行业务逻辑之前，又得把前端、认证、API 层、Agent 运行时、记忆、可观测性和一次安全审查从头重建一遍。文章说，原因不是没有可复用的起点，而是他们找不到、没法确认它做过安全审查、也没法确认它适合自己的用例；AI 编码 Agent 也没帮上忙，它生成的代码没有安全审查，也没有跨项目的一致性。</p>
+<p>这篇把 AWS 内部给驻场团队建的一套「Reuse Layer」（复用层）拆开讲了。它不是一个共享盘或模板库，而是一套受治理的资产目录与发现系统：从各处摄取资产，补上安全审查状态、摘要、使用历史这些信任元数据，再按意图（而不是关键词）让人和 AI Agent 都能检索到。文章说，用这套方法管理着 100 多件资产，能衡量并维持「很高的复用率」，还能把每件资产影响的收入追溯到用了它的交付项目；智能推荐系统能把客户机会与合适资产高度准确地匹配，评分方式是把推荐结果和工程师实际选择的资产作对比。文中没有给这几个形容词配具体数字。</p>
+<p>把两篇 AWS 博客和前一天写过的两份 FDE 材料放在一起看，角度正好错开。12 月 28 日那篇<a href="/2026/12/28/fde-custom-code-second-team/">《驻场工程师删掉九成定制代码，第二支团队只花了一天》</a>讲产品变强之后，驻场工程师主动删掉自己写的定制代码；12 月 29 日那篇<a href="/2026/12/29/fde-certified-partner-engineers/">《驻场工程师不够用，厂商开始给伙伴的工程师发证》</a>讲厂商把培训、认证和交付渠道交给伙伴。AWS 这一篇换了个更日常的问题：不讨论人够不够、产品强不强，而是问驻场工程师轮换离场时，上一次交付里哪些东西能留下来，以什么形式留给下一队，以及能不能让 AI Agent 也直接拿来用。</p>
+<h2 id="一个「信任元数据比搜索更值钱」的目录"><a href="#一个「信任元数据比搜索更值钱」的目录" class="headerlink" title="一个「信任元数据比搜索更值钱」的目录"></a>一个「信任元数据比搜索更值钱」的目录</h2><p>文章主体是四层架构，但最值得先看的不是服务清单，而是第三节末尾那句经验总结：信任元数据比搜索质量更重要。作者说，建目录时工程师问的第一句话不是「它和我的需求有多匹配」，而是「这个资产做过安全审查吗、上过生产吗」。在把安全审查状态、部署历史和维护状态放到每件资产上之前，不管检索做得多好，采用率一直是一条平线。</p>
+<p>这句话解释了整套系统为什么这样分层：</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>做什么</th>
+<th>文中点到的 AWS 服务与组件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>来源与摄取</td>
+<td>从内外部开源仓库，以及 CRM、wiki、内部目录、销售手册、客户案例与交付记录里拉资产和上下文；规范化后落库；把摘要与评分异步化，不让写入等模型调用</td>
+<td>Amazon EventBridge、AWS Step Functions、AWS Lambda 定时摄取；Amazon DynamoDB 存核心资产记录，Amazon S3 放大文件（readme、架构图、部署包），Amazon OpenSearch Service 做分面查询；Amazon SQS + Lambda 异步补全</td>
+</tr>
+<tr>
+<td>智能层</td>
+<td>给目录里的资产做三件事：摘要、语义嵌入、分类打标；摘要按「文件→模块→资产」多遍生成，并抽技术栈、设计模式、依赖图；嵌入按块切分、分层检索；按领域、模式、成熟度归入分类</td>
+<td>Amazon Bedrock 生成摘要与分类；嵌入写入 Amazon Bedrock Knowledge Bases、Amazon OpenSearch Serverless 或 Amazon Aurora pgvector；Amazon Comprehend 抽实体</td>
+</tr>
+<tr>
+<td>发现与推荐</td>
+<td>混合检索（关键词、向量、结构化过滤）加排序打分，再让一个 Advisor Agent 解析意图、取候选、对照需求，给出带解释的短名单；还能对一个资产做深度问答，读完整代码库与项目资料，依据真实代码回答、发现文档与实现的漂移</td>
+<td>客户端经 Amazon Cognito 到 API Gateway &#x2F; Lambda，再进 Amazon Bedrock AgentCore；Advisor Agent 用 Strands Agents 运行在 AgentCore runtime，配 AgentCore memory、Amazon Bedrock Guardrails，模型是 Anthropic Claude Sonnet 与 Amazon Nova Lite；工具查 Amazon Kendra（词法）与 Bedrock Knowledge Bases（语义，Amazon Titan Text Embeddings V2）</td>
+</tr>
+<tr>
+<td>访问与消费</td>
+<td>同时服务工程师、安全评审者和 AI Agent；同一个入口配同一套鉴权；API 层强制授权，文章写明「模型不决定访问权限」</td>
+<td>React 目录界面（CloudFront + S3）、API（API Gateway + Lambda）、Amazon Cognito 与 SigV4 鉴权、MCP server、agent skills</td>
+</tr>
+</tbody></table>
+<p>文章给了两个具体的「理解资产」场景。一个新交付需要「带安全前端的生产级 Agent」时，工程师查目录，返回的匹配项可以是 FAST（Fullstack AgentCore Solution Template）：一个通过安全审查的基线，含 React 前端、Amazon Cognito 认证、AgentCore runtime、AgentCore memory、AgentCore Gateway，以及 AWS CDK 和 Terraform 部署。接着工程师在几分钟内直接问「前端认证怎么接到 AgentCore Gateway」这类问题，系统按文件路径和行号回答；安全评审者不用开终端，在浏览器里问「这个模板授了哪些 IAM 权限」。</p>
+<p>本文的判断：这套东西真正的产品不是搜索框，而是那几项被做成「一等元数据」的信任字段——安全审查状态、测试覆盖率、合规认证、部署历史、维护状态。没有它们，目录会退化成又一个链接公墓；有了它们，工程师才可能在几秒内判断一件资产「能不能直接用」。不过文章自己也把边界写清楚了：模型生成的摘要和标签只是参考，安全审查状态必须由人来设，不能从模型输出里推；排序要对建设者透明，让人能看懂为什么推荐这个。换句话说，信任是人工签发的，模型只负责把这份签发记录送到对的人面前。</p>
+<h2 id="三句经验里，最容易被跳过的是第三句"><a href="#三句经验里，最容易被跳过的是第三句" class="headerlink" title="三句经验里，最容易被跳过的是第三句"></a>三句经验里，最容易被跳过的是第三句</h2><p>文章在「Lessons learned」里列了三条：信任元数据比搜索质量重要；把模型配置集中起来，换摘要或嵌入模型只需改配置、不用改代码和重部署；只有当目录暴露给 AI 编码 Agent 时，Agent 才会复用经过验证的资产——没入口就每次从零生成脚手架，把目录通过 MCP server 暴露出来、并配与 API 相同的授权之后，复用才从「可选」变成「自动」。</p>
+<p>前两条是建目录的常识，第三条把 FDE 和 AI 编码 Agent 摆到了同一个消费端。文章说，访问边界（Access, Consumption, and the Trust Boundary）这一层同时服务人和 Agent，鉴权在 API 层强制，模型不能决定谁能看什么。但第三条也暴露了一个前提：MCP server 和 agent skills 的入口，只解决「Agent 能不能查到目录」，不解决「Agent 查到的资产是不是真的被采用了、被改对了」。文章没有给 Agent 经由 MCP 取用资产的占比，也没有给工具调用后的验收数据。</p>
+<p>另一条容易被略过的细节是「什么回流、什么不回流」。AWS 写得很清楚：工程师部署基线后只写本次交付特有的业务逻辑；客户专属代码留在客户那里；回流到目录的是共享基础的改进——缺陷修复、安全补丁、加固后的配置，不绑定任何单一客户的数据或业务逻辑。也就是说，这套目录刻意不收集「客户现场的全部知识」，只收集可去标识化、可跨项目复用的那一层。</p>
+<p>本文的判断：这条边界是整套设计能成立的关键，也是它做不到的地方。驻场交付里最值钱的往往是那些「这个客户的数据为什么长这样、这个审批人为什么卡在那一步」的现场知识；它们很难脱离具体客户和数据合规要求，进入一个公共目录。Reuse Layer 能留下的是安全审查过的骨架、通用能力和踩过的工程坑，留下的是「下一次少重建一次前端和认证」；它不能替代下一次驻场工程师对客户业务的理解。把它当成「驻场知识管理」的全部，或者指望它让下一队几天内就完成上一个团队几个月做的判断，都超出了文章给出的证据。</p>
+<h2 id="那件被讲成「复利」的资产，数字在另一篇文章里"><a href="#那件被讲成「复利」的资产，数字在另一篇文章里" class="headerlink" title="那件被讲成「复利」的资产，数字在另一篇文章里"></a>那件被讲成「复利」的资产，数字在另一篇文章里</h2><p>Reuse Layer 这篇反复举的例子是 GenAI IDP Accelerator：一个无服务器的文档处理资产，用 Amazon Textract 做 OCR、Amazon Bedrock 做分类与抽取、带人工复核回环。文章说，五个不同客户基于同一个加速器搭了生产系统，文档类型与业务逻辑各不相同，起点却是同一个通过安全审查的基础，并且在每次交付里被继续加固：</p>
+<ul>
+<li>Ricoh 建了可扩展的智能文档处理方案；</li>
+<li>Myriad Genetics 得到快速、准确、成本可控的文档处理；</li>
+<li>Associa 改造了文档分类；</li>
+<li>Built Technologies 在房地产金融场景建了文档智能方案；</li>
+<li>WellRithms 把账单处理提速 30 倍。</li>
+</ul>
+<p>文章没有给这五家各自的上线时间、处理量或开发周期，30 倍是其中唯一出现的量化结果。更完整的数字在 11 月 11 日那篇相关文章里，而那篇的披露对象是「23 个开源资产」的客户案例：</p>
+<ul>
+<li>DoorDash 用 Contact Center GenAI Agent 资产搭了全语音自助客服：每天处理超过 10 万通电话、响应延迟 2.5 秒、测试容量提升 50 倍、用 Amazon Bedrock 把开发时间缩短 50%、用 2 个月达到可上线测试状态。Lyft 用了同一个资产。</li>
+<li>Ricoh 用 Accelerated Intelligent Document Processing on AWS 资产搭了标准化、多租户的文档分类与抽取方案：月处理量从 1 万份提升到 7 万份（7 倍）；每次部署的工程工时下降超过 90%（从 80 小时降到不足 5 小时）；新客户接入时间从 4–6 周缩短到 2–3 天；流量高峰时几分钟处理 1,000 份文档；每年预计节省超过 1,900 个人工小时。</li>
+</ul>
+<p>本文的判断：把这些数字按披露方式分开看，会清楚得多。架构文章给的是「能管理 100 多件资产」「高复用率」「高准确度」「能追溯收入」，没有分母、没有统计周期、没有计算方法；客户数字来自 11 月那篇以及其中链接的案例，是 AWS 与客户各自公布的单个案例，没有失败项目、没有对照组，也没有「同一团队不用复用层会多花多久」的基线。文章说「把交付周期从数月压缩到数周」，同样没有给出测量口径。这些不妨碍把它当成一个可参考的工程做法，但要拿它做「复用层能省多少」的估算，材料还不够。</p>
+<h2 id="四步落地，第一步和最后一步最值得记"><a href="#四步落地，第一步和最后一步最值得记" class="headerlink" title="四步落地，第一步和最后一步最值得记"></a>四步落地，第一步和最后一步最值得记</h2><p>文章建议按四阶段从零搭自己的版本，每个阶段单独就有价值：</p>
+<ol>
+<li><strong>目录基础</strong>：把资产收进一个可搜索的注册表，统一元数据——做什么、谁建的、最近更新、是否通过安全审查。作者说这是他们做过的影响最大的一步：多数重建不是因为资产不存在，而是没人找得到。</li>
+<li><strong>智能与发现</strong>：加摘要、嵌入、混合检索和分类，让资产能按意图找到，而不只是按关键词；把排序函数做出来，让目录会推荐而不只是罗列。</li>
+<li><strong>深度理解与反馈</strong>：加资产深度问答（参照 IRIS，即 Indexed Repository Intelligence System），把使用情况与结果数据回流进排序；目录随每次交付变聪明。</li>
+<li><strong>Agent 原生消费</strong>：从摄取的入口到消费都把目录做成机器可读，让 AI 编码 Agent 通过 MCP server 或 agent skills 直接查询、评估、基于已验证资产搭脚手架。</li>
+</ol>
+<p>配套的「Responsible AI」小节也值得一提：先在自家资产的有标注样本上评测摘要、分类与推荐，换模型或换提示词后重跑评测；从第一天就给 Advisor Agent 的输入输出套 Bedrock Guardrails；保持人在环——模型摘要与标签只作参考，安全审查状态由人设置，并让建设者看到每项推荐的排序依据。</p>
+<p>本文的判断：第一步和第四步分别对应两个很容易被低估的成本——「统一元数据」要有人持续维护安全审查状态与维护状态，「让 Agent 消费」要有一套与 API 同级的授权和 MCP 入口。前者的成本落在安全与工程评审团队身上，文章没有给每件资产的评审工时；后者的风险在 Agent 拿到 MCP 权限之后如何审计调用、如何判断它取用的版本是加固过的版本，文章只给了架构位置，没给运行数据。文章提到的 Phase 2 排序「先用加权评分，随使用数据积累演化为 Amazon Personalize 或 Amazon SageMaker 的学习排序」，也说明这套系统在冷启动阶段依赖人工设定的权重，而不是一开始就有可靠的学习信号。</p>
+<h2 id="能量到的，和还量不到的"><a href="#能量到的，和还量不到的" class="headerlink" title="能量到的，和还量不到的"></a>能量到的，和还量不到的</h2><p>把两篇文章里可核对的数字和表述分开，能得到这样一张清单：</p>
+<ul>
+<li><strong>能核到的</strong>：2026-11-11 的目录有 23 个开源资产，来自 AWS Generative AI Innovation Center（现并入 AWS Frontier AI Engineering &amp; Services），该中心自 2023 年起发布开源资产；2026-12-29 的 Reuse Layer 管理 100 多件资产；四层架构及所用 AWS 服务、两个模型（Claude Sonnet、Nova Lite）、五家使用 IDP 加速器的客户名、DoorDash 与 Ricoh 的案例数字、FAST 用 IaC 部署在 30 分钟内、四个落地阶段、三条经验、三条 Responsible AI 做法。</li>
+<li><strong>没有公开数值的</strong>：「很高的复用率」是多少、推荐准确度是多少、收入追溯怎么算、100 多件资产里通过安全审查的比例、每件资产的评审与维护工时、MCP&#x2F;Agent 入口的实际使用占比、五个客户项目各自的结果、失败或弃用的项目数。</li>
+<li><strong>口径要留意的</strong>：12 月说的「100 多件资产」与 11 月说的「23 个开源资产」不是同一范围，文章没有说明多出来的是内部资产、客户交付资产还是未开源资产；「几个月到几周」没有测量方法；DoorDash、Ricoh 的数字出现在 AWS 博客与 AWS 案例页，属于厂商披露；「30 倍」是 WellRithms 单个客户结果，不能当作 IDP 加速器的平均提升。</li>
+<li><strong>本文没有做的</strong>：没有搭一套 Reuse Layer 测试检索与权限，没有读 AWS 的资产目录原始记录、客户合同或 GitHub 仓库里的安全评审记录，没有联系作者或文中的工程师，也没有复算任何客户数字。文章日期与产品名以页面为准，后续可能更新。</li>
+</ul>
+<h2 id="回到标题"><a href="#回到标题" class="headerlink" title="回到标题"></a>回到标题</h2><p>驻场工程师轮换离场，带走的经验通常没有留下来；下一队重建前端、认证、API 层、Agent 运行时、记忆和可观测性，然后再写业务逻辑。AWS 的 Reuse Layer 给的答案是：把可复用的骨架、安全审查状态、部署历史和给 Agent 的入口放到一个系统里，让下一次交付从经过验证的积木开始，而不是从空白文件开始，同时把客户专属的代码和知识留在客户那边。</p>
+<p>这套做法能不能让「每个交付都比上一个更快」，文章给的是架构与两个客户案例，还缺一组能说明「复用率是多少、准确度是多少、失败的复用有多少」的公开数字。眼下能确定的是，它把 FDE 交接里一个常被忽略的环节——人走了以后留下的东西——做成了一个有明确入口、有鉴权、有信任元数据的系统；它留下的是可以跨项目搬走的工程基础，不是客户现场的全部判断。下一队省掉的是一个前端、一次认证和一轮安全审查，省不掉的是重新理解客户业务的那部分工作。</p>
+
+            <!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+            <audio id="audio" loop="1" preload="auto" controls="controls"
+                data-autoplay="false">
+                <source type="audio/mpeg" src="">
+            </audio>
+            
+            <ul id="audio-list" style="display:none">
+                
+                
+                <li title='0' data-url='/statics/chengdu.mp3'></li>
+                
+                    
+            </ul>
+            
+                        
+            
+            
+    <div id='gitalk-container' class="comment link"
+        data-ae='false'
+        data-ci=''
+        data-cs=''
+        data-r=''
+        data-o=''
+        data-a=''
+        data-d=''
+        data-p='https://cors-anywhere.azm.workers.dev/https://github.com/login/oauth/access_token'
+    >Comments</div>
+
+
+            
+            
+        </div>
+        <div class="sidebar">
+            <div class="box animated fadeInRight">
+                <div class="subbox">
+                    <img src="https://s2.ax1x.com/2019/09/19/nLtSiD.png" height=300 width=300></img>
+                    <p>大晨</p>
+                    <span>Think like an artist, develop like an artisan</span>
+                    <dl>
+                        
+                            
+                            
+                            
+                        
+                        
+                    </dl>
+                </div>
+                <ul>
+                    <li><a href="/">54 <p>Articles</p></a></li>
+                    <li><a href="/categories">6 <p>Categories</p></a></li>
+                    <li><a href="/tags">77 <p>Tags</p></a></li>
+                </ul>
+            </div>
+            
+            
+            
+            <div class="box sticky animated fadeInRight faster">
+                <div id="toc" class="subbox">
+                    <h4>Contents</h4>
+                    <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E4%B8%AA%E3%80%8C%E4%BF%A1%E4%BB%BB%E5%85%83%E6%95%B0%E6%8D%AE%E6%AF%94%E6%90%9C%E7%B4%A2%E6%9B%B4%E5%80%BC%E9%92%B1%E3%80%8D%E7%9A%84%E7%9B%AE%E5%BD%95"><span class="toc-number">1.</span> <span class="toc-text">一个「信任元数据比搜索更值钱」的目录</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E5%8F%A5%E7%BB%8F%E9%AA%8C%E9%87%8C%EF%BC%8C%E6%9C%80%E5%AE%B9%E6%98%93%E8%A2%AB%E8%B7%B3%E8%BF%87%E7%9A%84%E6%98%AF%E7%AC%AC%E4%B8%89%E5%8F%A5"><span class="toc-number">2.</span> <span class="toc-text">三句经验里，最容易被跳过的是第三句</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%82%A3%E4%BB%B6%E8%A2%AB%E8%AE%B2%E6%88%90%E3%80%8C%E5%A4%8D%E5%88%A9%E3%80%8D%E7%9A%84%E8%B5%84%E4%BA%A7%EF%BC%8C%E6%95%B0%E5%AD%97%E5%9C%A8%E5%8F%A6%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0%E9%87%8C"><span class="toc-number">3.</span> <span class="toc-text">那件被讲成「复利」的资产，数字在另一篇文章里</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E6%AD%A5%E8%90%BD%E5%9C%B0%EF%BC%8C%E7%AC%AC%E4%B8%80%E6%AD%A5%E5%92%8C%E6%9C%80%E5%90%8E%E4%B8%80%E6%AD%A5%E6%9C%80%E5%80%BC%E5%BE%97%E8%AE%B0"><span class="toc-number">4.</span> <span class="toc-text">四步落地，第一步和最后一步最值得记</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%83%BD%E9%87%8F%E5%88%B0%E7%9A%84%EF%BC%8C%E5%92%8C%E8%BF%98%E9%87%8F%E4%B8%8D%E5%88%B0%E7%9A%84"><span class="toc-number">5.</span> <span class="toc-text">能量到的，和还量不到的</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9E%E5%88%B0%E6%A0%87%E9%A2%98"><span class="toc-number">6.</span> <span class="toc-text">回到标题</span></a></li></ol>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+    <div id="back-to-top" class="animated fadeIn faster">
+        <div class="flow"></div>
+        <span class="percentage animated fadeIn faster">0%</span>
+        <span class="iconfont icon-top02 animated fadeIn faster"></span>
+    </div>
+</body>
+<footer>
+    <p class="copyright" id="copyright">
+        &copy; 2026
+        <span class="gradient-text">
+            大晨
+        </span>.
+        Powered by <a href="http://hexo.io/" title="Hexo" target="_blank" rel="noopener">Hexo</a>
+        Theme
+        <span class="gradient-text">
+            <a href="https://github.com/TriDiamond/hexo-theme-obsidian" title="Obsidian" target="_blank" rel="noopener">Obsidian</a>
+        </span>
+        <small><a href="https://github.com/TriDiamond/hexo-theme-obsidian/blob/master/CHANGELOG.md" title="v1.4.9.4" target="_blank" rel="noopener">v1.4.9.4</a></small>
+        
+        </br>
+        
+        <span class="gradient-text">
+            <a href="https://beian.miit.gov.cn/" title="beian.miit.gov.cn" target="_blank" rel="noopener">beian.miit.gov.cn</a>
+        </span>
+        
+        
+        </br>
+        <span style="display: inline-block;"> <img src=data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7></span>
+        
+        <span class="gradient-text">
+            <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=44010602009049" title="www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049" target="_blank" rel="noopener">www.beian.gov.cn&#x2F;portal&#x2F;registerSystemInfo?recordcode&#x3D;44010602009049</a>
+        </span>
+        
+    </p>
+</footer>
+
+<script type="text/javascript" src="https://cdn.bootcss.com/mathjax/2.7.6/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script>
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "TeX",
+      availableFonts: ["STIX", "TeX"],
+      linebreaks: {
+        automatic: true
+      },
+      EqnChunk: (MathJax.Hub.Browser.isMobile ? 10 : 50)
+    },
+    tex2jax: {
+      inlineMath: [
+        ["$", "$"],
+        ["\\(", "\\)"]
+      ],
+      processEscapes: true,
+      ignoreClass: "tex2jax_ignore|dno",
+      skipTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    TeX: {
+      noUndefined: {
+        attributes: {
+          mathcolor: "red",
+          mathbackground: "#FFEEEE",
+          mathsize: "90%"
+        }
+      },
+      Macros: {
+        href: "{}"
+      }
+    },
+    messageStyle: "none"
+  });
+</script>
+<script>
+  function initialMathJax() {
+    MathJax.Hub.Queue(function () {
+      var all = MathJax.Hub.getAllJax(),
+        i;
+      // console.log(all);
+      for (i = 0; i < all.length; i += 1) {
+        console.log(all[i].SourceElement().parentNode)
+        all[i].SourceElement().parentNode.className += ' has-jax';
+      }
+    });
+  }
+
+  function reprocessMathJax() {
+    if (typeof MathJax !== 'undefined') {
+      MathJax.Hub.Queue(["Typeset", MathJax.Hub]);
+    }
+  }
+</script>
+
+
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.css">
+ 
+<script src="//cdn.bootcss.com/gitalk/1.5.0/gitalk.min.js"></script>
+  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="/js/plugin.js"></script>
+<script src="/js/obsidian.js"></script>
+<script src="/js/jquery.truncate.js"></script>
+<script src="/js/search.js"></script>
+ 
+<script src="//cdn.bootcss.com/typed.js/2.0.10/typed.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script>
+ 
+<script src="//cdnjs.cloudflare.com/ajax/libs/social-share.js/1.0.16/js/social-share.min.js"></script>
+
+
+<script src="https://cdn.bootcss.com/codemirror/5.48.4/codemirror.min.js"></script>
+ 
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/javascript/javascript.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/css/css.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/xml/xml.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/htmlmixed/htmlmixed.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/clike/clike.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/php/php.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/shell/shell.min.js"></script>
+  
+<script src="//cdn.bootcss.com/codemirror/5.48.4/mode/python/python.min.js"></script>
+   
+<script src="/js/busuanzi.min.js"></script>
+
+<script>
+  $(document).ready(function () {
+    if ($('span[id^="busuanzi_"]').length) {
+      initialBusuanzi();
+    }
+  });
+</script>
+ 
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.css">
+<link rel="stylesheet" href="//cdn.bootcss.com/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe.min.js"></script>
+<script src="//cdn.bootcss.com/photoswipe/4.1.3/photoswipe-ui-default.min.js"></script>
+
+
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+    <!-- Background of PhotoSwipe. 
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+        <!-- Container that holds slides. 
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+            <div class="pswp__top-bar">
+                <!--  Controls are self-explanatory. Order can be changed. -->
+                <div class="pswp__counter"></div>
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+                <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div> 
+            </div>
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+        </div>
+    </div>
+</div>
+  
+
+<script>
+  function initialTyped() {
+    var typedTextEl = $('.typed-text');
+    if (typedTextEl && typedTextEl.length > 0) {
+      var typed = new Typed('.typed-text', {
+        strings: ['Think like an artist, develop like an artisan', '艺术家思维去思考问题，工匠创造精神去开发'],
+        typeSpeed: 90,
+        loop: true,
+        loopCount: Infinity,
+        backSpeed: 20,
+      });
+    }
+  }
+
+  if ($('.article-header') && $('.article-header').length) {
+    $(document).ready(function () {
+      initialTyped();
+    });
+  }
+</script>
+
+
+
+
+
+
+
+</html>
